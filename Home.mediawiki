@@ -1,9 +1,9 @@
 
 <ul>
-== <li>Introduction</li>==
+== Introduction ==
 
 <ol>
-=== <li>DIS Background </li>===
+=== DIS Background ===
 
 Distributed Interactive Simulation (DIS) is a software standard used to help implement military simulation applications. The simulations that use DIS have hosts connected by a network, and the DIS protocol helps exchange information about the combat units in the simulation. This includes what types of vehicles are used, how they interact, or how they are used in combat operations. DIS is used in many United States Department of Defense (DoD) applications, and has been for decades. 
 
