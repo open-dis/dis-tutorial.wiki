@@ -1,9 +1,10 @@
-
-<ul>
-== Introduction ==
-
-<ol>
 === DIS Background ===
+
+It seems remarkable. 
+
+Your battalion is at coastal training area next to the ocean, and is in the middle of training. You're at the simulation management office that you help manage. In your office there are several large 3D displays that shows a 3D representation, position, and orientation of every friendly, hostile, and neutral ground vehicle in the area. Even completely simulated vehicles are outside the training area, on some  Your simulation includes  If a vehicle has been rated as destroyed by a weapon laser simulator or a human simulation observer in the display it is shown as burning.
+
+
 
 Distributed Interactive Simulation (DIS) is a software standard used to help implement military simulation applications. The simulations that use DIS have hosts connected by a network, and the DIS protocol helps exchange information about the combat units in the simulation. This includes what types of vehicles are used, how they interact, or how they are used in combat operations. DIS is used in many United States Department of Defense (DoD) applications, and has been for decades. 
 
