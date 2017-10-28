@@ -8,7 +8,7 @@ On top of this, just after an event is finished the unit trainers can, with the 
 
 There may be dozens of applications participating in this simulation. The position of commercial ships is reported using the Automatic Information System (https://en.wikipedia.org/wiki/Automatic_identification_system), which sends out the name, position, and course of commercial ships every few seconds. Matching artillery fire or air strikes with tank warfare can be difficult. Trying to keep continuous live sensor tank data fed to the simulations watched on the display can be challenging. Not all software agrees on what vehicles are what; software must recognize that an M1A2 with a plow is often, though not always, the same as one without. The many applications may use 2D or 3D, and often use different maps.
 
-
+What we are trying to accomplish--agreeing on ways to exchange information about what is happening--is challenging. Even to begin with establishing information shared about the position and orientation of entities. Doing this in one application written by one team can alone be difficult. Multiple teams may have worked years apart from each other, and never talked to each other.  We still want the applications to be able to communicate.
 
 
 
