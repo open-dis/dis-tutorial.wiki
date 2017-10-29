@@ -1,8 +1,9 @@
-DIS arose from a Defense Advanced Research Agency (DARPA) project in the 1980’s called SIMNET. At the time TCP/IP and high speed networks were just getting their legs, computers and networks were becoming powerful enough to do the computational operations needed, and 3D graphics was in its infancy.
+DIS arose from a Defense Advanced Research Agency (DARPA) project in the late 1980’s called SIMNET. At the time TCP/IP and high speed networks were just getting their legs, computers and networks were becoming powerful enough to do the computational operations needed, and 3D graphics was in its infancy.
 
 A screen capture from an early SIMNET application is shown below:
 
 
+![EarlyDIS](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/SimnetDisplay.jpg?raw=true)
 
 Each participant is in a SIMNET application controlled a tank, and each simulator views the shared virutal battlefield. All the vehicles interacted in the same shared enviroment. If one simulator causes the tank it controls to move, the other partipants see that movement, in real time.
 
@@ -24,7 +25,9 @@ MetaVR Has a web page devoted to the Virtual Reality Scene Generator application
 
 http://www.metavr.com/products/vrsg/vrsgstandalone.html
 
-Alt text Alt text Alt text
+https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/vrsgHelo.jpg?raw=true
+file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/IranianAircraftModels.jpg
+file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/Hormuz.jpg
 
 Battlespace Simulations and Modern Air Combat Environment
 
@@ -32,7 +35,7 @@ This application is put out by Battlespace Simulations, Inc. Their web site is a
 
 MACE is a physics-based, many-on-many simulation and threat environment with a large order of battle, ideally suited for both standalone mission rehearsal and distributed mission simulation. MACE provides computer generated forces (CGF), sometimes called semi-autonomous forces (SAF), as well as scenario creation, management and IOS features. Using MACE, you can quickly and easily extend your distributed simulation framework. MACE supports the Distributed Interactive Simulation (DIS) architecture including simulation management, entity state, fire, detonate and emissions PDUs.
 
-Alt text
+file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/Mace.jpg
 Alt text
 
 ACM
@@ -52,7 +55,7 @@ Structural limit to the vertical positive/negative load.
 Classic instruments, navigation and head-up display (HUD).
 Several aircraft models implemented, both civil and military.
 Two scenes provided, with many runways and radio stations.
-Alt text
+file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/debian.png
 Alt text
 
 DISWebGateway
