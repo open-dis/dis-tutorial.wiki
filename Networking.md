@@ -1,21 +1,20 @@
-DIS Networking
+=== Introduction ===
 
 If the real time exchange of state data between distributed simulation hosts is going to be accomplished then some way of sending data between hosts over a network must be used. A form of networking called TCP/IP is the most popular way to do this.
 
 Many programmers are familiar with TCP/IP, but not in the context of a distributed simulation system such as DIS. Likewise, not all system administrators are aware of what practical TCP/IP DIS networking issues exist. This topic can help DIS users understand some networking issues.
 
-TCP/IP
+=== TCP/IP ===
 
 Transmission Control Protocol / Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer.
 
 TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference, by Charles M. Kozierok, and TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition), by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier.
 
-Overview
+=== Overview ===
 
 The illustration below shows the essentials of a four-layer interpretaton of the TCP/IP protocol.
 
-IMAGE TCP/IP
-IMAGE TCP/IP
+https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/networking.jpg?raw=true
 
 The top layer, the Application Layer, is code simulation programmers write. It includes both code for sending and receiving DIS messages and the simulation program itself.
 
@@ -25,11 +24,11 @@ The Internet layer is responsible for changing large collections of data into sm
 
 The bottom layer, Network Access Layer, is related to the type of network transport used. The bottom layer may use 802.11 wireless networking, or may use gigabit Ethernet, or it may use 10 gigabit Ethernet. The interesting thing is the application can use any of these network types without changing code. An application uses the Transport Layer API, and the layers below that can use slow wireless or fast Ethernet. Our simulation application can use either.
 
-Transport Layer APIs
+=== Transport Layer APIs ===
 
 There are more than one set of features that can be used to exchange messages between hosts. These include TCP and UDP sockets, and within the UDP sockets the additional technologies of broadcast or multicast can be used as well. The API layouts are shown in the graphic below.
 
-TCP
+=== TCP ===
 
 TCP is technology to communicate data between hosts, and it has both some advantages and disadvantages.
 
@@ -55,7 +54,7 @@ TCP sockets are used in NVEs for several reasons. They can be used to send DIS P
 
 Rememeber, sometimes libraries that hide Transport Layer API are used, and they make the programmer’s life easier. But the fundamental limitations of using a TCP socket are not changed, and the simulation application designer has to realize this.
 
-User Datagram Protocol (UDP)
+=== User Datagram Protocol (UDP) ===
 
 UDP is another API available to applications at the Ttransport Layer, just as TCP sockets are, but they deliver features that address the problems of TCP sockets addressed above. Just as the API can create TCP sockets, we also have an API that can create UDP sockets.
 
@@ -65,14 +64,13 @@ UDP sockets also do not insist on delivering messages in the order they were sen
 
 UDP sockets back off on TCP sockets in streaming, reliable delivery, and in-order delivery. They instead deliver messages in indepenent messages, that can (but usually are not) be delivered out of order, or dropped entirely. Networks are usually reliable enough for UDP to work well.
 
-Broadcast UDP
+=== Broadcast UDP ===
 
 UDP is useful, but as with TCP sockets the initial solution is to send one message to one host. If we have 100 participants in a simulation and we want to send a message to each, we have to send 99 messages, one to each address. This takes bandwidth, bandwith use that can increase with the square of the number of participants. What we’d like to do is instead send a single message that is received by all the simulation particpants. Using broadcast addressing is one way to do this. Broadcast addresses are a special IP from early in the development of the TCP/IP protocol. Though old, it’s still used in many places. It’s less capable than the multicast protocol discussed later, but it is used by some.
 
 Using broadcast uses conventional UDP sockets, but with a special approach to picking the message destination. Every host has an Internet Protocol number assigned to it. The below shows the values for a host:
 
-IMAGE TCP/IP
-IMAGE TCP/IP
+https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/IPDisplay.jpg?raw=true
 
 As you can see, the host has an IP number of 10.0.0.158. There are no other hosts on the network with that IP. When we create a message to send to that host, we set a destination address of 10.0.0.158 in the message. If we want to send to another host, we’d have to send a new message with a different IP, such as 10.0.0.42. (Yes, you can also use a name if you are willing to convert a name to an IP, wich is usually easy to do.) If you wanted to send to 99 hosts you’d have to do this 99 times. But what if you wanted to send only one message, and have that received by everyone on that network that was interested? We can use something called broadcast addressing to do that.
 
@@ -82,7 +80,7 @@ What the early designers of TCP/IP did was pick a special IP to describe “This
 
 So long as all the simulation participants are present on same network, using broadcast can dramatically reduce the bandwidth used.
 
-UDP Multicast
+=== UDP Multicast ===
 
 Broadcast was used from early on, but in the mid-90’s a technology called multicast started to be used. Multicast is more powerful and flexible than using broadcast addressing.
 
@@ -96,19 +94,19 @@ Multicast is even more powerful because it is not limited to the local network. 
 
 Multicast is the preferred solution over broadcast. Both broadcast and multicast are usually the preferred solutions over using single host addresses.
 
-Web-Based technology
+=== Web-Based technology ===
 
 This term seems a little strange, and it is. In the last few years state updates have started to be sent across web technologies. The state updates are sent across web servers. How does this happen?
 
 In practice, the web servers are using TCP and UDP sockets, and the DoD applications are accessing the sockets via a higher level API. In effect this is an example of using a higher level API to access the same lower level TCP and UDP APIs. You can think of it as a supporting library, but with the added benefit of also being an officially approved international standard.
 
-Supporting Libraries
+=== Supporting Libraries ===
 
 There are in practice of lot of other APIs for accessing TCP and UDP sockets–socket creation, message transmission, message receipt, and more. There are dozens of C++ libraries. The same is true for many other languages, such as Java and Javascrpt. In practice they may hide the direct APIs presented by the operating system or TCP/IP. The libraries may occur at multiple levels of complexity, and hide the sockets discussed above at multiple levels. They may occur at someone low levels. Others may be at much higher levels, such as game engines.
 
 Still, the issue is often recognizing the inherent issues among TCP. UDP, Broadcast, and Multicast sockets, not the specific programming API. Understanding the advantages and limitations of each type of underlying socket is important.
 
-Language-Specific implementations
+=== Language-Specific implementations ===
 
 Some example code that demonstates actual use of sockets is provided here. This is inherently programming language-specific–C++ code is not the same as Java code, which is not the same as Javascript code. The problem is that each language will have it’s own project code, and its own source code control site or download site. The DIS Tutorial you are reading is also maintained as a git repository, and it’s impractical to keep all the discussed data as well as all the example code in one repository–the download size alone would be impractical. In addition it wold be difficult to let multiple users add content to multiple sections.
 
@@ -116,19 +114,19 @@ Instead the tutorial maintains links to supporting source project repositories. 
 
 That’s how the code that shows examples of how networking is used are presented here. Sections that have links to example implementations for specific languages are below.
 
-Java Code Examples
+==== Java Code Examples ====
 
 Java Networking Source Code Examples
 
-C++ Code Examples
+==== C++ Code Examples ====
 
 CPP Networking Source Code Examples
 
-Javascript Code Examples
+==== Javascript Code Examples ====
 
 Javascript Networking Source Code Examples
 
-Summary
+=== Summary ===
 
 This section has described some of the capabilities and problems inherent in TCP and UDP sockets, and the nature of Broadcast and Multicast approaches. Broadcast and Multicast are very useful in the DIS world. But at the same time no code of actual implementations was presented. The basic problem is that the code is language-specific. C++ code does not appear the same way that Java or Python or Javascript does. While this section can describe the general behavior, it does not provide specific code.
 
@@ -136,15 +134,15 @@ But that sort of provision is useful, and seeing actual networking programs can 
 
 Instead, the section provides a section of links to additional source code control sites. For example, a Java project using Multicast, or a Javascript project that uses web technology, or a C++ example. The repositories linked to are not directly part of this project, but can be downloaded. Read on to find links to networking implementations.
 
-Java Networking Source Code Examples
+==== Java Networking Source Code Examples ====
 
 This contains links to any source code examples for networking done in Java. Each example typically contains a link to a .md file with an explanation of what the example shows, and a link to a source code control system for the example. This lets users download detailed, well-documented, but potentially large projects for each language the reader is interested in.
 
-Multicast Networking
+===== Multicast Networking =====
 
-Java Networking Source Code Examples
+===== Java Networking Source Code Examples =====
 
-Java Multicast Networking
+===== Java Multicast Networking =====
 
 This is an example of using Java at a lower API level to send and receive binary data. The example code presented here uses NetBeans, a free development system available at http://netbeans.org.
 
@@ -158,7 +156,9 @@ The multicast socket can subscribe to more than one multicast address. As it sta
 
 Download source code from this URL:
 
-Source Code for Java Multicast Example ##### CPP Networking Source Code Examples
+Source Code for Java Multicast Example 
+
+##### CPP Networking Source Code Examples
 
 This contains links to any source code examples for networking done in CPP. Each example typically contains a link to a .md file with an explanation of what the example shows, and a link to a source code control system for the example. This lets users download detailed, well-documented, but potentially large projects for each language the reader is interested in.
 
