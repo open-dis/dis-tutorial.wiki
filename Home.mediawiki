@@ -88,7 +88,7 @@ Given the technology of the era, the architects of DIS were visionary. Even deca
 
 === Further Reading ===
 
-*Simulation Interoperabilty Standards Organization (SISO):** http://sisostds.org/<br>
+* **Simulation Interoperabilty Standards Organization (SISO):** http://sisostds.org/<br>
 *The IEEE DIS Standard, 1998 (Version 6):** https://standards.ieee.org/findstds/standard/1278.1a-1998.html<br>
 *DIS Wikipedia:** https://en.wikipedia.org/wiki/Distributed_Interactive_Simulation<br>
 *DIS Plain and Simple, another document that provides information about DIS:** https://www.sisostds.org/DigitalLibrary.aspx?Command=Core_Download&EntryId=29302<br>
