@@ -1,5 +1,4 @@
 == Contents ==
 === Introduction ===
-  ==== DIS History ====
 ===  Networking ===
 === Distributed Interactive Simulation Messages ===
