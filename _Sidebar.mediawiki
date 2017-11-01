@@ -1,5 +1,7 @@
-== Contents ==
+== Start ==
 === Introduction ===
-===  Networking ===
 === Distributed Interactive Simulation Messages ===
 === DIS Use Examples ===
+== Networking ==
+=== TCP ===
+=== UDP ===
