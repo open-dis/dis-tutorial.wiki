@@ -1,5 +1,7 @@
 == Start ==
-=== [Introduction](https://github.com/open-dis/DISTutorial/wiki/Introduction) ===
+==== [Introduction](https://github.com/open-dis/DISTutorial/wiki/Introduction) ====
+==== [DIS History](https://github.com/open-dis/DISTutorial/wiki/Introduction) ====
+==== [DIS Simulation Standards](https://github.com/open-dis/DISTutorial/wiki/SimulationStandards) ====
 === Distributed Interactive Simulation Messages ===
 === DIS Use Examples ===
 == Networking ==
