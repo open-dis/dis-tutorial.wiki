@@ -1,8 +1,8 @@
 ### **Tutorial Contents**
-* [Getting Started](https://github.com/Netflix/Hystrix/wiki/Getting-Started)
-  * [How it Works](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
+* [Introduction](https://github.com/open-dis/DISTutorial/wiki/Introduction)
+  * [DIS History](https://github.com/open-dis/DISTutorial/wiki/DIS-History)
   * [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
-* [Operations](https://github.com/Netflix/Hystrix/wiki/Operations)
+  * [DoD Simulation Protocols](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
 * [Configuration](https://github.com/Netflix/Hystrix/wiki/Configuration)
 * [Metrics](https://github.com/Netflix/Hystrix/wiki/Metrics-and-Monitoring)
 * [Plugins](https://github.com/Netflix/Hystrix/wiki/Plugins)
