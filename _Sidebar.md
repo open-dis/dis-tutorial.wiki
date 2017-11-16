@@ -3,6 +3,7 @@
   * [DIS History](https://github.com/open-dis/DISTutorial/wiki/DIS-History)
   * [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
   * [DoD Simulation Protocols](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
+  * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
 * [Configuration](https://github.com/Netflix/Hystrix/wiki/Configuration)
 * [Metrics](https://github.com/Netflix/Hystrix/wiki/Metrics-and-Monitoring)
 * [Plugins](https://github.com/Netflix/Hystrix/wiki/Plugins)
