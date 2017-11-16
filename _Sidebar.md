@@ -5,8 +5,6 @@
   * [DoD Simulation Protocols](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
   * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
 * [Networking](https://github.com/open-dis/DISTutorial/wiki/Networking)
-
-
 * [Metrics](https://github.com/Netflix/Hystrix/wiki/Metrics-and-Monitoring)
 * [Plugins](https://github.com/Netflix/Hystrix/wiki/Plugins)
 * [Dashboard](https://github.com/Netflix/Hystrix/wiki/Dashboard)
