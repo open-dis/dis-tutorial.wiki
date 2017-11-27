@@ -4,7 +4,7 @@ A screen capture from an early SIMNET application is shown below:
 
 ![EarlyDIS](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/SimnetDisplay.jpg?raw=true)
 
-Each participant was in a SIMNET application that controlled a vehicle, such as a tank, and each simulator viewed the shared virtual battlefield. All the vehicles interacted in the same shared environment. If one simulator caused the tank it controlled to move the other participants saw that movement, in real time. This idea was advanced for the late 80's. Even networking was not universal in that era, CPUs were often computationaly slow compared to those of a few years later, and graphics were primitive or non-existent. It was implemented on advanced research workstations. It wasn't until the early/mid 1990's that simulations of this sort could begin to be implemented on commercial machines and in the late 1990's commercial PCs had advanced graphics cards and enough CPU to work well at low prices.
+Each participant was in a SIMNET application that controlled a vehicle, such as a tank, and each simulator viewed the shared virtual battlefield. All the vehicles interacted in the same shared environment. If one simulator caused the tank it controlled to move the other participants saw that movement, in real time. This idea was advanced for the late 80's. Even networking was not universal in that era, CPUs were often computationally slow compared to those of a few years later, and graphics were primitive or non-existent. It was implemented on advanced research workstations. It wasn't until the early/mid 1990's that simulations of this sort could begin to be implemented on commercial machines and in the late 1990's commercial PCs had advanced graphics cards and enough CPU to work well at low prices.
 
 The simulators of the era sometimes had displays that replicated a soldier’s view of the battlefield, but the host running the simulation before the SIMNET research were probably not have been networked with other hosts from multiple vendors. Each simulator worked in isolation, and an aircraft simulator done by a particular vendor couldn’t see a tank controlled by another simulator from another vendor. The idea of SIMNET-–quite advanced for the time–-was to create a virtual, shared battlefield in which all participants on multiple computers could see vehicles simulated on other hosts, and interact with each other. SIMNET’s major accomplishment was to serve as the research that allowed DIS to happen. Soon military 3D simulations could run on common office PCs.
 
@@ -12,11 +12,11 @@ DARPA projects were intended to transition out of the incubator research phase a
 
 At the time of SIMNET the concept of a shared, networked environment was revolutionary. In today’s commercial game world entertainment like “Call of Duty” or “World of Tanks” routinely share environments between hosts. The companies that own these games make a lot of money selling such applications to the public, entertainment that draws in more revenue than movies. Some sources say that gaming currently makes $85 billion/year, the film industry makes $35 billion/year, and the music industry $15 billion/year.
 
-== Example DIS Applications ==
+## Example DIS Applications 
 
 There are a number of example applications of DIS available. This section simply shows a few so the reader can get an idea of what DIS is capable of helping implement. Some of the applicatons shown are commercial.
 
-=== MetaVR and VRSG ===
+### MetaVR and VRSG 
 
 The company MetaVR has created an application that uses DIS called the Virtual Reality Scene Generator (VRSG). The VRSG application can implement views of terrain, with varying weather, and that includes aircraft.
 
@@ -28,7 +28,7 @@ https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/imag
 file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/IranianAircraftModels.jpg
 file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/Hormuz.jpg
 
-=== Battlespace Simulations and Modern Air Combat Environment ===
+### Battlespace Simulations and Modern Air Combat Environment
 
 This application is put out by Battlespace Simulations, Inc. Their web site is at MASE According to company Battlespace Simulations,
 
@@ -37,15 +37,13 @@ MACE is a physics-based, many-on-many simulation and threat environment with a l
 file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/Mace.jpg
 Alt text
 
-=== ACM ===
+### ACM 
 
 The ACM project is a free game that can be used in the debian operating system.
 
 A major web site is at ACM
 
-According to the site, this is
-
-multiplayer aerial combat simulation. Players engage in air to air combat against one another using heat seeking missiles and cannons.
+According to the site, this is multiplayer aerial combat simulation. Players engage in air to air combat against one another using heat seeking missiles and cannons.
 
 Main features include:
 
@@ -57,7 +55,7 @@ Two scenes provided, with many runways and radio stations.
 file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/debian.png
 Alt text
 
-=== DISWebGateway ===
+### DISWebGateway
 
 DISWebGateway is a small open-dis project. The application reads native DIS traffic on the network, then forwards it to a web server. The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways. Users can visit a site on the server and see the effect.
 
