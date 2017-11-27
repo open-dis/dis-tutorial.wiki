@@ -24,9 +24,11 @@ MetaVR Has a web page devoted to the Virtual Reality Scene Generator application
 
 http://www.metavr.com/products/vrsg/vrsgstandalone.html
 
-https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/vrsgHelo.jpg?raw=true
-file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/IranianAircraftModels.jpg
-file:///Users/mcgredo/projects/github/DISTutorial/tutorial/I_Introduction/images/disApplications/Hormuz.jpg
+![MetaVR](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/vrsgHelo.jpg?raw=true)
+
+![IranianAircraft](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/IranianAircraftModels.jpg)
+
+![Hormuz](https://github.com/open-dis/DISTutorial/tree/master/tutorial/I_Introduction/images/disApplications/Hormuz.jpg)
 
 ### Battlespace Simulations and Modern Air Combat Environment
 
