@@ -24,16 +24,17 @@ There are several documents approved in addition to the document that approves t
 
 ![IEEE DIS Documents](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/ieeeDocuments.jpeg?raw=true)
 
+One of the things this image displays is that SISO-REF-010, discussed more later, is standardized by the SISO organization, not IEEE. SIS0-REF-010 assigns meaning to arbitrary numbers. For example sending a PDU describing a tank also describes the nationality of the owner. On the network this is done by putting a number in a field, but the numbers are completely arbitrary and every participant must agree on what the numbers mean. PDUs that contain the numeric value of 225 in the nationality field describe the USA, while North Korean assets contain the value 119 in the same field. The same process happens for describing weapons or vehicles, and the database of the items change so fast that SISO-REF-010 can't be maintained in a timely way by the precise but slowly operating IEEE standards group. Instead, SISO is used to update the document.
 
 #### IEEE-1278.1: Application Protocols
 
 The IEEE-1278.1 document is the most valuable and useful standard of any of the documents. It contains exact definitions of all the PDUs, and for some sections good descriptions of how to handle the data within. 
 
-The first version was approved as DIS version 5, which was relatively early in the DIS program. It was early, but it let developers get to work. It ran to 138 pages.
+The first version was approved as DIS version 5, which was relatively early in the DIS program. It was early, but it let developers get to work. The 1278.1 document ran to 138 pages.
 
-A better version came out a few years later in 1998. Standards workers came out with a better documented version of DIS; it was now numbered to version 6. The document now ran to 213 pages. Version 6 is backwards-compatible to version 6, meaning that version 6 software can accept messages from version 5.
+A better version came out a few years later in 1998. Standards workers approved a better documented version of DIS; the version was changed version 6. The document now was 213 pages long. Version 6 is backwards-compatible to version 6, meaning that version 6 software can accept messages from version 5.
 
-A still better 1278.1 version came out in 2012. The document now runs to about 750 lines, and includes 
+A still better 1278.1 version 7 of DIS came out in 2012. The document now runs to about 750 lines, and includes good instructions for how to handle some of the data contained in fields, such as timestamps. Two new PDUs were added to handle directed energy, but DIS-7 can handle traffic from prior versions. 
 
 #### IEEE-1278.2: Communication Services and Profiles
 
