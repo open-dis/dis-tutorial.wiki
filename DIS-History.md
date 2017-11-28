@@ -24,7 +24,6 @@ There are several documents approved in addition to the document that approves t
 
 ![IEEE DIS Documents](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/ieeeDocuments.jpeg?raw=true)
 
-This is from a 1998 document.
 
 #### IEEE-1278.1: Application Protocols
 
@@ -32,7 +31,9 @@ The IEEE-1278.1 document is the most valuable and useful standard of any of the 
 
 The first version was approved as DIS version 5, which was relatively early in the DIS program. It was early, but it let developers get to work. It ran to 138 pages.
 
-A better version game out a few years later in 1998. Standards workers came out with a better documented version of DIS; it was now numbered to version 6. The document now ran to 213 pages.
+A better version came out a few years later in 1998. Standards workers came out with a better documented version of DIS; it was now numbered to version 6. The document now ran to 213 pages. Version 6 is backwards-compatible to version 6, meaning that version 6 software can accept messages from version 5.
+
+A still better 1278.1 version came out in 2012. The document now runs to about 750 lines, and includes 
 
 #### IEEE-1278.2: Communication Services and Profiles
 
