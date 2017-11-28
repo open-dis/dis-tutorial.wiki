@@ -14,15 +14,19 @@ DARPA projects were intended to transition out of the incubator research phase a
 
 At the time of SIMNET the concept of a shared, networked environment was revolutionary. In today’s commercial game world entertainment like “Call of Duty” or “World of Tanks” routinely share environments between hosts. The companies that own these games make a lot of money selling such applications to the public, entertainment that draws in more revenue than movies. Some sources say that gaming currently makes $85 billion/year, the film industry makes $35 billion/year, and the music industry $15 billion/year.
 
-### Document Approvals
+### Documents Standardized by IEEE
 
 As mentioned, DARPA led to another organization, SISO, who developed documents that were taken to the IEEE for standards approval. These included the documents below. 
 
-Be aware that the documents may specify only some advice, which may be only partial implementations by implementors. For example IEEE-1278.1 specifies the format of dozens of Protocol Data Units (PDUs). Despite the many PDUs, the vast majority of applications will use only a few message types, and simply ignore or drop any message type that is not expected. As a result the application may handle only write a half-dozen PDUs for the application. Very often the IEEE-1278.x documents can be regarded as interesting advice, and few or no applications regard the documents as decisive or mandatory to fully implement.
+Be aware that the documents may specify only some advice, which may be only partial implementations by implementors. For example IEEE-1278.1 specifies the format of dozens of Protocol Data Units (PDUs). Despite the many PDUs, the vast majority of applications will use only a few message types, and simply ignore or drop any message type that is not expected. An application that only deals with the movement of tanks might well ignore any electronic warfare. As a result the application may only handle a half-dozen PDUs for the application. Very often the IEEE-1278.x documents can be regarded as interesting advice, and few or no applications regard the documents as decisive or mandatory to fully implement.
 
 #### IEEE-1278.1: Application Protocols
 
+The IEEE-1278.1 document is the most valuable and useful standard of any of the documents. 
+
 #### IEEE-1278.2: Communication Services and Profiles
+
+There are two versions of IEEE-1278.2, one dated in 1995 and one in 2015. Interestingly enough multicast network standards for TCP/IP as a whole had not been invented and adopted yet in 1995, so it was not mentioned in the document.
 
 #### IEEE-1278.3: Recommended Practice for DIS
 
