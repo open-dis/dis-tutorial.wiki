@@ -1,6 +1,7 @@
 ### **Tutorial Contents**
 * [I. Introduction](https://github.com/open-dis/DISTutorial/wiki/Introduction)
   * [DIS History](https://github.com/open-dis/DISTutorial/wiki/DIS-History)
+  * [Example Applications](https://github.com/open-dis/DISTutorial/wiki/DIS-App-Examples)
   * [DoD Simulation Protocols](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
   * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
 * [II. Networking](https://github.com/open-dis/DISTutorial/wiki/Networking)
