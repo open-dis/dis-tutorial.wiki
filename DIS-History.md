@@ -38,7 +38,13 @@ A still better 1278.1 version 7 of DIS came out in 2012. The document now runs t
 
 #### IEEE-1278.2: Communication Services and Profiles
 
-There are two versions of IEEE-1278.2, one dated in 1995 and one in 2015. Interestingly enough multicast network standards for TCP/IP as a whole had not been invented and adopted yet in 1995, so it was not mentioned in the document.
+There are two versions of IEEE-1278.2, one dated in 1995 and one in 2015. 
+
+The 1995 IEEE-1278.2, according to the document, "...defines the communication services required to support the message exchange described in IEEE Std 1278.1-1995. In addition, IEEE Std 1278.2-1995 provides several communication profiles that meet the specified communications requirements."
+
+The document primarily imposes a requirement for sending PDUs on the network that includes sending via TCP, sending via UDP, and a programmer-defined technique to send reliable UDP traffic. Multicast was just being adopted in 1995, but the document does mention it.
+
+Some standards for message delivery time are mentioned. For closely coupled applications about 100ms default delivery time is specified, while 300ms is considered acceptable for loosely coupled applications. 
 
 #### IEEE-1278.3: Recommended Practice for DIS
 
