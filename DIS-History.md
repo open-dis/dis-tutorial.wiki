@@ -1,3 +1,5 @@
+### DARPA, SISO, and IEEE
+
 DIS originated from a Defense Advanced Research Agency (DARPA) project in the late 1980’s called SIMNET. At the time TCP/IP and high speed networks were just getting their legs, computers and networks were becoming powerful enough to do the computational operations needed, and 3D graphics was in its infancy.
 
 A screen capture from an early SIMNET application is shown below:
@@ -11,3 +13,17 @@ The simulators of the era sometimes had displays that replicated a soldier’s v
 DARPA projects were intended to transition out of the incubator research phase and into useful, real implementations. The SIMNET project worked out many of the state information exchange issues that were needed. Once that was done it needed to be standardized and refined outside of DARPA. The organization that would eventually do this was Simulation Interoperability Standards Group (SISO) that took over development of the network protocol portion of the project, which they renamed to DIS. SISO developed DIS in a series of workshops held from 1989 to 1996. Once the protocol was developed they took the relevant documents to the IEEE standards group and achieved DIS standard approval.
 
 At the time of SIMNET the concept of a shared, networked environment was revolutionary. In today’s commercial game world entertainment like “Call of Duty” or “World of Tanks” routinely share environments between hosts. The companies that own these games make a lot of money selling such applications to the public, entertainment that draws in more revenue than movies. Some sources say that gaming currently makes $85 billion/year, the film industry makes $35 billion/year, and the music industry $15 billion/year.
+
+### Document Approvals
+
+As mentioned, DARPA led to another organization, SISO, who developed documents that were taken to the IEEE for standards approval. These included the documents below. 
+
+Be aware that the documents may specify only some advice, which may be only partial implementations by implementors. For example IEEE-1278.1 specifies the format of dozens of Protocol Data Units (PDUs). Despite the many PDUs, the vast majority of applications will use only a few message types, and simply ignore or drop any message type that is not expected. As a result the application may handle only write a half-dozen PDUs for the application. Very often the IEEE-1278.x documents can be regarded as interesting advice, and few or no applications regard the documents as decisive or mandatory to fully implement.
+
+#### IEEE-1278.1: Application Protocols
+
+#### IEEE-1278.2: Communication Services and Profiles
+
+#### IEEE-1278.3: Recommended Practice for DIS
+
+#### IEEE-1278.4: Verification, Validation, and Accreditation
