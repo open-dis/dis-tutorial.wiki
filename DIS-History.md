@@ -16,13 +16,23 @@ At the time of SIMNET the concept of a shared, networked environment was revolut
 
 ### Documents Standardized by IEEE
 
-As mentioned, DARPA led to another organization, SISO, who developed documents that were taken to the IEEE for standards approval. These included the documents below. 
+As mentioned, DARPA led to another organization, SISO, and SISO developed documents that were taken to the IEEE for standards approval. These included the documents below. 
 
-Be aware that the documents may specify only some advice, which may be only partial implementations by implementors. For example IEEE-1278.1 specifies the format of dozens of Protocol Data Units (PDUs). Despite the many PDUs, the vast majority of applications will use only a few message types, and simply ignore or drop any message type that is not expected. An application that only deals with the movement of tanks might well ignore any electronic warfare. As a result the application may only handle a half-dozen PDUs for the application. Very often the IEEE-1278.x documents can be regarded as interesting advice, and few or no applications regard the documents as decisive or mandatory to fully implement.
+Be aware that the documents may specify only some advice, and actual applications may use the standards in only a partial manner. For example IEEE-1278.1 specifies the format of dozens of Protocol Data Units (PDUs). Despite the many PDUs, the vast majority of applications use only a subset of message types, and simply ignore or drop any PDU that is not expected. An application that only deals with the movement of tanks might well ignore any electronic warfare, and the PDUs that implement it. As a result the application developers may only handle a half-dozen PDUs for the application. Very often the IEEE-1278.x documents can be regarded as interesting advice, and few or no applications regard the documents as decisive or mandatory to fully implement.
+
+There are several documents approved in addition to the document that approves the structure of messages. An image from the IEEE document of what is trying to be accomplished is below:
+
+![IEEE DIS Documents](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/ieeeDocuments.jpeg?raw=true)
+
+This is from a 1998 document.
 
 #### IEEE-1278.1: Application Protocols
 
-The IEEE-1278.1 document is the most valuable and useful standard of any of the documents. 
+The IEEE-1278.1 document is the most valuable and useful standard of any of the documents. It contains exact definitions of all the PDUs, and for some sections good descriptions of how to handle the data within. 
+
+The first version was approved as DIS version 5, which was relatively early in the DIS program. It was early, but it let developers get to work. It ran to 138 pages.
+
+A better version game out a few years later in 1998. Standards workers came out with a better documented version of DIS; it was now numbered to version 6. The document now ran to 213 pages.
 
 #### IEEE-1278.2: Communication Services and Profiles
 
