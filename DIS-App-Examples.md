@@ -54,8 +54,10 @@ We can also information from any other source on the web, such as weather foreca
 
 ### Blended Warrior
 
-Blended Warrior has been a project at the Interservice/Industry Training, Simulation and Education Conference (I/ITSEC) convention. It is the largest convention in the industry. It involves hundreds of exhibitors and vendors, and various government attendants, all trying to get their own applications working together for what may be very much the first time. Very often DIS has been used as an organizing pattern to solve this difficult problem, a problem not very different from what happens at training sites. Blended Warrior may well be more difficult. The project changes some every Blended Warrior year, and this requires new planning, while a training station is similar to that of Fort Irwin. The changes between months at Fort Irwin can be significant, but not as bad as events that change more or add many completely new applications. The academic papers published by I/ITSEC are interesting.
+Blended Warrior has been a project at the Interservice/Industry Training, Simulation and Education Conference (I/ITSEC) convention. It is the largest convention in the simulation industry. 
 
-The link is to youtube video for the 2016 event. 
+Blended Warrior involves dozens of exhibitors and vendors, and various government attendants, all trying to get their own applications working together for what may be very much the first time. Very often DIS has been used as an organizing pattern to solve this difficult problem, a problem not very different from what happens at training sites. Blended Warrior may well be more difficult. The project changes some every Blended Warrior year, and this requires new planning, while a training station is similar to that of Fort Irwin. The changes between months at Fort Irwin can be significant, but not as bad as events that change more or add many completely new applications. The academic papers published by I/ITSEC are interesting.
+
+The link is to youtube video for the 2016 event. The papers generated for each year's Blended Warrior and published by I/ITSEC are good reading.
 
 [Blended Warrior](https://www.youtube.com/watch?v=70H7ilVEETc)
