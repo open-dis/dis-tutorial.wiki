@@ -44,11 +44,13 @@ Two scenes provided, with many runways and radio stations.
 
 ### DISWebGateway
 
-DISWebGateway is a small open-dis project. The application can native DIS traffic on the network, then forward it to a web server. The web server reads the traffic and can forward it to web pages available on the server. The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways. Users can visit a site on the server and see the effect.
+DISWebGateway is a small open-dis project. The application can natively read DIS traffic on the network; the application that reads data on the network is also a WWW html web server. The web server sends the DIS traffic on to web pages, and the web pages have Javascript code. The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways, including 3D graphics, mapping, log reporting and application state, and more. Users can use their web browser to visit the server and see the effect.
 
 ![DIS Web Gateway](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/WebBasedApp.jpg?raw=true)
 
-This can be quite interesting. A web server with internet access allows access to a significant range of capabilities, including remote web-based data. The screen capture above shows an entity mapped by the Open Street Maps utility. Google maps are also supported. We can also information from any other source on the web, such as weather forecasts, traffic, and more.
+This can be quite interesting. A web server with internet access allows access to a significant range of capabilities, including remote web-based data. The screen capture above shows an entity mapped by the Google Maps library. (Note that Google charges for significant traffic that uses their library.) Open Street Maps (https://www.openstreetmap.org) is also a good tool, and fee-free. 
+
+We can also information from any other source on the web, such as weather forecasts, traffic, and more. A server attached to the open network can make use of many data sources. For applications behind protection some good sources can simply be brought inside firewalls.
 
 ### Blended Warrior
 
