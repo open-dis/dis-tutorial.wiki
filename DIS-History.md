@@ -64,11 +64,12 @@ Arguably--very, very arguably--there is some new technologies emerging related t
 
 * Content delivery services involve siting identical servers at multiple sites. For example, someone going to an Amazon server is not sent to a single web server in Seattle, Washington. Instead the client is sent to a Amazon web server that is geographically close to the client. Someone on the East Coast is sent to a server on the East Coast, and someone on the West Coast is sent to a server sited on the West Coast.  This results in lower latency to users. How this will apply to simulations is somewhat unknown, but is starting to emerge in the game industry. If nothing else, the content delivery servers can be used to deliver web page content more quickly.
 
-* Cloud computing involves running applications on virtual hosts. An ideal to to design a self-configuring operating system, install application software, and then run it at nearly unlimited sites. One can start off with a poorly performing, slow host, then move it to a more powerful host when the load increases. It is also possible to change networking and simulation architectures to run multiple hosts on a single problem. The networking to make this happen is still being investigated.
+* Cloud computing involves running applications on virtual hosts. An ideal to to design a self-configuring operating system, install application software, and then run it at nearly unlimited sites and number of hosts at each sites. One can start off with a poorly performing, slow host, then move it to a more powerful host when the load increases. It is also possible to change networking and simulation architectures to run multiple hosts on a single problem. The cloud can measure load and as a result increase or decrease the number of hosts operating. The networking to make this happen is still being investigated.
 
-Unaddressed? Yes. But it's not well researched yet, either.
-
+Unaddressed for all these situations? Off-topic? Yes. But it's not well researched yet, either. (Sorry, had to rant.)
 
 #### IEEE-1278.3: Recommended Practice for DIS
+
+DIS-1278.3 involves DIS application planning, implementation, operation, and post-operation assessment. 
 
 #### IEEE-1278.4: Verification, Validation, and Accreditation
