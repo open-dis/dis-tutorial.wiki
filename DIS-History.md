@@ -74,6 +74,16 @@ The 1278.3 standard says "This recommended practice establishes guidelines for e
 
 ![DIS Project Management](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/DISProjectManagement.jpeg?raw=true)
 
+The process here is actually quite close to what is called Distributed Simulation Engineering and Execution Process (DSEEP), also approved as IEEE-1730. 
 
+It is a quite extensive management tool for complex applications. For those managing projects, it's quite useful. 
 
 #### IEEE-1278.4: Verification, Validation, and Accreditation
+
+You just wrote a DIS application. How do you know it works?
+
+The 1278.4 document says:
+
+"This recommended practice establishes guidelines for the verification, validation, and accreditation (VV&A) of Distributed Interactive Simulation (DIS) exercises. It provides “how-to” procedures for plan- ning and conducting DIS exercise VV&A."
+
+Just because you wrote a large, complex application doesn't mean it works. 1278.4 describes operations and procedures that can be used to assess it. Assessment can be particularly useful in simulation operations; very frequently it demands frequent and small changes to the code, and any change at all to code can cause unwanted effects. 
