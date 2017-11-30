@@ -70,7 +70,9 @@ Unaddressed for all these document statements? Off-topic? Yes. But it's not well
 
 #### IEEE-1278.3: Recommended Practice for DIS
 
-The 1278.3 standard says "This recommended practice establishes guidelines for exercise management and feedback in Distributed Interactive Simulation (DIS) exercises. It provides recommended procedures to plan, set up, execute, manage, and assess a DIS exercise." It describes a series of operations to correctly implement a simulation application.
+The 1278.3 standard says "This recommended practice establishes guidelines for exercise management and feedback in Distributed Interactive Simulation (DIS) exercises. It provides recommended procedures to plan, set up, execute, manage, and assess a DIS exercise." It describes a series of operations to correctly implement a simulation application. This is described by the illustration below.
+
+![DIS Project Management](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/DISProjectManagement.jpeg?raw=true)
 
 
 
