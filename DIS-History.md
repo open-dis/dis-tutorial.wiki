@@ -66,10 +66,12 @@ Arguably--very, very arguably--there is some new technologies emerging related t
 
 * Cloud computing involves running applications on virtual hosts. An ideal to to design a self-configuring operating system, install application software, and then run it at nearly unlimited sites and number of hosts at each sites. One can start off with a poorly performing, slow host, then move it to a more powerful host when the load increases. It is also possible to change networking and simulation architectures to run multiple hosts on a single problem. The cloud can measure load and as a result increase or decrease the number of hosts operating. The networking to make this happen is still being investigated.
 
-Unaddressed for all these situations? Off-topic? Yes. But it's not well researched yet, either. (Sorry, had to rant.)
+Unaddressed for all these document statements? Off-topic? Yes. But it's not well researched yet, either. (Sorry, had to rant.)
 
 #### IEEE-1278.3: Recommended Practice for DIS
 
-DIS-1278.3 involves DIS application planning, implementation, operation, and post-operation assessment. 
+The 1278.3 standard says "This recommended practice establishes guidelines for exercise management and feedback in Distributed Interactive Simulation (DIS) exercises. It provides recommended procedures to plan, set up, execute, manage, and assess a DIS exercise." It describes a series of operations to correctly implement a simulation application.
+
+
 
 #### IEEE-1278.4: Verification, Validation, and Accreditation
