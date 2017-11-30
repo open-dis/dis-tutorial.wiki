@@ -46,6 +46,29 @@ The document primarily imposes a requirement for sending PDUs on the network tha
 
 Some standards for message delivery time are mentioned. For closely coupled applications about 100ms default delivery time is specified, while 300ms is considered acceptable for loosely coupled applications. 
 
+The 2015 1278.2 document is more extensive, particularly in multicast. The changes are focused as this:
+
+* Incorporation of rules on PDU bundling
+* Addition of section on the use of Multicast for Interest Management
+* Definition of Internet Protocol Version 4 (IPv4) multicast service profile
+* Definition of Internet Protocol Version 6 (IPv6) multicast service profile
+* Addition of rules on maximum transmission unit (MTU)
+* Reorganization of the document to aid readability and create a more logical place for new content such as IPv6 and interest management
+* Addition of annex providing guidance for using IP multicast addressing
+
+These are all good subjects that keep up with more modern practices. Multicast was just beginning to be adopted and approved in the early-to-mid 1990s, and the basic software technology is available almost everywhere today. 
+
+Arguably--very, very arguably--there is some new technologies emerging related to web servers, content delivery services, and cloud computing. The economics are often compelling, and the items mentioned above may well drive things. Changing to use these features will likely change simulation networking implementations that have not yet been explored.
+
+* Software on web servers can be much simpler and faster to deploy or update software. It lab with a thousand hosts running a low volume simulation application, how do you update or deploy the application? If the software is on every host it takes a good deal of time and effort to accomplish. On the other hand, if the applications are web based we can roll out the new software on a single web server, and ask users to go to a URL. The application runs within the web browser. This idea is similar to the current popularity of users with a web-based email client rather than email applications deployed on the host. The economic attractiveness of client-server, web-based software designs may well have latency that's higher than local peer-to-peer network architectures, but not so bad as to avoid for some types of simulations.
+
+* Content delivery services involve siting identical servers at multiple sites. For example, someone going to an Amazon server is not sent to a single web server in Seattle, Washington. Instead the client is sent to a Amazon web server that is geographically close to the client. Someone on the East Coast is sent to a server on the East Coast, and someone on the West Coast is sent to a server sited on the West Coast.  This results in lower latency to users. How this will apply to simulations is somewhat unknown, but is starting to emerge in the game industry. If nothing else, the content delivery servers can be used to deliver web page content more quickly.
+
+* Cloud computing involves running applications on virtual hosts. An ideal to to design a self-configuring operating system, install application software, and then run it at nearly unlimited sites. One can start off with a poorly performing, slow host, then move it to a more powerful host when the load increases. It is also possible to change networking and simulation architectures to run multiple hosts on a single problem. The networking to make this happen is still being investigated.
+
+Unaddressed? Yes. But it's not well researched yet, either.
+
+
 #### IEEE-1278.3: Recommended Practice for DIS
 
 #### IEEE-1278.4: Verification, Validation, and Accreditation
