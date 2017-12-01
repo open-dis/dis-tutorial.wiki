@@ -52,8 +52,7 @@ Augmented Reality newly developing software, at least in the commercial implemen
 
 The aspect of augmented reality that is different from virutal reality or NVEs is that it combines a live video feed with a computer-generated 3D display. A good example of the technology is, oddly enough, the game Pokemon running on an Apple iPhone. Examples are shown below:
 
-Problem Graphics: I_Introduction/images/pokemanCapture.jpg
-Problem Graphics: I_Introduction/images/pokemanCapture.jpg
+![Pokemon](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/pokemanCapture.jpg?raw=true)
 
 In the Pokemon game this scene involved capture of the creature through interaction with the 3D model as it was dispalyed on the live video feed. The game proved so popular there were crowds of hundreds in popular “monster” areas. The 3D model is used as a target for capture.
 
