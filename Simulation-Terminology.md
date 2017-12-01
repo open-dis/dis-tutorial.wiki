@@ -2,7 +2,7 @@ There are a number of terms floating around in the simulation world, and that’
 
 Over time it was realized that DIS could be used to achieve other goals. Everything from purely analytical applications of DIS, which assume that there is no graphical result intended at all, to augmented reality, which has some mix between live video and DIS-related graphics. Furthermore the simulations could include either a single user or a great many networked application elements.
 
-Implementation Range
+## Implementation Range
 
 The image below shows something about how graphics are used in simulation applications, for what purpose. This primarily is related to whether 3D grahics that try to create real world appearances are generated, by how many simulation hosts.
 
@@ -10,46 +10,43 @@ The image below shows something about how graphics are used in simulation applic
 
 This is primarily an attempt to define the terminology used (at least by some) when related to grahics.
 
-Analytical, No Display, Single Host
+### Analytical, No Display, Single Host
 
 Imagine a single host that creates a description of a combat operation. The simulation is so simple that there is no attempt to use more than one host to create the simulation, and what’s more the user does not care about any graphical display of what is happening in the simulation. The traffic is instead simply saved to a database, where the combat operation is assessed after the fact, textually. There’s no effort present any display to the user. What’s more, because there is only one host generating simulaton traffic it is not particularly necessary to use one of the classic features of DIS, the conversational exchange of messages between hosts.
 
 This can be thought of as the most simple simulaton example possible. The single application generates simulation operatin data, saves each message to a database, and later can play back the simulation contents. There’s no attempt to show the simulation to the users in a realistic graphics display. Instead there is perhaps some classic operations research that later assesses the saved data.
 
-Anaylytical, Multiple Hosts
+### Anaylytical, Multiple Hosts
 
 Very similar to a single analytical simulation generation host, but instead of one, the simulation may use several. DIS is more valuable in this scenario; multiple applications working together was an important feature from the start. As with other analytical operations, there is no attempt to use the traffic of the multiple simulation hosts to show anything graphical to the user. The simulation generally uses data operations to write messages to a database, and later reads the data back textually to analyze the simulation.
 
-Command and Control Graphics
+### Command and Control Graphics
 
 This is where it starts to become interestng. The simulation is presenting graphical results to users, but those graphics are not an attempt to create realistic displays. Instead the simulation graphics requirements may be met through displays of object or unit locations. The simulation users are satisfied if they can know the position of objects and units. Instead of a realistic display of a tank, the simulation requirements are satisified if there is a map-based display that shows the position of all the tanks in a unit, or the positions of several units. The objective is not to convince the user he is on the battlefield, but to show what the battlefield is up to.
 
-An very simple display of the concept that uses the web-based Open Street Maps Javascript library is shown below. DIS messages are received from the network, and the web page shows unit locations. There is no attempt to make the unit look realistic, only make its location realistic.
+An very simple display of the concept that uses the web-based Open Street Maps Javascript library is shown below. DIS messages are received from the network, and the web page shows unit locations. There is no attempt to make the unit look realistic, only assure that its map position is accurately displayed.
 
-Problem Graphics: _Introduction/images/MapDisDisplay.jpg
-Problem Graphics: _Introduction/images/MapDisDisplay.jpg
+![Problem Graphics](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/MapDisDisplay.jpg?raw=true)
 
-Virtual, Single Host
+### Virtual, Single Host
 
 This is where the application is beginning to create graphics that are, in principle or objective, similar to a live video feed. Back in the early 90’s there was an game called “DOOM”; it had a mode in which a single application showed a 3D graphics display to the user, similar to the scene shown below.
 
-Problem Graphics: (I_Introduction/images/doom-ii.jpg
-Problem Graphics: (I_Introduction/images/doom-ii.jpg
+![Single User](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/doom-ii.jpg?raw=true)
 
 This shows a chainsaw attack on a monster by the player. (DOOM used it’s own, message format, not DIS.) There need be no other host in the simulation. How realistic is it? For the early 90’s, not that bad! There are definitions of “virtual” in software development that include “not physically existing as such but made by software to appear to do so.” In this case DOOM was creating, for the 90’s, virtual grahical content, generated by a single host. Users were placed in graphics environments that were emotionally realistic for the era.
 
-Networked Virtual Environment
+### Networked Virtual Environment
 
 This is often the environment in which DIS use crops up. While the game DOOM was often running on a single host, DIS often runs on multiple hosts. The situation can be described by the term “Networked Virtual Environment.” Any simulation may have several processes on several hosts running, some of which use 3D graphics to display a virtual world. One better than that available to DOOM in 1993. Examples of the use of Networked Virtual Environment (NVE) include the book title of Mike Zyda and Sandeep Singhal’s book, “Networked Virtual Environments: Design and Implementation.” The term is widely used in academic papers.
 
 An example of a NVE (not necessarily using DIS) is below. This is an example from VR-Engage from the company MaK.
 
-Problem Grahics: I_Introduction/images/VREngage_mak.jpg
-Problem Grahics: I_Introduction/images/VREngage_mak.jpg
+![Networked Virtual Environments](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/VREngage_mak.jpg?raw=true)
 
 Note that the 3D display is a bit more realistic than that of DOOM.
 
-Augmented Reality
+### Augmented Reality
 
 Augmented Reality newly developing software, at least in the commercial implementation sense. Augmented reality started in research years ago, but is not on the verge of widespread commercial deployment. At this time the augmented reality applications may include offerings from Facebook or Microsoft’s HoloLens. There is also future augmented reality technology rumored to be offered from the companies Magic Leap and Apple, as well as future advances from existing vendors. Phones and other mobile devices are likely to be the platforms addressed.
 
