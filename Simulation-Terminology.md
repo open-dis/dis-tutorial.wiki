@@ -6,8 +6,7 @@ Implementation Range
 
 The image below shows something about how graphics are used in simulation applications, for what purpose. This primarily is related to whether 3D grahics that try to create real world appearances are generated, by how many simulation hosts.
 
-Problem Graphics: I_Introduction/images/VirtualGraphicsSpread.jpg
-Problem Graphics: I_Introduction/images/VirtualGraphicsSpread.jpg
+[Problem Graphics](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/VirtualGraphicsSpread.jpg)
 
 This is primarily an attempt to define the terminology used (at least by some) when related to grahics.
 
