@@ -58,10 +58,10 @@ In the Pokemon game this scene involved capture of the creature through interact
 
 For DoD applications one can easily imagine the 3D model of an enemy combatant that may be addressed somehow by an augmented reality application user. DoD developers are likely to supply some sort of products performing roughly this task.
 
-Video
+### Video
 
 The simulation gets a live video feed. There is no input into the feed, though the source of the feed may be selected by simulation or live data.
 
-Summary
+## Summary
 
 The most common application term in the DIS world is “Networked Virual Environment (NVE).” The objective of DIS is very often to have a 3D display presented to the simulation user that is virtually correct; a 3D world that is in principle identical to the real world, a virtually correct world. But at the same time one can’t assume DIS is unique to that. It can easily be used in an analytic simulation, or perhaps, not very long from now as the commercial market matures, a useful tool in an augmented reality simulation.
