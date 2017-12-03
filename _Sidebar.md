@@ -3,7 +3,7 @@
    * [DIS History](https://github.com/open-dis/DISTutorial/wiki/DIS-History)
    * [Example DIS Applications](https://github.com/open-dis/DISTutorial/wiki/DIS-App-Examples)
    * [DoD Simulation Protocols](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
-  * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
+   * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
 * [II. Networking](https://github.com/open-dis/DISTutorial/wiki/Networking)
 * III. DIS PDU Segment Topics
    * SISO EBV Document
