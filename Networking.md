@@ -108,7 +108,7 @@ Still, the issue is often recognizing the inherent issues among TCP. UDP, Broadc
 
 ## Language-Specific implementations
 
-Some example code that demonstates actual use of sockets is provided here. This can be inherently programming language-specific–C++ code, is not the same as Java code, which is not the same as Javascript code. The problem is that each language will have it’s own project code, and its own source code control site or download site. The DIS Tutorial you are reading is also maintained as a git repository, and it’s impractical to keep all the discussed data as well as all the example code in one repository–the download size alone would be impractical. In addition it wold be difficult to let multiple users add content to multiple sections.
+Some example code that demonstates actual use of sockets is provided here. This can be inherently programming language-specific–C++ code, which is not the same as Java code, which is not the same as Javascript code. The problem is that each language will have it’s own project code, and its own source code control site or download site. The DIS Tutorial you are reading is also maintained as a git repository, and it’s impractical to keep all the discussed data as well as all the example code in one repository–the download size alone would be impractical. In addition it wold be difficult to let multiple users add content to multiple sections.
 
 Instead the tutorial maintains links to supporting source project repositories. For example, there may be dozens of example repositories for Java source code examples in projects that show use of sockets, DIS updates, or dead reckoning. There can be matching implementations in C++ or C# in different repositories.
 
