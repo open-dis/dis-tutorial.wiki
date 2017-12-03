@@ -124,6 +124,7 @@ Start the server application first, then run the client application. The client 
 
 [Example of TCP Networks](https://github.com/mcgredonps/TcpExample.git)
 
+The example is kept at a separate web site to keep the downloading of the entire wiki somewhat reasonable.
 
 ### C++ Code Examples 
 
@@ -131,7 +132,9 @@ CPP Networking Source Code Examples once an example is deployed
 
 ### Javascript Code Examples 
 
-Javascript Networking Source Code Examples
+This is a Javascript example from the [DISWebGateway](https://github.com/open-dis/https://github.com/open-dis/DISWebGateway) project. Download the source code of the application to see the details.
+
+The 
 
 ### Summary 
 
