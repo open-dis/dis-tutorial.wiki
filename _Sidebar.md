@@ -15,7 +15,7 @@
       * Orientation
       * Dead Reckoning
       * Discovery and Exit of Entities
-* [III. DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
+* [IV. DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
 
 
  
