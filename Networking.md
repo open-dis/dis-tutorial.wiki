@@ -96,7 +96,7 @@ Multicast is the preferred solution over broadcast. Both broadcast and multicast
 
 #### Web-Based technology
 
-This term seems a little strange, and it is. In the last few years state updates have started to be sent across web technologies. The state updates are sent across web servers. How does this happen?
+This term seems a little strange, and it is. In the last few years message state updates have started to be sent across web technologies. The state updates are sent across web servers. How does this happen?
 
 In practice, the web servers are using TCP and UDP sockets, and the DoD applications are accessing the sockets via a higher level API. In effect this is an example of using a higher level API to access the same lower level TCP and UDP APIs. You can think of it as a supporting library, but with the added benefit of also being an officially approved international standard.
 
