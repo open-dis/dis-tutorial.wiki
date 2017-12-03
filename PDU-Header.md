@@ -1,0 +1,1 @@
+The PDU Header is the start at every type of PDU.
