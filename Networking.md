@@ -108,7 +108,7 @@ Still, the issue is often recognizing the inherent issues among TCP. UDP, Broadc
 
 ## Language-Specific implementations
 
-Some example code that demonstates actual use of sockets is provided here. This is inherently programming language-specific–C++ code is not the same as Java code, which is not the same as Javascript code. The problem is that each language will have it’s own project code, and its own source code control site or download site. The DIS Tutorial you are reading is also maintained as a git repository, and it’s impractical to keep all the discussed data as well as all the example code in one repository–the download size alone would be impractical. In addition it wold be difficult to let multiple users add content to multiple sections.
+Some example code that demonstates actual use of sockets is provided here. This can be inherently programming language-specific–C++ code, is not the same as Java code, which is not the same as Javascript code. The problem is that each language will have it’s own project code, and its own source code control site or download site. The DIS Tutorial you are reading is also maintained as a git repository, and it’s impractical to keep all the discussed data as well as all the example code in one repository–the download size alone would be impractical. In addition it wold be difficult to let multiple users add content to multiple sections.
 
 Instead the tutorial maintains links to supporting source project repositories. For example, there may be dozens of example repositories for Java source code examples in projects that show use of sockets, DIS updates, or dead reckoning. There can be matching implementations in C++ or C# in different repositories.
 
@@ -116,11 +116,18 @@ That’s how the code that shows examples of how networking is used are presente
 
 ### Java Code Examples 
 
-Java Networking Source Code Examples
+The first example is an example of using TCP sockets as simply as possible. In this case you can think of this as simply showing, as simply as is possible, how to write TCP socket traffic in Java. The development environment is NetBeans, which you can download for free. Two applications are written. A server accepts connections from clients, and then reads back and prints the message sent by the server.
+
+This example would have all the positives and limitations of TCP sockets. A message is being sent from one host to another host. The messages are reliable, but that means if any message is accidentally dropped by the networking system, then a wait period must expire and the TCP network will resend it. 
+
+Start the server application first, then run the client application. The client will print the text (unrelated to DIS, btw) at the client. As said, it only demonstrates the sending of a text message. DIS sent over UDP is more difficult without a library to help you.
+
+[Example of TCP Networks](https://github.com/mcgredonps/TcpExample.git)
+
 
 ### C++ Code Examples 
 
-CPP Networking Source Code Examples
+CPP Networking Source Code Examples once an example is deployed
 
 ### Javascript Code Examples 
 
