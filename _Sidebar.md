@@ -1,4 +1,4 @@
-### **Tutorial Contents**
+### Tutorial Contents
 * [I. Introduction](https://github.com/open-dis/DISTutorial/wiki/Introduction)
   * [DIS History](https://github.com/open-dis/DISTutorial/wiki/DIS-History)
   * [Example DIS Applications](https://github.com/open-dis/DISTutorial/wiki/DIS-App-Examples)
