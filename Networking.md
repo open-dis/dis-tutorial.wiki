@@ -116,6 +116,8 @@ That’s how the code that shows examples of how networking is used are presente
 
 ### Java Code Examples 
 
+#### TCP Example
+
 The first example is an example of using TCP sockets as simply as possible. In this case you can think of this as simply showing, as simply as is possible, how to write TCP socket traffic in Java. The development environment is NetBeans, which you can download for free. Two applications are written. A server accepts connections from clients, and then reads back and prints the message sent by the server.
 
 This example would have all the positives and limitations of TCP sockets. A message is being sent from one host to another host. The messages are reliable, but that means if any message is accidentally dropped by the networking system, then a wait period must expire and the TCP network will resend it. 
@@ -134,7 +136,84 @@ CPP Networking Source Code Examples once an example is deployed
 
 This is a Javascript example from the [DISWebGateway](https://github.com/open-dis/https://github.com/open-dis/DISWebGateway) project. Download the source code of the application to see the details.
 
-The 
+The example here is also using TCP sockets. This is a hangover of Javascript conventions a little while back, but using TCP sockets is no longer strictly required. See "WebRTC" for details.
+
+What DISWebGateway does is operate as both a HTTP web server and reader of UDP sockets on the native Ethernet network. This is complex for new-comers too programmers not familiar with the ideas, but what is happening is that the DISWebGateway can read DIS packets from UDP and pass them on to the web server. The web server can then forward messages to web pages over TCP sockets. In the web page the message is handled by Javascript.
+
+For details, see HTML pages in the directory named "content." Included in some of the pages is a Javascript implementation of DIS.
+
+This is from the googleStreetMap.html web file. There is a similar file that works for OpenStreetMap, a provider of map data that does not charge.
+
+First of all, setting up a location to find another end to the TCP server. We want to hook up to a TCP partner. If we send a message there, the server will send the same message to any other participants, including UDP on the native network.
+
+~~~
+var WEBSOCKET_URL="ws://localhost:8282";
+var websocket;
+~~~
+
+Javascript is odd in that it cannot wait for every function to be called. Instead, the original object has methods called whenever the Javascript object, such as a WebSocket, is later prepared to handle the call. These methods handle such operations as becoming available to be written too once the socket write operational.
+
+~~~
+// Set the format we want to use to receive binary messages
+            websocket.binaryType = 'arraybuffer';
+            
+            // Attach functions to the the web socket for various events
+            websocket.onopen = function(evt){console.log("Opened websocket");};//console.log("websocket onopen");};
+            websocket.onclose = function(evt){console.log("websocket close", evt);};
+            websocket.onerror = function(evt){console.log("websocket error", evt.data);};
+~~~
+
+One of the important actions is acting on operations when we receive them from the WebSocket. That's an example of this function, which is called whenever a message arrives:
+
+~~~
+            /** Handle the messages sent from the server to us here. We receive binary
+             * DIS from the server over the web socket.
+             * @param {event} evt The receive event object. Contains the binary data to decode
+             */
+            websocket.onmessage = function(evt)
+            {               
+               // Factory object for creating new PDUs from binary data
+               var pduFactory = new dis.PduFactory();
+               
+               // InputStream is modeled on a Java input stream. Pass it binary data,
+               // and we will read through it, while input stream maintains a current
+               // place marker
+               var disMessage = pduFactory.createPdu(evt.data);
+               
+               // You can trap the various types of PDU here, and
+               // probably call a specific function to handle each
+               // type of message. For now we return on everything but
+               // espdus. 
+               
+               if(disMessage.pduType != 1)
+                   return;
+                 
+               // Retrieve the entity ID from the DIS message, convert it to a JSON
+               // string, and then use that as a sleazy key into a "hash table" consisting
+               // of object attributes.
+               
+               var entityID = disMessage.entityID;
+               var eidString = JSON.stringify(entityID);
+               
+               // Convert from DIS global coordinates to latitude/longtitude
+               var latLonAlt = conversion.convertDisToLatLongInDegrees(disMessage.entityLocation);
+               
+               // We have an attribute on this object named the JSON text string, with a
+               // value of the marker data. Look that up.
+               var theMarker = allEntities[eidString];
+               
+               // If it's not found, that means it's the first time we've heard of it. Create
+               // a new one.
+               
+               if(theMarker === undefined)
+               {
+                   theMarker = {};
+                   var entityMarking = disMessage.marking.getMarking();  
+               }
+~~~
+
+Deleted from the code above is mainly how to deal with Google Street Maps. The coding seems strange to non-Javascript code, but is quite apparent. Javascript operates as a single-threaded web page, and to Java or C++ programmers appears to be different. 
+
 
 ### Summary 
 
