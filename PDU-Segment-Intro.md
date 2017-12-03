@@ -4,5 +4,5 @@ As another example, every DIS PDU (full message) contains a "header" section whi
 
 That's one part of it. Another is explaining what is happening with time between messages and other architectural choices. These will be discussed as well.
 
-Unfortunately, this section can be long and involved. On the other hand, when it comes to explain a full PDU with several of these fields, it's easier than that. 
+Unfortunately, this section can be long and involved. On the other hand, when it comes to explain a full PDU with several of these fields, it's easier than that, and the explanations can be used in several PDUs. 
 
