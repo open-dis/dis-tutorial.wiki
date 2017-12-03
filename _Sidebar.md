@@ -5,8 +5,7 @@
   * [DoD Simulation Protocols](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
   * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
 * [II. Networking](https://github.com/open-dis/DISTutorial/wiki/Networking)
-* [III. DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
-* IV. DIS PDU Segment Topics
+* III. DIS PDU Segment Topics
    * SISO EBV Document
    * Entity Header
    * Entity Information
@@ -16,5 +15,7 @@
       * Orientation
       * Dead Reckoning
       * Discovery and Exit of Entities
+* [III. DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
+
 
  
