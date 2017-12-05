@@ -1,6 +1,6 @@
 In a single simulation there may be hundreds or more of entities. These are items that can be moved by a DIS simulation. The central problem is tying the entities to a unique ID that the game can use.
 
-Entity Identifiers
+## Entity Identifiers
 
 A simulation may have hundreds or even thousands of entities in one virtual world. As a practical matter we need a way to uniquely identify each entity in the world. Before we can inform an entity that its position has been updated we need a way to uniquely identify the entity.
 
@@ -8,10 +8,12 @@ When DIS was designed a goal was for it to not have a central server. Simulation
 
 The simulation manager can during the planning phase assign identifiers for the site and application. For example, the simulation manager can specify these values for sites:
 
-Site	ID			
-Norfolk	17			
-29 Palms	23			
-China Lake	42			
+|Site|	ID |
+|----|-----|		
+| Norfolk | 17 |		
+| 29 Palms |	23	|		
+| China Lake |	42	|	
+	
 The numbers are arbitrary, but need to be agreed upon by all simulation participants. Likewise, the simulation manager can define some arbitrary values for applications:
 
 Application	ID			
