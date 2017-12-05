@@ -26,8 +26,13 @@ The final value of the Entity ID triplet is the entity value.
 
 For example, a JCATS simulation at Norfolk that creates an entity may have an entity ID of (17, 82, 4576). A VBS3 simulator at China Lake may have an entity ID of (42, 101, 8472).
 
+|Site |Application | Entity |
+|-------| --- | --- | 
+| 42 | 101 | 8472|
+| 17 | 82 | 4576 |
+
 This algorithm minimizes the conflicts that may occur. Instead of selecting from a large, single ID space, simulations only need to deconflict IDs at a single site, within a single application. The final value of the triplet, the entity number, is often selected randomly within the range of 1 to the maximum unsigned short value, 65535. Often simply a random selection from such a large ID space is good enough to prevent conflicts. More careful programmers can check to see if that full record entity ID has already been selected by another application. They can simply listen to see if the entity ID is currently being used by any other simulator. Or they could have clients only at China Lake and have VBS3 installed talk to a server that assigns unused numbers. 
 
-This algorithm relies in part on consistent application of site and application IDs. For a single application at a single site, such as VBS3, coordinating site and application IDs is not as difficult.  Multiple 
+This algorithm relies in part on consistent application of site and application IDs. For a single application at a single site that is not set up as global, coordinating site and application IDs is not as difficult.  
 
 At the time DIS was designed servers were still somewhat exotic software. In this day and age it is trivially easy to set up a web server that can provide the service of handing out unique IDs. A designer replicating DIS today would almost certainly choose this technique, mostly because they already knew how to handle web designs. The installed base is what it is. 
