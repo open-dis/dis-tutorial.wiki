@@ -1,0 +1,1 @@
+In a single simulation there may be hundreds or more of entities. These are items that can be moved or 
