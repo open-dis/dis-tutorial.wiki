@@ -9,7 +9,7 @@
    * [PDU Headers](https://github.com/open-dis/DISTutorial/wiki/PDU-Headers)  
    * SISO EBV Document
    * Entity Header
-   * Entity Information
+   * PDU Section Information
       * Entity Indentifiers
       * Entity Types
       * Coordinate Systems
