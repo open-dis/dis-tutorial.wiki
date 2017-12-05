@@ -10,7 +10,7 @@
    * SISO EBV Document
    * Entity Header
    * PDU Section Information
-      * Entity Indentifiers
+      * [Entity Identifiers](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers)
       * Entity Types
       * Coordinate Systems
       * Orientation
