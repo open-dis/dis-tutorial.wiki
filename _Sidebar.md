@@ -11,7 +11,7 @@
    * Entity Header
    * [PDU Section Information](https://github.com/open-dis/DISTutorial/wiki/PDU-Section-Information)
       * [Entity Identifiers](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers)
-      * Entity Types
+      * [Entity Types](https://github.com/open-dis/DISTutorial/wiki/Entity-Types)
       * Coordinate Systems
       * Orientation
       * Dead Reckoning
