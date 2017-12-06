@@ -38,4 +38,6 @@ SISO maintains the value of record fields. The SISO list is fast working to aid 
 
 SISO defines hundreds of devices, including tanks, aircraft carrier ships, rifles, box cars, radios, and more. 
 
-Clients can read incoming PDUs, decode them, and make use of them. One of the things that can happen is that two simulations are 
+Clients can read incoming PDUs, decode them, and make use of them. One of the things that can happen is that two simulations share similar entity types--perhaps one with M1A2 tanks with anti-mine plows, while the other simulation does not have plow-equipped tanks. Which means they can't work directly together. One way to solve that problem is to write "gateways" that change the UDP PDUs--put the simulations on two networks with a connector between their networks. The PDU is sent, and the entity type changed slightly so other simulations can communicate.
+
+SISO's product to help DIS work is known as Enumeration and Bit Encoded Values (EBV). It is very widely used, and not only by DIS. Most other DoD protocols, including HLA RPR-FOM and TENA, also use the SISO document.
