@@ -14,7 +14,7 @@ The DIS position system solved problems most computer entertainment games didn't
 
 The coordinate system looks like this:
 
-![DIS Coordinate System](https://github.com/open-dis/DISTutorial/blob/master/tutorial/V_DIS_Messages/3DGlobal.jpeg)
+![DIS Coordinate System](https://github.com/open-dis/DISTutorial/blob/master/tutorial/V_DIS_Messages/3DGlobal.jpeg?raw=true)
 
 
 
