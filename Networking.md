@@ -8,7 +8,7 @@ Many programmers are familiar with TCP/IP, but not in the context of a distribut
 
 Transmission Control Protocol / Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer.
 
-TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference, by Charles M. Kozierok, and TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition), by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier.
+TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier.
 
 ### Overview 
 
