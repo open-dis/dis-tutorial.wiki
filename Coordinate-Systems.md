@@ -16,5 +16,4 @@ The coordinate system looks like this:
 
 ![DIS Coordinate System](https://github.com/open-dis/DISTutorial/blob/master/tutorial/V_DIS_Messages/3DGlobal.jpeg?raw=true)
 
-
-
+The graphics have some hints about how complex things can get. The earth is not a perfect sphere, to begin with. The shape of the surface of the earth is oblate spheroid. We need both a coordinate system to specify the (X, Y, Z) and an agreement on where the surface of the earth is. Different nations often use different oblate spheroids, but DIS uses 
