@@ -80,6 +80,18 @@ What the early designers of TCP/IP did was pick a special IP to describe “This
 
 So long as all the simulation participants are present on same network, using broadcast can dramatically reduce the bandwidth used.
 
+##### UDP Broadcast Send & Receive Examples
+
+The source code at the links below show DIS packets being sent in a Netbeans Java program. One sends PDUs, while the other receives.
+
+This github project demonstrates decoding DIS broadcast messages:
+
+[Java Receive and Decode DIS PDUs](https://github.com/mcgredonps/DisReceiver)
+
+And this Java program demonstrates sending PDUs.
+
+[Java Send PDUs](https://github.com/mcgredonps/DisSender)
+
 #### UDP Multicast
 
 Broadcast was used from early on, but in the mid-90’s a technology called multicast started to be used. Multicast is more powerful and flexible than using broadcast addressing.
