@@ -37,4 +37,4 @@ A number of programmers take the use of examining the list of entities. They lis
 
 This algorithm relies in part on consistent application of site and application IDs. For a single application at a single site that is not set up as global, coordinating site and application IDs is not as difficult.  
 
-At the time DIS was designed servers were still somewhat exotic software. In this day and age it is trivially easy to set up a web server that can provide the service of handing out unique IDs. A designer replicating DIS today would almost certainly choose this technique, mostly because they already knew how to handle web designs. The installed base today is what it is. 
+At the time DIS was designed servers were still somewhat exotic software. In this day and age it is easy to set up a web server that can provide the service of handing out unique IDs. A designer replicating DIS today might choose this technique because web architecture is so widespread. The installed base today is what it is. 
