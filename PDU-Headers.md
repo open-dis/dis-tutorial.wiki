@@ -2,18 +2,18 @@
 
 There are dozens of PDUs, but remember that every one of them in DIS starts with the same few fields. You can think of the header as the superclass that all subclasses possess.  Remember again that the programming language representation of the problem in DIS can work with any network traffic. The language implementation need not have inheritance in their language.
 
-| Field Name | Data Type |
-|------------|-----------|
-| Protocol Version | 8 bit enumeration |
-| Exercise ID | 8 bit unsigned integer |
-| PDU Type | 8 bit enumeration |
-| Protocol Family | 8 bit integer |
-| Timestamp | 32 bit unsigned integer |
-| Length | 16 bit unsigned integer |
-| PDU Status | 8 bit record |
-| Padding | 8 bits unused |
+| Field Name | Data Type | Purpose |
+|------------|-----------|---------|
+| Protocol Version | 8 bit enumeration | What version of DIS |
+| Exercise ID | 8 bit unsigned integer | ID if this simulation |
+| PDU Type | 8 bit enumeration | Type of message |
+| Protocol Family | 8 bit integer | Group PDU belongs to |
+| Timestamp | 32 bit unsigned integer | Time PDU was sent |
+| Length | 16 bit unsigned integer | How many bytes in message |
+| PDU Status | 8 bit record | Used to add information to certain PDUs |
+| Padding | 8 bits unused | Unused, save for later designs |
 
-This fields are at the start of every one of the dozens of PDUs. The the values inside these fields vary. An Entity State PDU will always have a "pdu type" field value of 1, "Fire PDU," involving shooting at others, will always have a PDU type value of 2, and so on.
+This fields are at the start of every one of the dozens of PDUs. The the values inside these fields vary. An Entity State PDU will always have a "PDU type" field value of 1, the "Fire PDU," involving shooting at others, will always have a PDU type value of 2, and so on.
 
 ### Protocol Version
 
