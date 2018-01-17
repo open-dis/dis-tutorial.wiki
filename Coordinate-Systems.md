@@ -141,7 +141,7 @@ We can place an entity in the world, but how do we know which way it's facing? I
 
 The record expressing orientation has fields for psi, theta, and phi. These represent angles, expressed in radians, in the entity's global coordinate system. First, rotate psi radians around the z-axis which points out the north pole in the DIS coordinate system. Then rotate theta radians around the y-axis, and finally phi radians around the x-axis. The final state, after three rotations, is shown in the image below:
 
-
+![Rotation](https://github.com/open-dis/DISTutorial/blob/master/images/EulerAngles.jpg)
 
 The Austalian Defense Force has published a fine paper on the mathematics involved, including the use of quaternions to aid in computation. See the Kok paper below in "further readings."
 
