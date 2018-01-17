@@ -8,15 +8,18 @@ DIS is transmitting state information about entities in the world, and the most 
 The technology that games are similar to what the military simulation applications use, and the solution games apply to the coordinate system problem can illustrate a few things. First person like Call of Duty, World of Warcraft or Skyrim move entities in 3D worlds, just as military simulations do. The games use a 3D graphics library to position and render entities, perhaps OpenGL, Direct3D, Web3D, or the higher level higher game engine graphics such as OpenSimulator, Lumberyard, or Unreal. The graphics package has to use a master coordinate system to position entities and then draw them. Figure x is a screen capture from the Blender 3D tool that shows the simplest possible situation: a cube that's offset a few units from the universal coordinate system's origin. The overall coordinate system origin is at the intersection of the blue and red lines, and the cube has an additional, local coordinate system set at its center.
 
 
+![Simple Coordinate System](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/rectilinearPosition.jpeg)
 
 Figure x
+
 At this point the "what coordinate system?" question seems to have a simple answer. Simplicity is a virtue in programming, so we'll describe the game world using a coordinate system that assumes the world is infinitely flat in all directions. World of Warcraft can lay out the villages and roads used in their world on a surface that's flat, and we'll pick a Cartesian master coordinate system that can be used to describe the position of everything. We'll pick a place to put the origin, and then we can describe the position of any feature in the world fairly directly. This makes the math involved not so bad.
 
 We can also use other coordinate systems that are helpful for an player. A game engine used by a player viewing the game from a street in the village of Goldshire might find it helpful for there to be a local coordinate system with a nearby origin. See figure x.
 
-
+![Different Positions](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/multipleCoordinateAxes.jpg)
 
 Figure x
+
 There's a master, global coordinate system, but we can also set up other coordinate systems because this usually makes various programming tasks simpler. There's some math involved to express a new coordinate system in terms of the master coordinate system, but it's not all that bad. If you didn't sleep through the linear algebra class you can probably pull it off.
 
 ## Real World Coordinate Systems
@@ -29,7 +32,7 @@ There are other problems. In an LVC environment, we're trying to pull together i
 
 Imagine a virtual vehicle driving through a town. The vehicle is being rendered in a game engine that's using a conventional Cartestian coordinate system that is flat and rectilinear. We're using the web as a source of position data for real items in the world, and as anyone who has used Google Maps can attest those positions are almost always described in terms of latitude, longitude, and altitude. We want to be able to look up while inside the game and see the position of a constructively simulated satellite overhead, and the position of that satellite's orbit may be described using Keplerian orbital elements. We also want to arrive at a destination that's specified in MGRS. At the same time we are shot at by a simulated artillery fire system that's 30 KM away, so the curvature of the earth can't be ignored.
 
-We're trying to integrate positions of entities that are described by multiple coordinate systems and the organizations that describe the position of things in the world don't know or care what our simulation is using as a coordinate system. The system World of Warcraft uses--a flat, rectilinear coordinate system for their entire game world--falls apart when it is integrated with data that comes from an ellipsoid-shaped world. (At least if you're not a member of the Flat Earth Society.)
+We're trying to integrate positions of entities that are described by multiple coordinate systems and the organizations that describe the position of things in the world don't know or care what our simulation is using as a coordinate system. The system World of Warcraft uses--a flat, rectilinear coordinate system for their entire game world--falls apart when it is integrated with data that comes from an ellipsoid-shaped world. (At least if you're not a member of the [Flat Earth Society](https://theflatearthsociety.org/home/).)
 
 So what coordinate system should be used by simulations to integrate all these data sources, while also making game graphics workable?
 
