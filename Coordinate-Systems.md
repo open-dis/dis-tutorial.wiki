@@ -1,7 +1,7 @@
 
 # Coordinate Systems 
 
-DIS is transmitting state information about entities in the world, and the most important state information is usually where the entities are and which direction they're pointing-their position in the world. This brings up an obvious but important question: what coordinate system should we use to describe an entity's location? It's a trickier question than one might think at first. There's a simple solution that can be used in games, but that doesn't work well with real world position data. There's a much more complex answer that can be used to describe the position of items in the real world, but even that solution has a series of problems.
+DIS is transmitting state information about entities in the world, and the most important state information is usually where the entities are and which direction they're pointing. In short, where the entity is. This brings up an obvious but important and difficult question: what coordinate system should we use to describe an entity's location? It's a trickier question than one might think at first. There's a simple solution that can be used in games, but that doesn't work well with real world position data. There's a much more complex answer that can be used to describe the position of items in the real world, but even that solution has a series of problems.
 
 ## Game Coordinate Systems
 
@@ -111,7 +111,7 @@ Especially in naval simulations it's popular to describe the position of entitie
 
 To convert latitude, longitude, and altitude to the DIS geocentric ("Earth-Centered, Earth Fixed") coordinate system:
 
-
+![Equations](https://github.com/open-dis/DISTutorial/blob/master/images/LatLonAltToECEF.jpg)
 
 Remember, angles are in radians here. Alpha is latitude, omega is the longitude, a is the semi-major axis of the WGS-84 specification, 6378137, and b, the semi-minor axis of WGS-84, is 6356752.3142.
 
@@ -119,13 +119,15 @@ Converting from DIS coordinates to latitude, longitude, and altitude is a little
 
 First, longitude:
 
+![Longitide](https://github.com/open-dis/DISTutorial/blob/master/images/LongitudeFromXYZ.jpg)
 
 Next, latitude. This can be done iteratively for better precision but one iteration gives about five decimal places of accuracy:
 
-
+![Latitide](https://github.com/open-dis/DISTutorial/blob/master/images/LatitudeFromXYZ.jpg)
 
 Finally, altitude:
 
+!Altitide}(https://github.com/open-dis/DISTutorial/blob/master/images/AltitudeFromXYZ.jpg)
 
 ## By "Give Me the Equation" I Meant "Give Me the Source Code"
 
