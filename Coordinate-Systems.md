@@ -40,7 +40,7 @@ DIS is used in many domains, including sea, subsurface, air, land, and space. If
 
 DIS chose to use a Cartesian coordinate system with its origin at the center of the earth, and to use meters as the unit of measurement. The X-axis of this coordinate system points out from the center of the earth and intersects the surface of the earth at the equator and prime meridian. The Y-axis likewise intersects the earth's surface at the equator, but at 90 degrees east longitude. The Z-axis points up through the north pole. This coordinate system rotates with the earth; it is sometimes called "Earth-Centered, Earth-Fixed" (ECEF).
 
-
+![ECEF Coordinate System](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/DISCoordinateSystem.jpg)
 
 This gives us a rectilinear coordinate system with an origin at the center of the earth. With some math (described later) we can now position an entity on the surface of the earth. The World of Warcraft solution is admirably simple but not realistic, while the DIS coordinate system and description of the world is more complex, but more useful.
 
