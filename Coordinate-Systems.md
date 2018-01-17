@@ -81,7 +81,7 @@ Figure X. (two curves, describe a surface. same lat/lon, different 3D positions.
 
 How big of a deal is this? Some of the datums described above could result in a difference of up to 200 m from WGS-84. If you place a map that uses one of those datums into an environment that assumes WGS-84 you'll see terrain feature discrepancies even though latitude and longitude for the feature are identical on the two maps. There may be differences of hundreds of meters. This is illustrated in the figure below. The position of the Texas capitol building is described using identical latitude and longitude on all maps, but because the model for the shape of the earth differs between the maps, the position of the capitol building also differs.
 
-![Different shapes of earth]{https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/datumDifferences.png}
+![Different shapes of earth](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/datumDifferences.png)
 
 Figure x
 
