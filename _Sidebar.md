@@ -15,6 +15,7 @@
       * [Coordinate Systems](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems)
       * Orientation
       * Dead Reckoning
+   * DIS Design 
       * Discovery and Exit of Entities
 * [IV. DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
 
