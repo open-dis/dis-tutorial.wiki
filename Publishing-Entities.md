@@ -23,3 +23,7 @@ Other applications add information as ESPDUs arrive. They will decode the ESPDU 
 ### Discovering Removed Entities
 
 What if someone pulls the plug on a computer emitting ESPDUs? We want to discover that elsewhere because we wont be able to interact with the entity. We can accomplish this fairly easily by eliminating the entity ID from local list or database of entities. If we don't hear from the heartbeat for that entity for three or four heartbeat periods, then it is likely the entity application on the other host is dead. We simply remove the entity from our display.
+
+### Overall
+
+Using the heartbeat method to add and remove entities from the local display is simple and direct. Overall it does add bandwidth use, since a site with many entities will add a lot of traffic every five seconds, but simplicity in simulation can be difficult to find. 
