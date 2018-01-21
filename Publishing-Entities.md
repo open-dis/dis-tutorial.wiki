@@ -6,7 +6,10 @@ In DIS this is done in a simple way, though it may make an inefficient use of ba
 
 Let's assume a weapon is being simulated in DIS. The tank is controlled by a person at a user control station that allows him to drive and to fire the cannon. How do other hosts, also performing the same simulation, learn about the tank driven by this host? 
 
-There are some issues here. For example, what if we've had the full simulation up for an hour, and a new application has started? We can't just grab a list of all the other entities in the simulation; that changes over time. The application joining must also get a full list of the entities of the simulation. 
+There are some issues here. For example, what if we've had the full simulation up for an hour, and a new application just started? We can't just grab a list of all the other entities in the simulation; that changes over time, and doesn't tell us whether the application is active. The application joining must also get a full list of the entities of the simulation. 
 
 Using the Entity State PDU (ESPDU) makes this fairly straight forward. As you recall, or read about in the ESPDU session, the ESPDU contains information such as the [Entity ID](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers).
 
+The entity ID must be unique to each entity in the simulation. Each application maintains a list of all entity IDs from ESPDUs it has seen on the screen. When a new application starts it simply begins sending ESPDUs. All other applications should receive the ESPDU and check to see if the entity is already in the list. If not, it can be added, and in the local application added as a simulation entity.
+
+Of course, a PDU message may be dropped if sent by UDP networks, and that is the recommended DIS transport method. There is no guarantee a UDP message sent will be delivered. One way to prevent this is to send a lot of PDU messages, such as the ESPDU, and to do it frequently. That's what DIS does. i
