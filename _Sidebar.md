@@ -16,7 +16,7 @@
       * Orientation
       * Dead Reckoning
    * DIS Design 
-      * Discovery and Exit of Entities
+      * [Discovery and Exit of Entities](https://github.com/open-dis/DISTutorial/wiki/Publishing-Entities)
 * [IV. DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
 
 
