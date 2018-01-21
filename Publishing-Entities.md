@@ -1,5 +1,7 @@
 ## Publishing and Removing Entities
 
+### Publishing Entities
+
 Typically one host publishes information about an entity--perhaps a tank, a ship, or an aircraft. We want to make information about this entity made available to others, which may be a host across the lab or across the continent. How?
 
 In DIS this is done in a simple way, though it may make an inefficient use of bandwidth. Remember, DIS is a peer-to-peer architecture--no central server server is assumed to exist. Hosts learn about entities but not by contacting a central server. 
@@ -16,4 +18,8 @@ Of course, a PDU message may be dropped if sent by UDP networks, and that is the
 
 DIS works in a "heartbeat" mode for ESPDUs; the ESPDU with entity information must be sent at least every few seconds. For example, a tank parked in a fighting position and not moving at all must send an ESPDU every 5 seconds, while a minefield is required to send one at least once a minute. The application may choose to send more frequently, but must send at the minimum rate. Even if the first UDP message that contains an ESPDU is dropped, a new message will be send in usually about five seconds.
 
-Other applications add information as ESPDUs arrive. 
+Other applications add information as ESPDUs arrive. They will decode the ESPDU message and use that information to add the entity to views in their own displays.
+
+### Discovering Removed Entities
+
+What if someone pulls the plug on a computer emitting ESPDUs? We want to discover that elsewhere because we wont be able to interact with the entity. We can accomplish this fairly easily by eliminating the entity ID from local list or database of entities. If we don't hear from the heartbeat for that entity for three or four heartbeat periods, then it is likely the entity application on the other host is dead. We simply remove the entity from our display.
