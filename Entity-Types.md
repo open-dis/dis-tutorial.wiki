@@ -1,4 +1,6 @@
-You receive a message about a particular entity. How do you choose to draw the entity that you have been informed of? This is done with multi-value records and the semantic meaning of values 
+You receive a message about a particular entity. How do you choose to draw the entity that you have been informed of? We need some way to convert the information in the message, typically the Entity State PDU (ESPDU) in a way that tells us what type of entity it is. This is done with multi-value records and the semantic meaning of values in fields.
+
+
 
 | Field Name | Field Size |
 |-------|------|
