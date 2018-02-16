@@ -1,0 +1,1 @@
+All of the fields in DIS messages contain binary, numeric fields. But the fields are often not quantitative. Instead a field is often used for identity. For example a field in all Protocol Data Units (PDUs) also contains a field that has a value of 
