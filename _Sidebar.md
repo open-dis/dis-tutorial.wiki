@@ -6,6 +6,7 @@
    * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
 * [II. Networking](https://github.com/open-dis/DISTutorial/wiki/Networking)
 * III. [DIS PDU Segment Topics](https://github.com/open-dis/DISTutorial/wiki/PDU-Segment-Intro)
+   * [Enumeration Values](https://github.com/open-dis/DISTutorial/wiki/Enumerations-for-Simulation-Interoperabilty)
    * [PDU Headers](https://github.com/open-dis/DISTutorial/wiki/PDU-Headers)  
    * SISO EBV Document
    * Entity Header
