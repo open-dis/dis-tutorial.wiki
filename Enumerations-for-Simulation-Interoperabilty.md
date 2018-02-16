@@ -15,3 +15,15 @@ We also want to handle object types correctly as well. Does this message interna
 |------|--------|---------|----------|-------------|----------|
 | 1    | 1      | 225     | 1        | 3           |          |
 
+When we encounter these values in a PDU in the field we know we are talking about an M1A2 tank. Likewise, a T-72 tank in the same type of PDU would look like this:
+
+| Kind | Domain | Country | Category | Subcategory | Specific |
+|------|--------|---------|----------|-------------|----------|
+| 1    | 1      | 222     | 1        | 2           | 12       |
+
+This identifies a Russian T-72 tank with mine plows. There's nothing that makes 222 inherently Russian, nor anything that makes 225 American. The numbers are arbitrary, but everyone should agree on the semantic value in this context and in this record.
+
+What would be terrible is having all participants in a simulation agree to new semantics for every simulation. We want a pre-established set of enumerated values.
+
+
+
