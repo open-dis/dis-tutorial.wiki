@@ -25,5 +25,6 @@ This identifies a Russian T-72 tank with mine plows. There's nothing that makes 
 
 What would be terrible is having all participants in a simulation agree to new semantics for every simulation. We want a pre-established set of enumerated values.
 
+SISO has worked on this problem by creating and maintaining the lists of arbitrary numbers. The nature of the world is such that it may, over a short period, add new vehicles or weapons. But the definition of the DIS protocol is approved by IEEE, and it may take years to approve a standard of that nature. SISO defined the "Reference for Enumerations for Simulation Interoperability", a document that can be relatively easily updated. 
 
-
+An example of this document is named SISO-REF-010, and are available at [SISO](https://www.sisostds.org/DigitalLibrary.aspx?EntryId=30780)
