@@ -8,7 +8,6 @@
 * III. [DIS PDU Segment Topics](https://github.com/open-dis/DISTutorial/wiki/PDU-Segment-Intro)
    * [Enumeration Values](https://github.com/open-dis/DISTutorial/wiki/Enumerations-for-Simulation-Interoperabilty)
    * [PDU Headers](https://github.com/open-dis/DISTutorial/wiki/PDU-Headers)  
-   * SISO EBV Document
    * Entity Header
    * [PDU Section Information](https://github.com/open-dis/DISTutorial/wiki/PDU-Section-Information)
       * [Entity Identifiers](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers)
