@@ -110,3 +110,4 @@ Given the technology of the era, the architects of DIS were visionary. Even deca
 
 == TODO ==
 1. Get the entry-level wiki link to automatically load the Introduction page.
+2. Design and add a Custom Footer for all wiki pages.
