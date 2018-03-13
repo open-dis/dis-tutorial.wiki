@@ -1,1 +1,0 @@
-Click on the table of contents to the right.
