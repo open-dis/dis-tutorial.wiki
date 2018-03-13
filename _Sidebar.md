@@ -8,7 +8,7 @@
 * III. [DIS PDU Segment Topics](https://github.com/open-dis/DISTutorial/wiki/PDU-Segment-Intro)
    * [Enumeration Values](https://github.com/open-dis/DISTutorial/wiki/Enumerations-for-Simulation-Interoperabilty)
    * [PDU Headers](https://github.com/open-dis/DISTutorial/wiki/PDU-Headers)  
-   * [Entity Header](https://github.com/open-dis/DISTutorial/wiki/entity-headers)
+   * [Entity Header](https://github.com/open-dis/DISTutorial/wiki/entity-header)
    * [PDU Section Information](https://github.com/open-dis/DISTutorial/wiki/PDU-Section-Information)
       * [Entity Identifiers](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers)
       * [Entity Types](https://github.com/open-dis/DISTutorial/wiki/Entity-Types)
