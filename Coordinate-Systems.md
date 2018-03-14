@@ -143,9 +143,9 @@ The record expressing orientation has fields for psi, theta, and phi. These repr
 
 ![Rotation](https://github.com/open-dis/DISTutorial/blob/master/images/EulerAngles.jpg)
 
-The Austalian Defense Force has published a fine paper on the mathematics involved, including the use of quaternions to aid in computation. See the Kok paper below in "further readings."
+The Austalian Defense Force has published a fine paper on the mathematics involved, including the use of quaternions to aid in computation. See the Kok paper below in the further readings section.
 
-https://discussions.sisostds.org/index.htm?A3=ind0210&L=Z-ARCHIVE-SISO-ENUM-2002&E=quoted-printable&P=7277&B=--&T=text%2Fhtml;%20charset=UTF-8&pending=
+[Another explanation here.](https://discussions.sisostds.org/index.htm?A3=ind0210&L=Z-ARCHIVE-SISO-ENUM-2002&E=quoted-printable&P=7277&B=--&T=text%2Fhtml;%20charset=UTF-8&pending=)
 
 Consider two cases: we want convert a position and orientation of a vehicle at the Naval Postgraduate School in Monterey to the standard used by DIS, and convert the values we get from DIS in a state update to position, with roll, pitch, and heading. It's at 36.5973° N, 121.8731° W, altitude 5 m, and it's pointing +20 degrees from north, with a 5° roll and a 10° pitch.
 
@@ -160,18 +160,12 @@ In addition to the global coordinate system, which are used to position entities
 The local coordinate systems x-axis points out the front of the entity, the y-axis out the right hand side, and the z-axis points down, in a conventional right-handed coordinate system arrangement.
 
 ## Further Reading
-Sedris SRM package: Sedris SRM site
 
-SRM Tutorial: Youtube Tutorial
-
-SRM Tutorial, hardcopy: Hardcopy slides
-
-DTIC manual for coordinate system transformations: DTIC Manaul
-
-Coordinate System Transformation theory: Book Chapter
-
-"Using rotations to build aerospace coordinate systems", Kok: Australian Defence Force paper
-
-WGS precision: https://tools.ietf.org/html/rfc7946
-
-Datums effect on positons: http://www.geo.utexas.edu/courses/371c/Lectures/Fall14/Datums_GCSs_Spring14.pdf
+[Sedris SRM](http://www.sedris.org/srm_desc.htm)<br>
+[SRM Tutorial: YouTube Tutorial](https://www.youtube.com/watch?v=K5Rnkfa3XmU)<br>
+SRM Tutorial, hardcopy: Hardcopy slides<br>
+[Handbook for Transformation of Datums, Projections, Grids, and Common Coordinate Systems (pdf)](www.dtic.mil/dtic/tr/fulltext/u2/a478730.pdf)<br>
+[Coordinate Systems and Coordinate Transformations](ads.harvard.edu/books/1989fcm..book/Chapter2.pdf)<br>
+"Using rotations to build aerospace coordinate systems", Kok: Australian Defence Force paper<br>
+[WGS Precision](https://tools.ietf.org/html/rfc7946)<br>
+[Geographic Datums & Coordinates, UT Austin](http://www.geo.utexas.edu/courses/371c/Lectures/Fall14/Datums_GCSs_Spring14.pdf)<br>
