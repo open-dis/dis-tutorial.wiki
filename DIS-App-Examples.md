@@ -62,7 +62,7 @@ DISWebGateway is a small open-dis project. The application can natively read DIS
   <a href="https://googlemaps.com">Google Maps</a> 
 </p>
 
-This can be quite interesting. A web server with internet access allows access to a significant range of capabilities, including remote web-based data. The screen capture above shows an entity mapped by the Google Maps library. (Note that Google charges for significant traffic that uses their library.) Open Street Maps (https://www.openstreetmap.org) is also a good tool, and fee-free. 
+This can be quite interesting. A web server with internet access allows access to a significant range of capabilities, including remote web-based data. The screen capture above shows an entity mapped by the Google Maps library. (Note that Google charges for significant traffic that uses their library.) [Open Street Maps](https://www.openstreetmap.org) is also a good tool, and fee-free. 
 
 We can also information from any other source on the web, such as weather forecasts, traffic, and more. A server attached to the open network can make use of many data sources. For applications behind protection some good sources can simply be brought inside firewalls.
 
@@ -74,4 +74,4 @@ Blended Warrior involves dozens of exhibitors and vendors, and various governmen
 
 The link is to youtube video for the 2016 event. The papers generated for each year's Blended Warrior and published by I/ITSEC are good reading.
 
-[Blended Warrior](https://www.youtube.com/watch?v=70H7ilVEETc)
+[Blended Warrior Video](https://www.youtube.com/watch?v=70H7ilVEETc)
