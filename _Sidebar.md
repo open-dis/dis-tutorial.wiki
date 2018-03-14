@@ -20,4 +20,4 @@
    * DIS Design 
       * [Discovery and Exit of Entities](https://github.com/open-dis/DISTutorial/wiki/Publishing-Entities)
 * [IV. DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
-* [Acronym and Reference Page](https://github.com/open-dis/DISTutorial/wiki/acronym-and-references)
+* [Acronym and Reference Page](https://github.com/open-dis/DISTutorial/wiki/acronym-and-reference-page)
