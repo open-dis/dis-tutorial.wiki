@@ -10,10 +10,6 @@ A screen capture from an early SIMNET application is shown below:
   <a href="http://csis.pace.edu/~marchese/DPS/Lect4/lec4.htm">DARPA's SIMNET Project</a>  
 </p>
 
-
-![EarlyDIS](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/SimnetDisplay.jpg?raw=true)
-###### DARPA's SIMNET Project [1]
-
 Each participant was in a SIMNET application that controlled a vehicle, such as a tank, and each simulator viewed the shared virtual battlefield. All the vehicles interacted in the same shared environment. If one simulator caused the tank it controlled to move the other participants saw that movement, in real time. This idea was advanced for the late 80's. Even networking was not universal in that era, CPUs were often computationally slow compared to those of a few years later, and graphics were primitive or non-existent. It was implemented on advanced research workstations. It wasn't until the early/mid 1990's that simulations of this sort could begin to be implemented on commercial machines and in the late 1990's commercial PCs had advanced graphics cards and enough CPU to work well at low prices.
 
 The simulators of the era sometimes had displays that replicated a soldier’s view of the battlefield, but the host running the simulation before the SIMNET research were probably not have been networked with other hosts from multiple vendors. Each simulator worked in isolation, and an aircraft simulator done by a particular vendor couldn’t see a tank controlled by another simulator from another vendor. The idea of SIMNET-–quite advanced for the time–-was to create a virtual, shared battlefield in which all participants on multiple computers could see vehicles simulated on other hosts, and interact with each other. SIMNET’s major accomplishment was to serve as the research that allowed DIS to happen. Soon military 3D simulations could run on common office PCs.
@@ -99,6 +95,5 @@ The 1278.4 document says:
 Just because you wrote a large, complex application doesn't mean it works. 1278.4 describes operations and procedures that can be used to assess it. Assessment can be particularly useful in simulation operations; very frequently it demands frequent and small changes to the code, and any change at all can cause unwanted surprising effects. 
 
 
-[1]: http://csis.pace.edu/~marchese/DPS/Lect4/lec4.htm
 [2]: http://ieeexplore.ieee.org/document/6587044/
 [3]: https://standards.ieee.org/findstds/standard/1278.3-1996.html
