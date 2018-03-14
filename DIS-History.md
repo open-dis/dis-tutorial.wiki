@@ -5,8 +5,7 @@ DIS originated from a Defense Advanced Research Agency (DARPA) project in the la
 A screen capture from an early SIMNET application is shown below:
 
 ![EarlyDIS](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/SimnetDisplay.jpg?raw=true)
-
-DARPA's SIMNET Project [1]
+###### DARPA's SIMNET Project [1]
 
 Each participant was in a SIMNET application that controlled a vehicle, such as a tank, and each simulator viewed the shared virtual battlefield. All the vehicles interacted in the same shared environment. If one simulator caused the tank it controlled to move the other participants saw that movement, in real time. This idea was advanced for the late 80's. Even networking was not universal in that era, CPUs were often computationally slow compared to those of a few years later, and graphics were primitive or non-existent. It was implemented on advanced research workstations. It wasn't until the early/mid 1990's that simulations of this sort could begin to be implemented on commercial machines and in the late 1990's commercial PCs had advanced graphics cards and enough CPU to work well at low prices.
 
@@ -92,4 +91,4 @@ Just because you wrote a large, complex application doesn't mean it works. 1278.
 
 ### References 
 [1]: http://csis.pace.edu/~marchese/DPS/Lect4/lec4.htm
-[1] SIMNET
+[1] Marchese, F.T. (2015) DCS861D: The User Interface from Front to Back.https://bozzuto.securecafe.com/onlineleasing/the-shelby-1/floorplans.aspx?_ga=2.256795784.220223886.1521040864-952414546.1521040864
