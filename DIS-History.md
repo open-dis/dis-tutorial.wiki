@@ -4,6 +4,13 @@ DIS originated from a Defense Advanced Research Agency (DARPA) project in the la
 
 A screen capture from an early SIMNET application is shown below:
 
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/SimnetDisplay.jpg?raw=true">
+  <br>
+  <a href="http://csis.pace.edu/~marchese/DPS/Lect4/lec4.htm">DARPA's SIMNET Project</a>  
+</p>
+
+
 ![EarlyDIS](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/SimnetDisplay.jpg?raw=true)
 ###### DARPA's SIMNET Project [1]
 
