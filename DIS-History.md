@@ -26,8 +26,12 @@ Be aware that the documents may specify only some advice, and actual application
 
 There are several documents approved in addition to the document that approves the structure of messages. An image from the IEEE document of what is trying to be accomplished is below:
 
-![IEEE DIS Documents](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/ieeeDocuments.jpeg?raw=true)
-###### IEEE-1278.1 documentation [2]
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/ieeeDocuments.jpeg?raw=true">
+  <br>
+  <a href="https://standards.ieee.org/findstds/standard/1278.3-1996.html"> IEEE-1278.1 Documentation</a>  
+</p>
+
 
 One of the things this image displays is that SISO-REF-010, discussed more later, is standardized by the SISO organization, not IEEE. SIS0-REF-010 assigns meaning to arbitrary numbers. For example sending a PDU describing a tank also describes the nationality of the owner. On the network this is done by putting a number in a field, but the numbers are completely arbitrary and every participant must agree on what the numbers mean. PDUs that contain the numeric value of 225 in the nationality field describe the USA, while North Korean assets contain the value 119 in the same field. The same process happens for describing weapons or vehicles, and the database of the items change so fast that SISO-REF-010 can't be maintained in a timely way by the precise but slowly operating IEEE standards group. Instead, SISO is used to update the document.
 
@@ -77,8 +81,11 @@ Unaddressed for all these document statements? Off-topic? Yes. But it's not well
 
 The 1278.3 standard says "This recommended practice establishes guidelines for exercise management and feedback in Distributed Interactive Simulation (DIS) exercises. It provides recommended procedures to plan, set up, execute, manage, and assess a DIS exercise." It describes a series of operations to correctly implement a simulation application. This is described by the illustration below.
 
-![DIS Project Management](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/DISProjectManagement.jpeg?raw=true)
-###### IEEE-1278.3 documentation [3]
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/DISProjectManagement.jpeg?raw=true">
+  <br>
+  <a href="http://ieeexplore.ieee.org/document/6587044/">IEEE-1278.3 Documentation</a>  
+</p>
 
 The process here is actually quite close to what is called Distributed Simulation Engineering and Execution Process (DSEEP), also approved as IEEE-1730. 
 
@@ -94,6 +101,3 @@ The 1278.4 document says:
 
 Just because you wrote a large, complex application doesn't mean it works. 1278.4 describes operations and procedures that can be used to assess it. Assessment can be particularly useful in simulation operations; very frequently it demands frequent and small changes to the code, and any change at all can cause unwanted surprising effects. 
 
-
-[2]: http://ieeexplore.ieee.org/document/6587044/
-[3]: https://standards.ieee.org/findstds/standard/1278.3-1996.html
