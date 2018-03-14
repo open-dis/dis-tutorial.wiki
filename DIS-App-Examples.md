@@ -55,7 +55,12 @@ Two scenes provided, with many runways and radio stations.
 
 DISWebGateway is a small open-dis project. The application can natively read DIS traffic on the network; the application that reads data on the network is also a WWW html web server. The web server sends the DIS traffic on to web pages, and the web pages have Javascript code. The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways, including 3D graphics, mapping, log reporting and application state, and more. Users can use their web browser to visit the server and see the effect.
 
-![DIS Web Gateway](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/WebBasedApp.jpg?raw=true)
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/WebBasedApp.jpg?raw=true">
+  <br>
+  <a href="https://googlemaps.com">Google Maps</a> 
+</p>
 
 This can be quite interesting. A web server with internet access allows access to a significant range of capabilities, including remote web-based data. The screen capture above shows an entity mapped by the Google Maps library. (Note that Google charges for significant traffic that uses their library.) Open Street Maps (https://www.openstreetmap.org) is also a good tool, and fee-free. 
 
