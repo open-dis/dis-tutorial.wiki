@@ -108,8 +108,8 @@ Given the technology of the era, the architects of DIS were visionary. Even deca
 [http://www.iitsec.org/about/awardsandrecognition/Documents/2015_FellowPaper_Miller.pdf SIMNET History (pdf)]<br>
 [http://www.dtic.mil/dtic/tr/fulltext/u2/a294786.pdf Still More SIMNET History]<br>
 [http://simnet-history.org/ A whole website devoted to SIMNET history]<br>
-[https://www.amazon.com/Networked-Graphics-Building-Virtual-Environments/dp/0123744237 Networked Graphics: Building Networked Games and Virtual Environments, Anthony Steed and Manuel Oliveira]<br>
-[https://www.amazon.com/Networked-Virtual-Environments-Design-Implementation/dp/0201325578 Networked Virtual Environments: Design and Implementation, Sandeep Singhal and Mike Zyda (out of print)]
+[https://www.amazon.com/Networked-Graphics-Building-Virtual-Environments/dp/0123744237 Networked Graphics: Building Networked Games and Virtual Environments, Steed and Oliveira]<br>
+[https://www.amazon.com/Networked-Virtual-Environments-Design-Implementation/dp/0201325578 Networked Virtual Environments: Design and Implementation, Singhal and Zyda (out of print)]
 
 == TODO ==
 # Get the entry-level wiki link to automatically load the Introduction page.
