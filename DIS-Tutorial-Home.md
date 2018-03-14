@@ -1,0 +1,1 @@
+Welcome to the DIS Tutorial wiki! This wiki is a collaborative effort to create and maintain a Missing Manual-style tutorial for Distributed Interactive Simulation, a defined infrastructure for linking different and disparate simulations for use in training, evaluation, and analysis.
