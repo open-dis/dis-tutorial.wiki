@@ -89,6 +89,5 @@ The 1278.4 document says:
 
 Just because you wrote a large, complex application doesn't mean it works. 1278.4 describes operations and procedures that can be used to assess it. Assessment can be particularly useful in simulation operations; very frequently it demands frequent and small changes to the code, and any change at all can cause unwanted surprising effects. 
 
-### References 
+
 [1]: http://csis.pace.edu/~marchese/DPS/Lect4/lec4.htm
-[1] Marchese, F.T. (2015) DCS861D: The User Interface from Front to Back.https://bozzuto.securecafe.com/onlineleasing/the-shelby-1/floorplans.aspx?_ga=2.256795784.220223886.1521040864-952414546.1521040864
