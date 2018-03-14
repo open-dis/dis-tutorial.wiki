@@ -8,13 +8,14 @@ The company MetaVR has created an application that uses DIS called the Virtual R
 
 MetaVR Has a web page devoted to the Virtual Reality Scene Generator application. Another web site for VRSG is at here, which features vehicles at the Yuma proving grounds and the Strait of Hormuz.
 
-http://www.metavr.com/products/vrsg/vrsgstandalone.html
-
-![MetaVR](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/vrsgHelo.jpg?raw=true)
-
-![IranianAircraft](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/IranianAircraftModels.jpg?raw=true)
-
-![Hormuz](https://github.com/open-dis/DISTutorial/tree/master/tutorial/I_Introduction/images/disApplications/hormuz.jpg?raw=true)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/vrsgHelo.jpg?raw=true">
+  <br>
+  <a href="http://www.metavr.com/products/vrsg/vrsgstandalone.html">Meta VR</a> 
+  <br>
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/IranianAircraftModels.jpg?raw=true">  <br>
+  <a href="http://www.metavr.com/products/vrsg/vrsgstandalone.html">Meta VR</a>  
+</p>
 
 ### Battlespace Simulations and Modern Air Combat Environment
 
@@ -22,7 +23,11 @@ This application is put out by Battlespace Simulations, Inc. Their web site is a
 
 MACE is a physics-based, many-on-many simulation and threat environment with a large order of battle, ideally suited for both standalone mission rehearsal and distributed mission simulation. MACE provides computer generated forces (CGF), sometimes called semi-autonomous forces (SAF), as well as scenario creation, management and IOS features. Using MACE, you can quickly and easily extend your distributed simulation framework. MACE supports the Distributed Interactive Simulation (DIS) architecture including simulation management, entity state, fire, detonate and emissions PDUs.
 
-![Mace](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/mace.jpg)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/mace.jpg">
+  <br>
+  <a href="http://www.defence-and-security.com/contractors/training-and-simulation/battlespace-simulations/">Mace Interface</a> 
+</p>
 
 ### ACM 
 
@@ -40,7 +45,11 @@ Classic instruments, navigation and head-up display (HUD).
 Several aircraft models implemented, both civil and military.
 Two scenes provided, with many runways and radio stations.
 
-![ACM](https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/debian.png?raw=true)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/debian.png?raw=true">
+  <br>
+  <a href="https://screenshots.debian.net/package/acm">ACM Interface</a> 
+</p>
 
 ### DISWebGateway
 
