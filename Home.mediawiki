@@ -100,10 +100,11 @@ Given the technology of the era, the architects of DIS were visionary. Even deca
 
 == Further Reading ==
 
-* **Simulation Interoperability Standards Organization (SISO):** http://sisostds.org/<br>
-*The IEEE DIS Standard, 1998 (Version 6):** https://standards.ieee.org/findstds/standard/1278.1a-1998.html<br>
-*DIS Wikipedia:** https://en.wikipedia.org/wiki/Distributed_Interactive_Simulation<br>
-*DIS Plain and Simple, another document that provides information about DIS:** https://www.sisostds.org/DigitalLibrary.aspx?Command=Core_Download&EntryId=29302<br>
+[http://sisostds.org/ Simulation Interoperability Standards Organization (SISO)]
+[https://standards.ieee.org/findstds/standard/1278.1a-1998.html The IEEE DIS Standard, 1998 (Version 6)]
+[https://en.wikipedia.org/wiki/Distributed_Interactive_Simulation DIS Wikipedia]
+[https://www.sisostds.org DIS Plain and Simple, another document that provides information about DIS]
+
 *SIMNET wikipedia:** https://en.wikipedia.org/wiki/SIMNET<br>
 *SIMNET History:** http://www.iitsec.org/about/awardsandrecognition/Documents/2015_FellowPaper_Miller.pdf<br>
 *Still More SIMNET History:** http://www.dtic.mil/dtic/tr/fulltext/u2/a294786.pdf<br>
