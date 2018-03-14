@@ -110,8 +110,3 @@ Given the technology of the era, the architects of DIS were visionary. Even deca
 [http://simnet-history.org/ A whole website devoted to SIMNET history]<br>
 [https://www.amazon.com/Networked-Graphics-Building-Virtual-Environments/dp/0123744237 Networked Graphics: Building Networked Games and Virtual Environments, Steed and Oliveira]<br>
 [https://www.amazon.com/Networked-Virtual-Environments-Design-Implementation/dp/0201325578 Networked Virtual Environments: Design and Implementation, Singhal and Zyda (out of print)]
-
-== TODO ==
-# Get the entry-level wiki link to automatically load the Introduction page.
-# Design and add a Custom Footer for all wiki pages.
-# Tutorial should be all markdown or all mediawiki. Table of contents at top of introduction seemingly contradicts with tutorial contents.
