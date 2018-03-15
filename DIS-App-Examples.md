@@ -11,10 +11,10 @@ MetaVR Has a web page devoted to the Virtual Reality Scene Generator application
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/vrsgHelo.jpg?raw=true">
   <br>
-  <a href="http://www.metavr.com/products/vrsg/vrsgstandalone.html">Meta VR</a> 
+  <a href="http://www.metavr.com/products/vrsg/vrsgstandalone.html">Figure 1: Meta VR</a> 
   <br>
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/IranianAircraftModels.jpg?raw=true">  <br>
-  <a href="http://www.metavr.com/products/vrsg/vrsgstandalone.html">Meta VR</a>  
+  <a href="http://www.metavr.com/products/vrsg/vrsgstandalone.html">Figure 2: Meta VR</a>  
 </p>
 
 ### Battlespace Simulations and Modern Air Combat Environment
@@ -26,7 +26,7 @@ MACE is a physics-based, many-on-many simulation and threat environment with a l
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/mace.jpg">
   <br>
-  <a href="http://www.defence-and-security.com/contractors/training-and-simulation/battlespace-simulations/">Mace Interface</a> 
+  <a href="http://www.defence-and-security.com/contractors/training-and-simulation/battlespace-simulations/">Figure 3: Mace Interface</a> 
 </p>
 
 ### ACM 
@@ -48,7 +48,7 @@ Two scenes provided, with many runways and radio stations.
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/debian.png?raw=true">
   <br>
-  <a href="https://screenshots.debian.net/package/acm">ACM Interface</a> 
+  <a href="https://screenshots.debian.net/package/acm">Figure 4: ACM Interface</a> 
 </p>
 
 ### DISWebGateway
@@ -59,7 +59,7 @@ DISWebGateway is a small open-dis project. The application can natively read DIS
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/WebBasedApp.jpg?raw=true">
   <br>
-  <a href="https://googlemaps.com">Google Maps</a> 
+  <a href="https://googlemaps.com">Figure 5: Google Maps</a> 
 </p>
 
 This can be quite interesting. A web server with internet access allows access to a significant range of capabilities, including remote web-based data. The screen capture above shows an entity mapped by the Google Maps library. (Note that Google charges for significant traffic that uses their library.) [Open Street Maps](https://www.openstreetmap.org) is also a good tool, and fee-free. 
