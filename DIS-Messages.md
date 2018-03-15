@@ -59,7 +59,7 @@ Alt text
 
 Notice the "inheritance"-style structure of PDUs.
 
-If you're planning on writing an implementation of DIS the information in this section is not enough. If you want to do that you should acquire a copy of the IEEE-1278 document. The information in that standards document has the required information, and it is unrealistic to duplicate it here. It does give some idea about what information is in the various PDUs, and what they are used for.
+If you're planning on writing an implementation of DIS the information in this section is not enough. If you want to do that you should acquire a copy of IEEE-1278.1. The information in that standards document has the required information, and it is unrealistic to duplicate it here. It does give some idea about what information is in the various PDUs, and what they are used for.
 
 PDU Header
 
