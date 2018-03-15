@@ -9,7 +9,6 @@
 * [DIS PDU Topics](https://github.com/open-dis/DISTutorial/wiki/DIS-pdu-topics)
    * [Enumerations](https://github.com/open-dis/DISTutorial/wiki/Enumerations)
    * [PDU Headers](https://github.com/open-dis/DISTutorial/wiki/PDU-Headers)  
-   * [Entity Headers](https://github.com/open-dis/DISTutorial/wiki/entity-headers)
    * [PDU Details](https://github.com/open-dis/DISTutorial/wiki/PDU-details)
       * [Entity Identifiers](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers)
       * [Entity Types](https://github.com/open-dis/DISTutorial/wiki/Entity-Types)
