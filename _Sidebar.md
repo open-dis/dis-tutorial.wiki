@@ -16,6 +16,7 @@
       * Orientation
       * [Dead Reckoning](https://github.com/open-dis/DISTutorial/wiki/Dead-Reckoning)
       * [Publishing and Removal of Entities](https://github.com/open-dis/DISTutorial/wiki/Publishing-and-Removal-of-Entities)
+   * [PDU Types](https://github.com/open-dis/DISTutorial/wiki/PDU-Types)
 * [DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
 * [Acronym and Reference Page](https://github.com/open-dis/DISTutorial/wiki/acronym-and-reference-page)
 * [TODO](https://github.com/open-dis/DISTutorial/wiki/TODO)
