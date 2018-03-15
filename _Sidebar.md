@@ -15,7 +15,7 @@
       * [Entity Types](https://github.com/open-dis/DISTutorial/wiki/Entity-Types)
       * [Coordinate Systems](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems)
       * Orientation
-      * Dead Reckoning
+      * [Dead Reckoning](https://github.com/open-dis/DISTutorial/wiki/Dead-Reckoning)
    * DIS Design 
       * [Publishing and Removal of Entities](https://github.com/open-dis/DISTutorial/wiki/Publishing-and-Removal-of-Entities)
 * [DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
