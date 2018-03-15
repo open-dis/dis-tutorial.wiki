@@ -16,19 +16,27 @@ The ESPDU communicates the following information about the entity's state:
 
 ### Collision
 Collision PDUs are used to communicate collisions between two simulated entities or between an entity and an object in the simulated world. The collision PDU communicates the following information:
-1. Identification f the entity that issued the PDU
+1. Identification of the entity that issued the PDU
 2. Identification of the entity that the issuing entity collided with
-3. Event identification of the specific event marked by the collision of the entitites.
-4. Information for damage determination. This information is used by each entity to determine the exgtend of collision damage, including velocity vectors, masses, location of collided object.
+3. Event identification of the specific event marked by the collision of the entities.
+4. Information for damage determination. This information is used by each entity to determine the extend of collision damage, including velocity vectors, masses, location of collided object.
 5. Information identifying whether the collision was elastic or inelastic.
 
 ### Collision-Elastic
 Collision-Elastic PDUs provide a mechanism for introducing high-fidelity interactions in DIS exercises. It is a specific type of Collision PDU that accounts for linear and rotational momentum transfer, variable elasticity, and surface orientation-dependent momentum transfer. Elastic collisions are handled with an algorithm defined in IEEE 1278.1 section 5.3.4.
 
 ### Entity State Update
-The ES Update PDU reduces network bandwidth by communicating only specific non-static information about an entity's state. 
+The ES Update PDU reduces network bandwidth by communicating only specific non-static information about an entity's state. This is a complement to, not replacement for, the ESPDU. Information contained mirrors the ESPDU.
 
 ### Attribute
+The Attribute PDU serves two functions. It is a means to extending a PDU with additional information not defined in the PDU itself. It may also be used to communicate attributes that are not associated with a specific PDU type. The attribute PDU contains the following information:
+1. Identification of the originating simulation
+2. Identification of the PDU type to which the Attribute records apply
+3. Identification of the Protocol Version of the PDU type
+4. Identification of the Master Attribute Record Type, if only one record type appears in all Attribute records
+5. An indication of the action that this Attribute PDU represents
+6. One or more Attribute Record Sets, one Entity or Object ID per set
+(Attribute Record Sets contain the entity or object ID to which all Attribute records in the set apply and one or more Attribute records)
 
 ## Warfare
 ### Fire
