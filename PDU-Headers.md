@@ -1,4 +1,3 @@
-## PDU Headers
 
 There are dozens of PDUs, but remember that every one of them in DIS starts with the same few fields. You can think of the header as the superclass that all subclasses possess.  Remember again that the programming language representation of the problem in DIS can work with any network traffic. The language implementation need not have inheritance in their language.
 
