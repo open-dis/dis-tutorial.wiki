@@ -1,4 +1,3 @@
-## Introduction
 
 If the real time exchange of state data between distributed simulation hosts is going to be accomplished then some way of sending data between hosts over a network must be used. A form of networking called TCP/IP is the most popular way to do this.
 
