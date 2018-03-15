@@ -27,7 +27,7 @@ Languages and Implementations
 What's standardized in DIS is the messages placed on the network, not an API, or for that matter languages at all. Where HLA has standardized APIs for Java and C++, DIS can be implemented in Python, Javascript, C++, Objective-C, C#, or any other language that can read and write binary code. Even within C++ there can be different APIs in the implementation.
 
 To compare two open source implementations in the , consider [KDIS](https://sourceforge.net/projects/kdis/) and [Open-DIS](https://github.com/open-dis/open-dis-cpp) and their API implementations of one of an Entity State PDU, one of the most used PDUs. Both implementations have slightly different code to do exactly the same thing, in this case setting a number in an object that identifies what type of PDU message this is. In the case of KDIS, it looks like this:
-
+```C++
 //************************************
 // FullName:    KDIS::PDU::Header6::SetPDUType
 //              KDIS::PDU::Header6::GetPDUType
@@ -37,10 +37,13 @@ To compare two open source implementations in the , consider [KDIS](https://sour
 //************************************
 void SetPDUType( KDIS::DATA_TYPE::ENUMS::PDUType Type );
 KDIS::DATA_TYPE::ENUMS::PDUType GetPDUType() const;
-On the other hand, the Open-DIS C++ source code for gettng and settin the PDU type in any PDU looks like this:
-
+```
+On the other hand, the Open-DIS C++ source code for getting and setting the PDU type in any PDU looks like this:
+```C++
 unsigned char getPduType() const; 
 void setPduType(unsigned char pX); 
+```
+
 The function name for setting the pdu type is not the same--one uses a capital letters in places the other does not, to begin with. That means changing a C++ simulation to use Open-DIS rather than KDIS is likely to involve considerable work to change the simulation code. The function calls in the code would need to change, at least, and it would likely involve many other changes to the code logic.
 
 Likewise, a the API changes between languages. The Open-DIS Python language implementation of DIS relies on the programmer directly accessing the pduType data field of PDU object instead of using an accessor method:
