@@ -7,7 +7,7 @@ A screen capture from an early SIMNET application is shown below:
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/SimnetDisplay.jpg?raw=true">
   <br>
-  <a href="http://csis.pace.edu/~marchese/DPS/Lect4/lec4.htm">DARPA's SIMNET Project</a>  
+  <a href="http://csis.pace.edu/~marchese/DPS/Lect4/lec4.htm">Figure 1: DARPA's SIMNET Project</a>  
 </p>
 
 Each participant was in a SIMNET application that controlled a vehicle, such as a tank, and each simulator viewed the shared virtual battlefield. All the vehicles interacted in the same shared environment. If one simulator caused the tank it controlled to move the other participants saw that movement, in real time. This idea was advanced for the late 80's. Even networking was not universal in that era, CPUs were often computationally slow compared to those of a few years later, and graphics were primitive or non-existent. It was implemented on advanced research workstations. It wasn't until the early/mid 1990's that simulations of this sort could begin to be implemented on commercial machines and in the late 1990's commercial PCs had advanced graphics cards and enough CPU to work well at low prices.
@@ -29,7 +29,7 @@ There are several documents approved in addition to the document that approves t
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/ieeeDocuments.jpeg?raw=true">
   <br>
-  <a href="https://standards.ieee.org/findstds/standard/1278.3-1996.html"> IEEE-1278.1 Documentation</a>  
+  <a href="https://standards.ieee.org/findstds/standard/1278.3-1996.html"> Figure 2: IEEE-1278.1 Documentation</a>  
 </p>
 
 
@@ -84,7 +84,7 @@ The 1278.3 standard says "This recommended practice establishes guidelines for e
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/DISProjectManagement.jpeg?raw=true">
   <br>
-  <a href="http://ieeexplore.ieee.org/document/6587044/">IEEE-1278.3 Documentation</a>  
+  <a href="http://ieeexplore.ieee.org/document/6587044/">Figure 3: IEEE-1278.3 Documentation</a>  
 </p>
 
 The process here is actually quite close to what is called Distributed Simulation Engineering and Execution Process (DSEEP), also approved as IEEE-1730. 
