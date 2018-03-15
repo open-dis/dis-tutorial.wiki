@@ -1,6 +1,4 @@
 
-# Coordinate Systems 
-
 DIS is transmitting state information about entities in the world, and the most important state information is usually where the entities are and which direction they're pointing. In short, where the entity is. This brings up an obvious but important and difficult question: what coordinate system should we use to describe an entity's location? It's a trickier question than one might think at first. There's a simple solution that can be used in games, but that doesn't work well with real world position data. There's a much more complex answer that can be used to describe the position of items in the real world, but even that solution has a series of problems.
 
 ## Game Coordinate Systems
