@@ -2,7 +2,7 @@
 
  * [Tutorial Home](https://github.com/open-dis/DISTutorial/wiki/Home)
    * [DIS History](https://github.com/open-dis/DISTutorial/wiki/DIS-History)
-   * [Example DIS Applications](https://github.com/open-dis/DISTutorial/wiki/DIS-App-Examples)
+   * [Example DIS Applications](https://github.com/open-dis/DISTutorial/wiki/example-dis-applications)
    * [DoD Simulation Protocol Standards](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
    * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
 * [Networking](https://github.com/open-dis/DISTutorial/wiki/Networking)
