@@ -77,6 +77,13 @@ This coordinate system is rectilinear and doesn't take into account the curvatur
 Many simulations use a East, North, Up (ENU) mapping convention for the local coordinate system axes, with east along the X-axis, north along the Y-axis, and Z pointing up from the surface of the earth. There's not much agreement on which way the coordinate axes point, though. Another popular convention is NED, north, east, down for X, Y, and Z. Aircraft often use a local coordinate system that puts the origin at the CG of the aircraft, with the X-axis pointing out the nose, the Y-axis out the right wing, and the Z-axis pointing down. Then the position and orientation of the aircraft are described in the context of another local coordinate system. The position of a weapon on the wing of the aircraft needs to undergo several conversions, from the aircraft-centric coordinate system, to the local coordinate system that describes the position of the aircraft, and from there to the geocentric coordinate system. These conventions can be accommodated with enough math. 
 
 
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/CoordinateSystemTransformation.jpg">
+  <br>
+  <a href="">Figure 5: Coordinate System Transformation</a> 
+</p>
+
 In this example the position of a tank entity is described in several different coordinate systems. In the local coordinate system--the coordinate system used for most physics and graphics--it's at (10, 10, 4), and that local coordinate system has its origin at latitude 43.21, longitude 78.12, at an altitude 120 meters above the geoid described by WGS-84. In geodetic coordinates the tank is at latitude 43.21, longitude 78.12 (plus a little for both, to reflect the offset from the origin) and altitude 124. In UTM it's zone 44N, 266061E, 44788172N, 124m. In DIS coordinates it's at (958506, 455637, 4344627). Each of the positions describes the same point in space using different coordinate systems, and we can (with enough math) translate between them.
 
 DIS simulations usually do all their local physics calculations and graphics displays in a local coordinate system which has been picked for the programmer's convenience. When the ESPDU is being prepared to be sent the position of the entity in the local coordinate system is transformed to the DIS global coordinate system, and then set in the ESPDU. When received by the simulation on the other side, that simulation translates from the global coordinate system to whatever its own local coordinate system is.
@@ -96,7 +103,7 @@ How big of a deal is this? Some of the datums described above could result in a 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/datumDifferences.png">
   <br>
-  <a href="">Figure 5: Datum Differences</a> 
+  <a href="">Figure 6: Datum Differences</a> 
 </p>
 
 
@@ -129,7 +136,7 @@ To convert latitude, longitude, and altitude to the DIS geocentric ("Earth-Cente
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LatLonAltToECEF.jpg">
   <br>
-  <a href="">Figure 6: Latitude, Longitude, and Altitude Equations</a> 
+  <a href="">Figure 7: Latitude, Longitude, and Altitude Equations</a> 
 </p>
 
 Remember, angles are in radians here. Alpha is latitude, omega is the longitude, a is the semi-major axis of the WGS-84 specification, 6378137, and b, the semi-minor axis of WGS-84, is 6356752.3142.
@@ -141,7 +148,7 @@ First, longitude:
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LongitudeFromXYZ.jpg">
   <br>
-  <a href="">Figure 7: Longitude Equations</a> 
+  <a href="">Figure 8: Longitude Equations</a> 
 </p>
 
 Next, latitude. This can be done iteratively for better precision but one iteration gives about five decimal places of accuracy:
@@ -149,14 +156,14 @@ Next, latitude. This can be done iteratively for better precision but one iterat
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LatitudeFromXYZ.jpg">
   <br>
-  <a href="">Figure 8: Latitude Equation</a> 
+  <a href="">Figure 9: Latitude Equation</a> 
 </p>
 Finally, altitude:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/images/AltitudeFromXYZ.jpg">
   <br>
-  <a href="">Figure 9: Altitude Equation</a> 
+  <a href="">Figure 10: Altitude Equation</a> 
 </p>
 ## By "Give Me the Equation" I Meant "Give Me the Source Code"
 
