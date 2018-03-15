@@ -5,20 +5,27 @@ DIS is transmitting state information about entities in the world, and the most 
 
 ## Game Coordinate Systems
 
-The technology that games are similar to what the military simulation applications use, and the solution games apply to the coordinate system problem can illustrate a few things. First person like Call of Duty, World of Warcraft or Skyrim move entities in 3D worlds, just as military simulations do. The games use a 3D graphics library to position and render entities, perhaps OpenGL, Direct3D, Web3D, or the higher level higher game engine graphics such as OpenSimulator, Lumberyard, or Unreal. The graphics package has to use a master coordinate system to position entities and then draw them. Figure x is a screen capture from the Blender 3D tool that shows the simplest possible situation: a cube that's offset a few units from the universal coordinate system's origin. The overall coordinate system origin is at the intersection of the blue and red lines, and the cube has an additional, local coordinate system set at its center.
+The technology that games are similar to what the military simulation applications use, and the solution games apply to the coordinate system problem can illustrate a few things. First person like Call of Duty, World of Warcraft or Skyrim move entities in 3D worlds, just as military simulations do. The games use a 3D graphics library to position and render entities, perhaps OpenGL, Direct3D, Web3D, or the higher level higher game engine graphics such as OpenSimulator, Lumberyard, or Unreal. The graphics package has to use a master coordinate system to position entities and then draw them. Figure 1 is a screen capture from the Blender 3D tool that shows the simplest possible situation: a cube that's offset a few units from the universal coordinate system's origin. The overall coordinate system origin is at the intersection of the blue and red lines, and the cube has an additional, local coordinate system set at its center.
 
 
-![Simple Coordinate System](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/rectilinearPosition.jpeg)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/rectilinearPosition.jpeg">
+  <br>
+  <a href="">Figure 1: Coordinate System in Blender 3D</a> 
+</p>
 
-Figure x
+
 
 At this point the "what coordinate system?" question seems to have a simple answer. Simplicity is a virtue in programming, so we'll describe the game world using a coordinate system that assumes the world is infinitely flat in all directions. World of Warcraft can lay out the villages and roads used in their world on a surface that's flat, and we'll pick a Cartesian master coordinate system that can be used to describe the position of everything. We'll pick a place to put the origin, and then we can describe the position of any feature in the world fairly directly. This makes the math involved not so bad.
 
-We can also use other coordinate systems that are helpful for an player. A game engine used by a player viewing the game from a street in the village of Goldshire might find it helpful for there to be a local coordinate system with a nearby origin. See figure x.
+We can also use other coordinate systems that are helpful for an player. A game engine used by a player viewing the game from a street in the village of Goldshire might find it helpful for there to be a local coordinate system with a nearby origin. See figure 2.
 
-![Different Positions](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/multipleCoordinateAxes.jpg)
 
-Figure x
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/multipleCoordinateAxes.jpg">
+  <br>
+  <a href="">Figure 2: Multiple Coordinate Systems</a> 
+</p>
 
 There's a master, global coordinate system, but we can also set up other coordinate systems because this usually makes various programming tasks simpler. There's some math involved to express a new coordinate system in terms of the master coordinate system, but it's not all that bad. If you didn't sleep through the linear algebra class you can probably pull it off.
 
@@ -40,7 +47,11 @@ DIS is used in many domains, including sea, subsurface, air, land, and space. If
 
 DIS chose to use a Cartesian coordinate system with its origin at the center of the earth, and to use meters as the unit of measurement. The X-axis of this coordinate system points out from the center of the earth and intersects the surface of the earth at the equator and prime meridian. The Y-axis likewise intersects the earth's surface at the equator, but at 90 degrees east longitude. The Z-axis points up through the north pole. This coordinate system rotates with the earth; it is sometimes called "Earth-Centered, Earth-Fixed" (ECEF).
 
-![ECEF Coordinate System](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/DISCoordinateSystem.jpg)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/DISCoordinateSystem.jpg">
+  <br>
+  <a href="http://what-when-how.com/the-3-d-global-spatial-data-model/coordinate-systems-give-meaning-to-spatial-data-spatial-data-and-the-science-of-measurement-the-3-d-global-spatial-data-model/">Figure 3: Earth-Centered Coordinate System</a> 
+</p>
 
 This gives us a rectilinear coordinate system with an origin at the center of the earth. With some math (described later) we can now position an entity on the surface of the earth. The World of Warcraft solution is admirably simple but not realistic, while the DIS coordinate system and description of the world is more complex, but more useful.
 
@@ -57,13 +68,16 @@ Most simulations use a local, rectilinear coordinate system for physics and for 
 
 For example, a simulation might find it convenient to set up a local, flat, rectilinear coordinate system with its origin at a given latitude, longitude, and altitude, tangent to the surface of the earth.
 
-![tangentGrid](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/LocalCoordinateSystem.jpg)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/LocalCoordinateSystem.jpg">
+  <br>
+  <a href="">Figure 4: Example Local Coordinate System</a> 
+</p>
 
 This coordinate system is rectilinear and doesn't take into account the curvature of the earth, but for most simulation purposes it works when entities are within a few kilometers of each other. More importantly, for the most part it's mathematically tractable, and easy to work with in the context of most graphics and physics packages. We can make the local simulation's coordinate system co-extensive with the graphics package coordinate system. If we're using a 3D graphics system like Unity or X3D we can make the graphics system coordinate system match that of the tangent plane we set up. We can easily move an entity one meter along the X-axis in the local coordinate system. When we describe the position of the entity to other simulations by sending a PDU, called the Entity State PDU (ESPDU), we convert the position of the entity from the local coordinate system to the global, geocentric coordinate system.
 
-Many simulations use a East, North, Up (ENU) mapping convention for the local coordinate system axes, with east along the X-axis, north along the Y-axis, and Z pointing up from the surface of the earth. There's not much agreement on which way the coordinate axes point, though. Another popular convention is NED, north, east, down for X, Y, and Z. Aircraft often use a local coordinate system that puts the origin at the CG of the aircraft, with the X-axis pointing out the nose, the Y-axis out the right wing, and the Z-axis pointing down. Then the position and orientation of the aircraft are described in the context of another local coordinate system. The position of a weapon on the wing of the aircraft needs to undergo several conversions, from the aircraft-centric coordinate system, to the local coordinate system that describes the position of the aircraft, and from there to the geocentric coordinate system. These conventions can be accommodated with enough math.
+Many simulations use a East, North, Up (ENU) mapping convention for the local coordinate system axes, with east along the X-axis, north along the Y-axis, and Z pointing up from the surface of the earth. There's not much agreement on which way the coordinate axes point, though. Another popular convention is NED, north, east, down for X, Y, and Z. Aircraft often use a local coordinate system that puts the origin at the CG of the aircraft, with the X-axis pointing out the nose, the Y-axis out the right wing, and the Z-axis pointing down. Then the position and orientation of the aircraft are described in the context of another local coordinate system. The position of a weapon on the wing of the aircraft needs to undergo several conversions, from the aircraft-centric coordinate system, to the local coordinate system that describes the position of the aircraft, and from there to the geocentric coordinate system. These conventions can be accommodated with enough math. 
 
-![Converting Coordinate Systems](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/LocalCoordinateSystem.jpg)
 
 In this example the position of a tank entity is described in several different coordinate systems. In the local coordinate system--the coordinate system used for most physics and graphics--it's at (10, 10, 4), and that local coordinate system has its origin at latitude 43.21, longitude 78.12, at an altitude 120 meters above the geoid described by WGS-84. In geodetic coordinates the tank is at latitude 43.21, longitude 78.12 (plus a little for both, to reflect the offset from the origin) and altitude 124. In UTM it's zone 44N, 266061E, 44788172N, 124m. In DIS coordinates it's at (958506, 455637, 4344627). Each of the positions describes the same point in space using different coordinate systems, and we can (with enough math) translate between them.
 
@@ -75,15 +89,18 @@ There are a few wrinkles in this. While the geocentric coordinate system origin 
 
 Some maps use datums other than WGS-84 for the shape of the earth. The Australians use a datum called GDA-94 on their maps because that works well for modeling the layout of land in Australia, and that replaced an earlier datum called AGD-84. Historically the Japanese and Indians have also used their own datums for mapping, as have many nations, and even states within the US. The datums they chose often predate the creation of WGS-84 and GPS, and were picked because they tend to work well for the region of the earth that the map describes. Datums have been argued about for centuries, and after many decades of map publishing it's quite easy to come across a map that does not use WGS-84. Even though the US government has a National Geospatial Intelligence Agency responsible for mapping, the fact is that LVC simulations often use maps or geo-referenced entities from many non-government sources that use different map datums.
 
-The problem is that using different datums also causes the models for the shape of the earth to differ. Imagine a single entity that has its position described as being 36.5973° N, 121.8731° W. The latitude and longitude lines are fixed to the surface of the earth model, and two maps are using different datums. See what can result in figure X. The datums describe two different 3D surfaces. An entity described with the same latitude and longitude will be in two different locations in 3D space. Their locations depend on the datum the map uses in addition to the reported latitude and longitude.
+The problem is that using different datums also causes the models for the shape of the earth to differ. Imagine a single entity that has its position described as being 36.5973° N, 121.8731° W. The latitude and longitude lines are fixed to the surface of the earth model, and two maps are using different datums. See what can result in figure 5. The datums describe two different 3D surfaces. An entity described with the same latitude and longitude will be in two different locations in 3D space. Their locations depend on the datum the map uses in addition to the reported latitude and longitude.
 
-Figure X. (two curves, describe a surface. same lat/lon, different 3D positions.)
+Figure 5. (two curves, describe a surface. same lat/lon, different 3D positions.)
 
 How big of a deal is this? Some of the datums described above could result in a difference of up to 200 m from WGS-84. If you place a map that uses one of those datums into an environment that assumes WGS-84 you'll see terrain feature discrepancies even though latitude and longitude for the feature are identical on the two maps. There may be differences of hundreds of meters. This is illustrated in the figure below. The position of the Texas capitol building is described using identical latitude and longitude on all maps, but because the model for the shape of the earth differs between the maps, the position of the capitol building also differs.
 
-![Different shapes of earth](https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/datumDifferences.png)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/datumDifferences.png">
+  <br>
+  <a href="">Figure 5: Datum Differences</a> 
+</p>
 
-Figure x
 
 It's quite easy to come across a map that does not use WGS-84. Even though the US government has a National Geospatial Intelligence Agency responsible for mapping, the reality is that LVC simulations often use maps or geo-referenced entities from who knows what source. This may manifest itself in LVC simulations when a convoy is shown on a map driving near a road, but with a 20 meter offset. The position of the vehicles is a live component, reported using GPS, which uses WGS-84. The map the entities are displayed on uses a different datum. When GPS reports latitude and longitude it winds up being in a different 3D location than the map's concept of the road's location.
 
@@ -111,7 +128,11 @@ Especially in naval simulations it's popular to describe the position of entitie
 
 To convert latitude, longitude, and altitude to the DIS geocentric ("Earth-Centered, Earth Fixed") coordinate system:
 
-![Equations](https://github.com/open-dis/DISTutorial/blob/master/images/LatLonAltToECEF.jpg)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LatLonAltToECEF.jpg">
+  <br>
+  <a href="">Figure 6: Latitude, Longitude, and Altitude Equations</a> 
+</p>
 
 Remember, angles are in radians here. Alpha is latitude, omega is the longitude, a is the semi-major axis of the WGS-84 specification, 6378137, and b, the semi-minor axis of WGS-84, is 6356752.3142.
 
@@ -119,16 +140,26 @@ Converting from DIS coordinates to latitude, longitude, and altitude is a little
 
 First, longitude:
 
-![Longitide](https://github.com/open-dis/DISTutorial/blob/master/images/LongitudeFromXYZ.jpg)
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LongitudeFromXYZ.jpg">
+  <br>
+  <a href="">Figure 7: Longitude Equations</a> 
+</p>
 
 Next, latitude. This can be done iteratively for better precision but one iteration gives about five decimal places of accuracy:
 
-![Latitide](https://github.com/open-dis/DISTutorial/blob/master/images/LatitudeFromXYZ.jpg)
-
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LatitudeFromXYZ.jpg">
+  <br>
+  <a href="">Figure 8: Latitude Equation</a> 
+</p>
 Finally, altitude:
 
-!Altitide}(https://github.com/open-dis/DISTutorial/blob/master/images/AltitudeFromXYZ.jpg)
-
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/AltitudeFromXYZ.jpg">
+  <br>
+  <a href="">Figure 9: Altitude Equation</a> 
+</p>
 ## By "Give Me the Equation" I Meant "Give Me the Source Code"
 
 A Javascript implementation of coordinate conversion is here
@@ -141,8 +172,11 @@ We can place an entity in the world, but how do we know which way it's facing? I
 
 The record expressing orientation has fields for psi, theta, and phi. These represent angles, expressed in radians, in the entity's global coordinate system. First, rotate psi radians around the z-axis which points out the north pole in the DIS coordinate system. Then rotate theta radians around the y-axis, and finally phi radians around the x-axis. The final state, after three rotations, is shown in the image below:
 
-![Rotation](https://github.com/open-dis/DISTutorial/blob/master/images/EulerAngles.jpg)
-
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/EulerAngles.jpg">
+  <br>
+  <a href="">Figure 10: Euler Angles</a> 
+</p>
 The Austalian Defense Force has published a fine paper on the mathematics involved, including the use of quaternions to aid in computation. See the Kok paper below in the further readings section.
 
 [Another explanation here.](https://discussions.sisostds.org/index.htm?A3=ind0210&L=Z-ARCHIVE-SISO-ENUM-2002&E=quoted-printable&P=7277&B=--&T=text%2Fhtml;%20charset=UTF-8&pending=)
