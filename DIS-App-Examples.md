@@ -1,4 +1,4 @@
-## Example DIS Applications 
+
 
 There are a number of example applications of DIS available. This section simply shows a few so the reader can get an idea of what DIS is capable of helping implement. Some of the applicatons shown are commercial.
 
