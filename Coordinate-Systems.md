@@ -79,7 +79,7 @@ Many simulations use a East, North, Up (ENU) mapping convention for the local co
 
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/CoordinateSystemTransformation.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/V_DIS_Messages/images/CoordinateSystemTransformation.jpg">
   <br>
   <a href="">Figure 5: Coordinate System Transformation</a> 
 </p>
