@@ -17,7 +17,7 @@ The illustration below shows the essentials of a four-layer interpretaton of the
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/networking.jpg">
   <br>
-  <a href="">TCP/IP Protocal</a> 
+  <a href="">Figure 1: TCP/IP Protocal</a> 
 </p>
 
 The top layer, the Application Layer, is code simulation programmers write. It includes both code for sending and receiving DIS messages and the simulation program itself.
@@ -77,7 +77,7 @@ Using broadcast uses conventional UDP sockets, but with a special approach to pi
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/IPDisplay.jpg">
   <br>
-  <a href="">Apple Mac Network Display</a> 
+  <a href="">Figure 2: Apple Mac Network Display</a> 
 </p>
 
 As you can see, the host has an IP number of 10.0.0.158. There are no other hosts on the network with that IP. When we create a message to send to that host, we set a destination address of 10.0.0.158 in the message. If we want to send to another host, we’d have to send a new message with a different IP, such as 10.0.0.42. (Yes, you can also use a name if you are willing to convert a name to an IP, wich is usually easy to do.) If you wanted to send to 99 hosts you’d have to do this 99 times. But what if you wanted to send only one message, and have that received by everyone on that network that was interested? We can use something called broadcast addressing to do that.
