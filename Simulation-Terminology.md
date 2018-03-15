@@ -9,7 +9,7 @@ The image below shows something about how graphics are used in simulation applic
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/VirtualGraphicsSpread.jpg">
   <br>
-  <a href="">Virtual Graphics</a> 
+  <a href="">Figure 1: Virtual Graphics</a> 
 </p>
 
 This is primarily an attempt to define the terminology used (at least by some) when related to grahics.
@@ -33,7 +33,7 @@ An very simple display of the concept that uses the web-based Open Street Maps J
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/MapDisDisplay.jpg">
   <br>
-  <a href="">DIS in Open Street Maps</a> 
+  <a href="">Figure 2: DIS in Open Street Maps</a> 
 </p>
 
 ### Virtual, Single Host
@@ -44,7 +44,7 @@ This is where the application is beginning to create graphics that are, in princ
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/doom-ii.jpg">
   <br>
-  <a href="https://www.psychologytoday.com/blog/reel-therapy/201109/video-game-violence-part-i">Doom II</a> 
+  <a href="https://www.psychologytoday.com/blog/reel-therapy/201109/video-game-violence-part-i">Figure 3: Doom II</a> 
 </p>
 
 
@@ -60,7 +60,7 @@ An example of a NVE (not necessarily using DIS) is below. This is an example fro
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/VREngage_mak.jpg">
   <br>
-  <a href="https://www.mak.com/products/simulate/vr-engage">VR-Engage</a> 
+  <a href="https://www.mak.com/products/simulate/vr-engage">Figure 4: VR-Engage</a> 
 </p>
 
 Note that the 3D display is a bit more realistic than that of DOOM.
