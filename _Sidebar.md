@@ -6,7 +6,7 @@
    * [DoD Simulation Protocol Standards](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
    * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
 * [Networking](https://github.com/open-dis/DISTutorial/wiki/Networking)
-* [DIS PDU Segment Topics](https://github.com/open-dis/DISTutorial/wiki/PDU-Segment-Intro)
+* [DIS PDU Topics](https://github.com/open-dis/DISTutorial/wiki/PDU-Segment-Intro)
    * [Enumeration Values](https://github.com/open-dis/DISTutorial/wiki/Enumerations-for-Simulation-Interoperabilty)
    * [PDU Headers](https://github.com/open-dis/DISTutorial/wiki/PDU-Headers)  
    * [Entity Header](https://github.com/open-dis/DISTutorial/wiki/entity-header)
