@@ -14,7 +14,7 @@ TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as
 The illustration below shows the essentials of a four-layer interpretaton of the TCP/IP protocol.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/networking.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/networking.jpg">
   <br>
   <a href="">Figure 1: TCP/IP Protocal</a> 
 </p>
@@ -74,7 +74,7 @@ UDP is useful, but as with TCP sockets the initial solution is to send one messa
 Using broadcast uses conventional UDP sockets, but with a special approach to picking the message destination. Every host has an Internet Protocol number assigned to it. The below shows the values for a host:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/IPDisplay.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/IPDisplay.jpg">
   <br>
   <a href="">Figure 2: Apple Mac Network Display</a> 
 </p>
@@ -269,5 +269,4 @@ Source Code for Java Multicast Example
 ##### CPP Networking Source Code Examples
 
 This contains links to any source code examples for networking done in CPP. Each example typically contains a link to a .md file with an explanation of what the example shows, and a link to a source code control system for the example. This lets users download detailed, well-documented, but potentially large projects for each language the reader is interested in.
-
 
