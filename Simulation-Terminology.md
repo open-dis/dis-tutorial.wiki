@@ -7,7 +7,7 @@ Over time it was realized that DIS could be used to achieve other goals. Everyth
 The image below shows something about how graphics are used in simulation applications, for what purpose. This primarily is related to whether 3D grahics that try to create real world appearances are generated, by how many simulation hosts.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/VirtualGraphicsSpread.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/VirtualGraphicsSpread.jpg">
   <br>
   <a href="">Figure 1: Virtual Graphics</a> 
 </p>
@@ -31,7 +31,7 @@ This is where it starts to become interestng. The simulation is presenting graph
 An very simple display of the concept that uses the web-based Open Street Maps Javascript library is shown below. DIS messages are received from the network, and the web page shows unit locations. There is no attempt to make the unit look realistic, only assure that its map position is accurately displayed.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/MapDisDisplay.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/map.png">
   <br>
   <a href="">Figure 2: DIS in Open Street Maps</a> 
 </p>
@@ -42,7 +42,7 @@ This is where the application is beginning to create graphics that are, in princ
 
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/doom-ii.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/doom-ii.jpg">
   <br>
   <a href="https://www.psychologytoday.com/blog/reel-therapy/201109/video-game-violence-part-i">Figure 3: Doom II</a> 
 </p>
@@ -58,7 +58,7 @@ An example of a NVE (not necessarily using DIS) is below. This is an example fro
 
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/VREngage_mak.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/VR-Engage_mak.jpg">
   <br>
   <a href="https://www.mak.com/products/simulate/vr-engage">Figure 4: VR-Engage</a> 
 </p>
@@ -73,7 +73,7 @@ The aspect of augmented reality that is different from virutal reality or NVEs i
 
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/pokemanCapture.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/pokemanCapture.jpg">
   <br>
   <a href="https://www.destructoid.com/review-pokemon-go-374630.phtml">Pokemon Go</a> 
 </p>
