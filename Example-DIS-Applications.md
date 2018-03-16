@@ -6,14 +6,14 @@ There are a number of example applications of DIS available. This section simply
 
 The company MetaVR has created an application that uses DIS called the Virtual Reality Scene Generator (VRSG). The VRSG application can implement views of terrain, with varying weather, and that includes aircraft.
 
-MetaVR Has a web page devoted to the Virtual Reality Scene Generator application. Another web site for VRSG is at here, which features vehicles at the Yuma proving grounds and the Strait of Hormuz.
+MetaVR Has a web page devoted to the Virtual Reality Scene Generator application. Another web site for VRSG is at here, which features aircraft at the Yuma proving grounds and ships at the Strait of Hormuz.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/vrsgHelo.jpg?raw=true">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/hormuz.jpg">
   <br>
   <a href="http://www.metavr.com/products/vrsg/vrsgstandalone.html">Figure 1: Meta VR</a> 
   <br>
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/IranianAircraftModels.jpg?raw=true">  <br>
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/IranianAircraftModels.jpg">  <br>
   <a href="http://www.metavr.com/products/vrsg/vrsgstandalone.html">Figure 2: Meta VR</a>  
 </p>
 
@@ -24,7 +24,7 @@ This application is put out by Battlespace Simulations, Inc. Their web site is a
 MACE is a physics-based, many-on-many simulation and threat environment with a large order of battle, ideally suited for both standalone mission rehearsal and distributed mission simulation. MACE provides computer generated forces (CGF), sometimes called semi-autonomous forces (SAF), as well as scenario creation, management and IOS features. Using MACE, you can quickly and easily extend your distributed simulation framework. MACE supports the Distributed Interactive Simulation (DIS) architecture including simulation management, entity state, fire, detonate and emissions PDUs.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/mace.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/mace.jpg">
   <br>
   <a href="http://www.defence-and-security.com/contractors/training-and-simulation/battlespace-simulations/">Figure 3: Mace Interface</a> 
 </p>
@@ -46,7 +46,7 @@ Several aircraft models implemented, both civil and military.
 Two scenes provided, with many runways and radio stations.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/debian.png?raw=true">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/debian.png">
   <br>
   <a href="https://screenshots.debian.net/package/acm">Figure 4: ACM Interface</a> 
 </p>
@@ -57,7 +57,7 @@ DISWebGateway is a small open-dis project. The application can natively read DIS
 
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/disApplications/WebBasedApp.jpg?raw=true">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/WebBasedApp.jpg">
   <br>
   <a href="https://googlemaps.com">Figure 5: Google Maps</a> 
 </p>
