@@ -7,7 +7,7 @@ The technology that games are similar to what the military simulation applicatio
 
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/rectilinearPosition.jpeg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/rectilinearPosition.jpg">
   <br>
   <a href="">Figure 1: Coordinate System in Blender 3D</a> 
 </p>
@@ -20,7 +20,7 @@ We can also use other coordinate systems that are helpful for an player. A game 
 
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/multipleCoordinateAxes.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/multipleCoordinateAxes.jpg">
   <br>
   <a href="">Figure 2: Multiple Coordinate Systems</a> 
 </p>
@@ -46,7 +46,7 @@ DIS is used in many domains, including sea, subsurface, air, land, and space. If
 DIS chose to use a Cartesian coordinate system with its origin at the center of the earth, and to use meters as the unit of measurement. The X-axis of this coordinate system points out from the center of the earth and intersects the surface of the earth at the equator and prime meridian. The Y-axis likewise intersects the earth's surface at the equator, but at 90 degrees east longitude. The Z-axis points up through the north pole. This coordinate system rotates with the earth; it is sometimes called "Earth-Centered, Earth-Fixed" (ECEF).
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/DISCoordinateSystem.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/3DGlobal.jpg">
   <br>
   <a href="http://what-when-how.com/the-3-d-global-spatial-data-model/coordinate-systems-give-meaning-to-spatial-data-spatial-data-and-the-science-of-measurement-the-3-d-global-spatial-data-model/">Figure 3: Earth-Centered Coordinate System</a> 
 </p>
@@ -79,7 +79,7 @@ Many simulations use a East, North, Up (ENU) mapping convention for the local co
 
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/V_DIS_Messages/images/CoordinateSystemTransformation.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/CoordinateSystemTransformation.jpg">
   <br>
   <a href="">Figure 5: Coordinate System Transformation</a> 
 </p>
@@ -101,7 +101,7 @@ Figure 6. (two curves, describe a surface. same lat/lon, different 3D positions.
 How big of a deal is this? Some of the datums described above could result in a difference of up to 200 m from WGS-84. If you place a map that uses one of those datums into an environment that assumes WGS-84 you'll see terrain feature discrepancies even though latitude and longitude for the feature are identical on the two maps. There may be differences of hundreds of meters. This is illustrated in the figure below. The position of the Texas capitol building is described using identical latitude and longitude on all maps, but because the model for the shape of the earth differs between the maps, the position of the capitol building also differs.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/coordinateSystem/datumDifferences.png">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/datumDifferences.png">
   <br>
   <a href="">Figure 6: Datum Differences</a> 
 </p>
@@ -134,7 +134,7 @@ Especially in naval simulations it's popular to describe the position of entitie
 To convert latitude, longitude, and altitude to the DIS geocentric ("Earth-Centered, Earth Fixed") coordinate system:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LatLonAltToECEF.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/LatLonAltToECEF.jpg">
   <br>
   <a href="">Figure 7: Latitude, Longitude, and Altitude Equations</a> 
 </p>
@@ -146,7 +146,7 @@ Converting from DIS coordinates to latitude, longitude, and altitude is a little
 First, longitude:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LongitudeFromXYZ.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/LongitudeFromXYZ.jpg">
   <br>
   <a href="">Figure 8: Longitude Equations</a> 
 </p>
@@ -154,14 +154,14 @@ First, longitude:
 Next, latitude. This can be done iteratively for better precision but one iteration gives about five decimal places of accuracy:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/LatitudeFromXYZ.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/LatitudeFromXYZ.jpg">
   <br>
   <a href="">Figure 9: Latitude Equation</a> 
 </p>
 Finally, altitude:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/AltitudeFromXYZ.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/AltitudeFromXYZ.jpg">
   <br>
   <a href="">Figure 10: Altitude Equation</a> 
 </p>
@@ -178,7 +178,7 @@ We can place an entity in the world, but how do we know which way it's facing? I
 The record expressing orientation has fields for psi, theta, and phi. These represent angles, expressed in radians, in the entity's global coordinate system. First, rotate psi radians around the z-axis which points out the north pole in the DIS coordinate system. Then rotate theta radians around the y-axis, and finally phi radians around the x-axis. The final state, after three rotations, is shown in the image below:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/images/EulerAngles.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/EulerAngles.jpg">
   <br>
   <a href="">Figure 10: Euler Angles</a> 
 </p>
