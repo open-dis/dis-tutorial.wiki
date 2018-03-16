@@ -5,7 +5,7 @@ DIS originated from a Defense Advanced Research Agency (DARPA) project in the la
 A screen capture from an early SIMNET application is shown below:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/SimnetDisplay.jpg?raw=true">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/SimnetDisplay.jpg">
   <br>
   <a href="http://csis.pace.edu/~marchese/DPS/Lect4/lec4.htm">Figure 1: DARPA's SIMNET Project</a>  
 </p>
@@ -27,7 +27,7 @@ Be aware that the documents may specify only some advice, and actual application
 There are several documents approved in addition to the document that approves the structure of messages. An image from the IEEE document of what is trying to be accomplished is below:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/ieeeDocuments.jpeg?raw=true">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/ieeeDocuments.jpg">
   <br>
   <a href="https://standards.ieee.org/findstds/standard/1278.3-1996.html"> Figure 2: IEEE-1278.1 Documentation</a>  
 </p>
@@ -82,7 +82,7 @@ Unaddressed for all these document statements? Off-topic? Yes. But it's not well
 The 1278.3 standard says "This recommended practice establishes guidelines for exercise management and feedback in Distributed Interactive Simulation (DIS) exercises. It provides recommended procedures to plan, set up, execute, manage, and assess a DIS exercise." It describes a series of operations to correctly implement a simulation application. This is described by the illustration below.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/I_Introduction/images/DISProjectManagement.jpeg?raw=true">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/DISProjectManagement.jpg">
   <br>
   <a href="http://ieeexplore.ieee.org/document/6587044/">Figure 3: IEEE-1278.3 Documentation</a>  
 </p>
@@ -100,4 +100,3 @@ The 1278.4 document says:
 "This recommended practice establishes guidelines for the verification, validation, and accreditation (VV&A) of Distributed Interactive Simulation (DIS) exercises. It provides “how-to” procedures for plan- ning and conducting DIS exercise VV&A."
 
 Just because you wrote a large, complex application doesn't mean it works. 1278.4 describes operations and procedures that can be used to assess it. Assessment can be particularly useful in simulation operations; very frequently it demands frequent and small changes to the code, and any change at all can cause unwanted surprising effects. 
-
