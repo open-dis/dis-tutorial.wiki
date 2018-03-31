@@ -12,7 +12,7 @@ At the same time, this tutorial is not about how to write an implementation of D
 
 ## Byte Order
 
-DIS sends information in binary format between hosts. Those hosts may have CPUs from any of many vendors, and CPU makers have made different choices about how to represent numbers that take more than one byte to represent. An "integer," for example, often is represented with 4 bytes. But the question is, does the byte farthest to the left have the highest value, or the byte farthest to the right? This seems odd, but the CPU vendors made different choices for decades. The TCP/IP protocol largely chose to do "big endian" arrangement for multi-byte numbers. In fact, it happens so often that "big endian" is sometimes called "network byte order." But the Intel CPUs and, today, several other CPUS choose to use "little endian" multibyte numbers. [(Endianness)](https://en.wikipedia.org/wiki/Endianness)
+DIS sends information in binary format between hosts. Those hosts may have CPUs from any of many vendors, and CPU makers have made different choices about how to represent numbers that take more than one byte to represent. An "integer," for example, often is represented with 4 bytes. But the question is, does the byte farthest to the left have the highest value, or the byte farthest to the right? This seems odd, but the CPU vendors made different choices for decades. The TCP/IP protocol largely chose to do "big endian" arrangement for multi-byte numbers. In fact, it happens so often that "big endian" is sometimes called "network byte order." But the Intel CPUs and, today, several other CPUs choose to use "little endian" multibyte numbers. [(Endianness)](https://en.wikipedia.org/wiki/Endianness)
 
 DIS sends many multi-byte data fields such as short integers, full integers, floating point numbers, and double precision floating point numbers. From a programming operation standpoint one danger is to write your own DIS code, read a PDU, and then incorrectly decode the DIS message as little endian binary data. This will cause very strange results, because the field values will be translated to values far away from reality.
 
@@ -22,7 +22,7 @@ In the end, be aware of the possibility of error when you create a DIS message a
 
 ## Languages and Implementations
 
-What's standardized in DIS is the messages placed on the network, not an API, or for that matter languages at all. Where HLA has standardized APIs for Java and C++, DIS can be implemented in Python, Javascript, C++, Objective-C, C#, or any other language that can read and write binary code. Even within C++ there can be different APIs in the implementation.
+What's standardized in DIS is the messages placed on the network, not an API, or for that matter languages at all. While HLA has standardized APIs for Java and C++, DIS can be implemented in Python, Javascript, C++, Objective-C, C#, or any other language that can read and write binary data to the internet. Even within C++ there can be different APIs in the implementation.
 
 To compare two open source implementations in the , consider [KDIS](https://sourceforge.net/projects/kdis/) and [Open-DIS](https://github.com/open-dis/open-dis-cpp) and their API implementations of one of an Entity State PDU, one of the most used PDUs. Both implementations have slightly different code to do exactly the same thing, in this case setting a number in an object that identifies what type of PDU message this is. In the case of KDIS, it looks like this:
 ```C++
@@ -58,6 +58,8 @@ As does the Open-DIS Javascript implementation. The direct access (arguably) fol
 #### Entity Information Family
 
 The Entity Information Family is a group of PDUs that are related to that of the position and other information about entities. They describe the location of entities, and sometimes their collision. An image of the PDUs in the family is below.
+
+In addition PDUs are defined up into "families." There are PDUs grouped into moving entities, colliding, doing logistics, and more. There are a dozen families that the PDUs are divided into.
 
 Alt text
 
