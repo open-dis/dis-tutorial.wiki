@@ -44,7 +44,7 @@ void setPduType(unsigned char pX);
 
 The function name for setting the pdu type is not the same--one uses a capital letters in places the other does not, to begin with. That means changing a C++ simulation to use Open-DIS rather than KDIS is likely to involve considerable work to change the simulation code. The function calls in the code would need to change, at least, and it would likely involve many other changes to the code logic.
 
-Likewise, a the API changes between languages. The Open-DIS Python language implementation of DIS relies on the programmer directly accessing the pduType data field of PDU object instead of using an accessor method:
+Likewise, the API changes between languages. The Open-DIS Python language implementation of DIS relies on the programmer directly accessing the pduType data field of PDU object instead of using an accessor method:
 ```C++
 self.pduType = 1
 ```
@@ -55,11 +55,13 @@ As does the Open-DIS Javascript implementation. The direct access (arguably) fol
 
 ### Entity Families
 
+Families contain a group of PDUs that work with each other. For example, they may connect with messages that relate to live vehicles colliding with each other, or radio traffic. If your simulation simply doesn't have a radio it can't make use of those PDUs. On the other hand, it can make sense to detect the type of PDU being sent to silently discard it in the binary-to-code decoding, which would reduce the incoming traffic. You can also use different multicast channels for some areas.
+
 #### 0: Other. 
 
 Sometimes the sender will forget to include the PDU Family field. Not being able to retrieve it is a good sign that the PDU is defective. Simply discarding it is a good practice.
 
-### 1: Entity Information/Interaction PDUs
+#### 1: Entity Information/Interaction PDUs
 
 The PDU number--each major PDU has a PDU number, which is not necessarily in sequential steps. In the Entity State PDU member the PDU is number 1, the Entity State Update is PDU number 67, and the Collision-Elastic PDU number 66. Click on the link to get an explanation of the PDU.
 
@@ -69,7 +71,9 @@ The PDU number--each major PDU has a PDU number, which is not necessarily in seq
 4) Entity State Update (67)
 5) Attribute (72)
 
-### 2: Warfare
+See the links for more information on the PDUs.
+
+#### 2: Warfare
 
 #### 3: Logistics
 
