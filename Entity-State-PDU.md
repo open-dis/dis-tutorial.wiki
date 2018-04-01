@@ -18,10 +18,12 @@ Every entity handled by DIS--every vehicle, every person whose position is descr
 
 There can be more than one (or two!) force affiliations on the battlefield. The force ID field lets you specify this. The values set are defined in the Enumerated and Bit Encoded Values (EBV) document published by SISO. This document contains many predefined values. This is the case for force ID fields, as shown below:
 
-| Force	| Integer | Field | Value |  Other |
-| ----- | ------- | ----- | ----- | -------|	
-| 0     | Friendly| 1     | Opposing |
-| 2     | Neutral | 3     | Number of Variable Parameters|
+| Field Value	| Force |
+| ----- | ------- | 
+| 0     | Other | 
+| 1     | Friendly |
+| 2     | Opposing | 
+| 3     | Other |
 
 The ESPDU can also contain some extra parameters with Tartary, programmer-defined data. This field identifies the number of the parameters (which are of a predefined size) at the end of the PDU. This is described in greater detail later in the document.
 
