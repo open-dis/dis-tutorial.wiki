@@ -4,13 +4,13 @@ Describing what the Entity State PDU (ESPDU) does can be complicated or simple. 
 
 The Java language class documentation for the ESPDU class is available here.
 
-## PDU header
+## PDU Header
 
-Every ESPDU starts with the PDU header, just as does every other PDU.
+Every ESPDU starts with the PDU header, just as does every other PDU. 
 
 ## Enity ID
 
-Every entity handled by DIS--every vehicle, every person whose position is described, every ship, every aircraft--must have an ID to uniquely identify it. This is what the entity ID is. It is described later, butiIt consists of a triplet of three numeric values: {Site, Application, Entity}. The triplet, together, must be unique. Arriving ESPDUs decode the entity ID and use it to update the position and orientation of the entity it is tracking.
+Every entity handled by DIS--every vehicle, every person whose position is described, every ship, every aircraft, every minefield--must have an ID to uniquely identify it. This is what the entity ID is. It is described later, but it consists of a triplet of three numeric values: {Site, Application, Entity}. The triplet, together, must be unique. Arriving ESPDUs decode the entity ID and use it to update the position and orientation of the entity it is tracking.
 
 ## Entity ID is discussed in greater depth in Section IV: Entity Identifiers
 
@@ -27,7 +27,7 @@ There can be more than one (or two!) force affiliations on the battlefield. The 
 
 The ESPDU can also contain some extra parameters with Tartary, programmer-defined data. This field identifies the number of the parameters (which are of a predefined size) at the end of the PDU. This is described in greater detail later in the document.
 
-Entity type
+## Entity type
 
 One question is how the receiver should draw the entity. How does the simulation know what it looks like? The type of the entity being described is included in the entity type field of the ESPDU. The receiving simulation can identify the entity type and, if it has a model for the entity, use that model to draw on the screen.
 
