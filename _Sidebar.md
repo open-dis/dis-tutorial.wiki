@@ -18,6 +18,7 @@
       * [Publishing and Removal of Entities](https://github.com/open-dis/DISTutorial/wiki/Publishing-and-Removal-of-Entities)
    * [PDU Types](https://github.com/open-dis/DISTutorial/wiki/PDU-Types)
       * [Entity State PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-State-PDU)
+      * [Collision PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-PDU)
 
 * [DIS Messages](https://github.com/open-dis/DISTutorial/wiki/DIS-Messages)
 * [Acronym and Reference Page](https://github.com/open-dis/DISTutorial/wiki/acronym-and-reference-page)
