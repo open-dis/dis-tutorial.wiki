@@ -59,9 +59,17 @@ As does the Open-DIS Javascript implementation. The direct access (arguably) fol
 
 Sometimes the sender will forget to include the PDU Family field. Not being able to retrieve it is a good sign that the PDU is defective. Simply discarding it is a good practice.
 
-#### 1: Entity Information/Interaction
+### 1: Entity Information/Interaction PDUs
 
-#### 2: Warfare
+The PDU number--each major PDU has a PDU number, which is not necessarily in sequential steps. In the Entity State PDU member the PDU is number 1, the Entity State Update is PDU number 67, and the Collision-Elastic PDU number 66. Click on the link to get an explanation of the PDU.
+
+1) Entity State (1)
+2) Collision (4)
+3) Collision-Elastic (66)
+4) Entity State Update (67)
+5) Attribute (72)
+
+### 2: Warfare
 
 #### 3: Logistics
 
