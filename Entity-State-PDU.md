@@ -31,9 +31,7 @@ The ESPDU can also contain some extra parameters with Tartary, programmer-define
 
 One question is how the receiver should draw the entity. How does the simulation know what it looks like? The type of the entity being described is included in the entity type field of the ESPDU. The receiving simulation can identify the entity type and, if it has a model for the entity, use that model to draw on the screen.
 
-Field Name	Value Entity Kind	The kind of entity described by the Entity Type record Domain	The domain in which the entity operates (e.g., subsurface, surface, and land) except for munition entities Country	Nation to which the entity belongs Category	Unique ID Subcategory	Unique ID Specific	Unique ID Extra	Unique ID The EBV document includes SISO defined collections of entity types. For example, the UK Challenger Main Battle tank has these values:
-
-Field Name	Value Entity Kind	1 Domain	1 (land) Country	223 (UK) Category	1 Subcategory	2 Specific	2 (Mk 2) Extra	Unused This information was defined in the EBV SISO document, and is an agreed-upon, compact, and exact vocabulary for defining entity types.
+You can gain a section decoded to using SISO numbers for types of entities at [a section of the wiki](https://github.com/open-dis/DISTutorial/wiki/Entity-Types)
 
 ## Alternate Entity Type
 
@@ -45,15 +43,17 @@ How fast the entity is moving. Three coordinate values (x, y, and z) are used. T
 
 The coordinate system used in the field varies. It could be global, with a coordinate system that has its origin at the center of the earth, or it may use a more local coordinate system. The type of coordinate system used in the field is set in the dead reckoning field below.
 
+[Entity Moving](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems)
+
 ## Entity Location
 
-The entity location is interesting. It uses a three-value record, X, Y, and Z, that measures the distance from the center of earth. These values can be converted to latitude, longitude, and altitude with some mathematical work, or to MGRS coordinates, or to a local coordinate system placed with its origin at a known location. It is described further in a later section.
+The entity location is interesting. It uses a three-value record, X, Y, and Z, that measures the distance from the center of earth. These values can be converted to latitude, longitude, and altitude with some mathematical work, or to MGRS coordinates, or to a local coordinate system placed with its origin at a known location.
 
-Entity Location is discussed in more detail at Entity Location
+Entity Location is discussed used many places when discussing [ESPDUs](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems).
 
 ## Entity orientation
 
-This determines which way the entity is pointing. It's a little mysterious; what defines the "front" or "up" of an entity? Still, it can often be defined. As with the location, this is described elsewhere, but is done with what are called "Euler angles."
+This determines which way the entity is pointing. It's a little mysterious; what defines the "front" or "up" of an entity? Still, it can often be defined. As with the location, this is described elsewhere, but is done with what are called "Euler angles." See the same [wiki section](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems)
 
 ## Entity appearances
 
@@ -67,7 +67,7 @@ This is another subject discussed elsewhere. (Sigh.)
 
 ## Entity Marking
 
-This is a useful debugging measure. The marking is effectively 11 string characters. This lets presenting applications use the string to have a small description drawn along with the 3D model. Viewers can view something like "Open-DISApp" or "FooApp".
+This is a useful debugging measure. The marking is has one byte in the zeroth first byte followed by 11 characters. This lets presenting applications use the string to have a small description drawn along with the 3D model. Viewers can view something like "Open-DISApp" or "FooApp".
 
 ## Capabilities
 
