@@ -1,4 +1,4 @@
-== Entity State PDU
+## Entity State PDU
 
 The entity state PDU is one of the most widely used PDUs in DIS. It includes the unique ID of the entity described, numeric values that describe the type of entity, and its position, orientation, velocity, acceleration, and the dead reckoning algorithm that should be used between the receipt of other position PDUs.
 
@@ -6,21 +6,24 @@ Describing what the Entity State PDU (ESPDU) does can be complicated or simple. 
 
 The Java language class documentation for the ESPDU class is available here.
 
-=== PDU header
+### PDU header
 
 Every ESPDU starts with the PDU header, just as does every other PDU.
 
-Enity ID
+### Enity ID
 
 Every entity handled by DIS--every vehicle, every person whose position is described, every ship, every aircraft--must have an ID to uniquely identify it. This is what the entity ID is. It is described later, butiIt consists of a triplet of three numeric values: {Site, Application, Entity}. The triplet, together, must be unique. Arriving ESPDUs decode the entity ID and use it to update the position and orientation of the entity it is tracking.
 
-Entity ID is discussed in greater depth in Section IV: Entity Identifiers
+### Entity ID is discussed in greater depth in Section IV: Entity Identifiers
 
-Force ID
+### Force ID
 
 There can be more than one (or two!) force affiliations on the battlefield. The force ID field lets you specify this. The values set are defined in the Enumerated and Bit Encoded Values (EBV) document published by SISO. This document contains many predefined values. This is the case for force ID fields, as shown below:
 
-Force	Integer Field Value Other	0 Friendly	1 Opposing	2 Neutral	3 Number of Variable Parameters
+| Force	| Integer | Field | Value |  Other |
+| ----- | ------- | ----- | ----- | -------|	
+| 0     | Friendly| 1     | Opposing |
+| 2     | Neutral | 3     | Number of Variable Parameters|
 
 The ESPDU can also contain some extra parameters with Tartary, programmer-defined data. This field identifies the number of the parameters (which are of a predefined size) at the end of the PDU. This is described in greater detail later in the document.
 
