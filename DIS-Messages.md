@@ -75,25 +75,104 @@ See the links for more information on the PDUs.
 
 #### 2: Warfare
 
+1) Fire (2)
+2) Detonation (3)
+3) Directed Energy Fire (68)
+4) Entity Damage Status (69)
+
 #### 3: Logistics
+
+1) Service Request (5)
+2) Resupply Offer (6)
+3) Resupply Received (7)
+4) Resupply Cancel (8)
+5) Repair Complete (9)
+6) Repair Response (10)
 
 #### 4: Radio Communication
 
+1) Create Entity (11)
+2) Remove Entity (12)
+3) Start/Resume (13)
+4) Stop/Freeze (14)
+5) Acknowledge (15)
+6) Action Request (16)
+7) Action Response (17)
+8) Data Query (18)
+9) Set Data (19)
+10) Data(20)
+11) EventReport(21)
+12) Comment(22)
+
 #### 5: Simulation Management
+
+1) Electromagnetic Emission (23)
+2) Designator (24)
+3) Underwater Acoustic (UA) (29)
+4) IFF (28)
+5) Supplemental Emission/Entity State (SEES) (30)
 
 #### 6: Distributed Emission Regeneration
 
+1) Electromagnetic Emission (23)
+2) Designator (24)
+3) Underwater Acoustic (UA) (29)
+4) IFF (28)
+5) Supplemental Emission/Entity State (SEES) (30)
+
 #### 7: Entity Management
+
+1) Transmitter (25)
+2) Signal (26)
+3) Receiver (27)
+4) Intercom Signal (31)
+5) Intercom Control (32)
 
 #### 8: Minefield
 
+1) Minefield State (37)
+2) Minefield Query (38)
+3) Minefield Data (39)
+4) Minefield Response Negative Acknowledgment (NACK) (40)
+
 #### 9: Synthetic Environment
+
+1) Environmental Process (41)
+2) Gridded Data (42)
+3) Point Object State (43)
+4) Linear Object State (44)
+5) Areal Object State (45)
 
 #### 10: Simulation Management with Reliability
 
+1) Create Entity-R (51)
+2) Remove Entity-R (52)
+3) Start/Resume-R (53)
+4) Stop/Freeze-R (54)
+5) Acknowledge-R (55)
+6) Action Request-R (56)
+7) Action Response-R (57)
+8) Data Query-R (58)
+9) Set Data-R (59)
+10) Data-R(60)
+11) EventReport-R(61)
+12) Comment-RMessage(62)
+13) RecordQuery-R(65)
+14) SetRecord-R(64)
+15) Record-R(63)
+
 #### 11: Live Entity
 
+1) Information Operations Action (70)
+2) Information Operations Report (71)
+
 #### 12: Non-Real Time
+
+1) Time Space Position Information (TSPI) (46)
+2) Appearance (47)
+3) Articulated Parts (48)
+4) LE Fire (49)
+5) LE Detonation (50)
 
 #### 129: Experimental - Computer Generated Forces
 
