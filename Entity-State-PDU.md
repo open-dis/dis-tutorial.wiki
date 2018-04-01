@@ -2,7 +2,7 @@ The entity state PDU is one of the most widely used PDUs in DIS. It includes the
 
 Describing what the Entity State PDU (ESPDU) does can be complicated or simple. Some of the capabilities are described in greater detail elsewhere in this document.
 
-The Java language class documentation for the ESPDU class is available here.
+The Java javadoc for examining the [ESPDU is](https://github.com/open-dis/open-dis-java/blob/master/javadoc/edu/nps/moves/dis7/EntityStatePdu.html).
 
 ## PDU Header
 
