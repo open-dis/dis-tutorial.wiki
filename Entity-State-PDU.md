@@ -8,13 +8,11 @@ The Java language class documentation for the ESPDU class is available here.
 
 Every ESPDU starts with the PDU header, just as does every other PDU. 
 
-## Enity ID
+## Entity ID
 
 Every entity handled by DIS--every vehicle, every person whose position is described, every ship, every aircraft, every minefield--must have an ID to uniquely identify it. This is what the entity ID is. It is described later, but it consists of a triplet of three numeric values: {Site, Application, Entity}. The triplet, together, must be unique. Arriving ESPDUs decode the entity ID and use it to update the position and orientation of the entity it is tracking.
 
-## Entity ID 
-
-The three short numbers that make up the Entity ID are discussed elsewhere.
+[The Entity ID](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers) is a is a more eleaborate treatment.
 
 ## Force ID
 
