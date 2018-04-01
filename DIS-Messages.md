@@ -51,11 +51,41 @@ self.pduType = 1
 
 As does the Open-DIS Javascript implementation. The direct access (arguably) follows some of the Python and Javascript language writing habits, while C++ and Java typically use access methods to set or retrieve field values. The Java Open-DIS implementation relies on the "getPduType()" and "setPduType()" methods and the habits of the Java language. There is no standard at all for the names of the API functions to set the value--any method name at all is legitimate, and any popular language implementation can be used in any language capable of reading and writing binary data to the network.
 
-## List of All PDUs
+## List of All Families and PDUs
 
 ### Entity Families
 
-#### Entity Information Family
+#### 0: Other. 
+
+Sometimes the sender will forget to include the PDU Family field. Not being able to retrieve it is a good sign that the PDU is defective. Simply discarding it is a good practice.
+
+#### 1: Entity Information/Interaction
+
+#### 2: Warfare
+
+#### 3: Logistics
+
+#### 4: Radio Communication
+
+#### 5: Simulation Management
+
+#### 6: Distributed Emission Regeneration
+
+#### 7: Entity Management
+
+#### 8: Minefield
+
+#### 9: Synthetic Environment
+
+#### 10: Simulation Management with Reliability
+
+#### 11: Live Entity
+
+#### 12: Non-Real Time
+
+#### 129: Experimental - Computer Generated Forces
+
+### Entity Information Family
 
 The Entity Information Family is a group of PDUs that are related to that of the position and other information about entities. They describe the location of entities, and sometimes their collision. An image of the PDUs in the family is below.
 
