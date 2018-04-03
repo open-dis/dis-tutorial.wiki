@@ -5,13 +5,8 @@ This page outlines the types of PDUs that DIS uses. More detailed information ca
 
 The ESPDU communicates the following information about the entity's state. It is often the most used PDU.
 
-### Collision
-Collision PDUs are used to communicate collisions between two simulated entities or between an entity and an object in the simulated world. The collision PDU communicates the following information:
-1. Identification of the entity that issued the PDU
-2. Identification of the entity that the issuing entity collided with
-3. Event identification of the specific event marked by the collision of the entities.
-4. Information for damage determination. This information is used by each entity to determine the extend of collision damage, including velocity vectors, masses, location of collided object.
-5. Information identifying whether the collision was elastic or inelastic.
+### [Collision PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-PDU)
+Collision PDUs are used to communicate collisions between two simulated entities or between an entity and an object in the simulated world. 
 
 ### Collision-Elastic
 Collision-Elastic PDUs provide a mechanism for introducing high-fidelity interactions in DIS exercises. It is a specific type of Collision PDU that accounts for linear and rotational momentum transfer, variable elasticity, and surface orientation-dependent momentum transfer. Elastic collisions are handled with an algorithm defined in IEEE 1278.1 section 5.3.4.
