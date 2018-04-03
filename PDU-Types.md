@@ -1,18 +1,9 @@
 This page outlines the types of PDUs that DIS uses. More detailed information can be found in IEEE 1278.1 chapter 5.
 
 ## Entity Information/Interaction
-### Entity State
+### [Entity State PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-State-PDU)
 
-The ESPDU communicates the following information about the entity's state:
-
-1. Identification of the entity that issued the PDU
-2. Identification of the force to which the entity belongs
-3. Issuing entity's specific entity type
-4. Issuing entity's alternate entity type for use with the Guise Function
-5. Information about the location of the entity in the simulated world and its orientation, including location with respect to the world, velocity, orientation, and dead reckoning parameters used for extrapolating this entity's position.
-6. Information required for representation of the entity's appearance including the appearance of the entity (e.g., normal, smoking, on fire, producing a dust cloud, etc.), markings, presence of variable parameter records (e.g. articulated/attached parts)
-7. Capabilities of the entity, including resupply and repair.
-8. Other information to support the management and interaction of this entity with the synthetic environment.
+The ESPDU communicates the following information about the entity's state. It is often the most used PDU.
 
 ### Collision
 Collision PDUs are used to communicate collisions between two simulated entities or between an entity and an object in the simulated world. The collision PDU communicates the following information:
