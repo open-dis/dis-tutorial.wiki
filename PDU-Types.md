@@ -8,7 +8,7 @@ The ESPDU communicates the following information about the entity's state. It is
 ### [Collision PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-PDU)
 Collision PDUs are used to communicate collisions between two simulated entities or between an entity and an object in the simulated world. 
 
-### [Collision-Elastic PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-PDU)
+### [Collision-Elastic PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-Elastic-PDU)
 Collision-Elastic PDUs provide a mechanism for introducing high-fidelity interactions in DIS exercises. 
 
 ### Entity State Update
