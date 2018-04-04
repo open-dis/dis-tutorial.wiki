@@ -52,8 +52,17 @@ The PDU type is 3.
 
 The Detonation PDU communicates the impact or detonation of a munition, non-munition explosion, or the burst/ignition of an expendable. 
 
-### Directed Energy Fire
-### Entity Damage Status
+### Directed Energy Fire PDU
+
+The PDU type is 68.
+
+The Directed Energy PDU relates to lasers.
+
+### Entity Damage Status PDU
+
+Type PDU type is 69.
+
+Energy damage also relates to lasers.
 
 ## Logistics Family
 ### Service Request
