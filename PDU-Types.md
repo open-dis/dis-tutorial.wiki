@@ -19,7 +19,7 @@ The ES Update PDU reduces network bandwidth by communicating only specific non-s
 The Attribute PDU serves two functions. It is a means to extending a PDU with additional information not defined in the PDU itself. It may also be used to communicate attributes that are not associated with a specific PDU type. The attribute PDU contains the following information:
 
 ## Warfare
-### Fire
+### [Fire PDU](https://github.com/open-dis/DISTutorial/wiki/Attribute_PDU)
 The Fire PDU communicates information associated with the firing of a weapon or expendable. This information feeds visuals, sensors, and effects at the moment of firing and is used to identify the firing entity. 
 
 ### Detonation
