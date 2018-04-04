@@ -1,24 +1,45 @@
 This page outlines the types of PDUs that DIS uses. More detailed information can be found in IEEE 1278.1 chapter 5.
 
+## No Family
+
+Sometimes programmers overlook setting up default values, such as the families set to zero, or the PDU type set to zero or a very large number. Without having values for these fields you'll cause problems.
+
 ## Entity Information/Interaction Family
+
+The Entity Information/Interaction PDU family members are responsible for exchanging information such as entity positions, orientations, speed, collisions, and more. The unique ID of the family is 1.
+
 ### [Entity State PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-State-PDU)
 
-The ESPDU communicates the following information about the entity's state. It is often the most used PDU.
+The ESPDU communicates the following information about the entity's state. It is often the most used PDU. The value of ESPDU PDU type field in the header is 1.
 
 ### [Collision PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-PDU)
-Collision PDUs are used to communicate collisions between two simulated entities or between an entity and an object in the simulated world. 
+
+Collisions are PDU ID 4.
+
+The Collision PDUs are used to communicate collisions between two simulated entities or between an entity and an object in the simulated world. 
 
 ### [Collision-Elastic PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-Elastic-PDU)
+
+Collision-Elastic PDUs have ID 66
+
 Collision-Elastic PDUs provide a mechanism for introducing high-fidelity interactions in DIS exercises. 
 
 ### [Entity State Update PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-State-Update-PDU)
+
+The Entity State Update PDU has an ID of 67.
+
 The ES Update PDU reduces network bandwidth by communicating only specific non-static information about an entity's state. This is a complement to, not replacement for, the ESPDU. Information contained mirrors the ESPDU.
 
 ### [Attribute PDU](https://github.com/open-dis/DISTutorial/wiki/Attribute-PDU)
 
-The Attribute PDU serves two functions. It is a means to extending a PDU with additional information not defined in the PDU itself. It may also be used to communicate attributes that are not associated with a specific PDU type. The attribute PDU contains the following information:
+The Attribute PDU has an ID of 
 
-## Warfare
+The Attribute PDU serves two functions. It is a means to extending a PDU with additional information not defined in the PDU itself. It may also be used to communicate attributes that are not associated with a specific PDU type.
+
+## Warfare Family
+
+The Warfare Family has a value of 2.
+
 ### [Fire PDU](https://github.com/open-dis/DISTutorial/wiki/Fire-PDU)
 The Fire PDU communicates information associated with the firing of a weapon or expendable. This information feeds visuals, sensors, and effects at the moment of firing and is used to identify the firing entity. 
 
