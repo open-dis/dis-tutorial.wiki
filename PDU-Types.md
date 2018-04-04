@@ -11,18 +11,19 @@ Collision PDUs are used to communicate collisions between two simulated entities
 ### [Collision-Elastic PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-Elastic-PDU)
 Collision-Elastic PDUs provide a mechanism for introducing high-fidelity interactions in DIS exercises. 
 
-### [Entity State Update PDU](https://github.com/open-dis/DISTutorial/wiki/Entity_State_Update_PDU)
+### [Entity State Update PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-State-Update-PDU)
 The ES Update PDU reduces network bandwidth by communicating only specific non-static information about an entity's state. This is a complement to, not replacement for, the ESPDU. Information contained mirrors the ESPDU.
 
-### [Attribute PDU](https://github.com/open-dis/DISTutorial/wiki/Attribute_PDU)
+### [Attribute PDU](https://github.com/open-dis/DISTutorial/wiki/Attribute-PDU)
 
 The Attribute PDU serves two functions. It is a means to extending a PDU with additional information not defined in the PDU itself. It may also be used to communicate attributes that are not associated with a specific PDU type. The attribute PDU contains the following information:
 
 ## Warfare
-### [Fire PDU](https://github.com/open-dis/DISTutorial/wiki/Attribute_PDU)
+### [Fire PDU](https://github.com/open-dis/DISTutorial/wiki/Fire-PDU)
 The Fire PDU communicates information associated with the firing of a weapon or expendable. This information feeds visuals, sensors, and effects at the moment of firing and is used to identify the firing entity. 
 
-### Detonation
+### [Detonation PDU](https://github.com/open-dis/DISTutorial/wiki/Detonation-PDU)
+
 The Detonation PDU communicates the impact or detonation of a munition, non-munition explosion, or the burst/ignition of an expendable. IEEE1278.1 5.4.4.1 contains a representative list of detonation types. The Detonation PDU contains the following information:
 1. General Requirements (event identifier, velocity, world location, det result, variable parameter records, indication of munition or non-munition explosion)
 2. Munition Detonation (firing entity identifier, target entity identifier, munition type, munition warhead, fuse, quantity, rate of fire, location wrt target entity)
