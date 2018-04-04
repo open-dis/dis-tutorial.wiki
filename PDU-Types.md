@@ -11,7 +11,7 @@ Collision PDUs are used to communicate collisions between two simulated entities
 ### [Collision-Elastic PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-Elastic-PDU)
 Collision-Elastic PDUs provide a mechanism for introducing high-fidelity interactions in DIS exercises. 
 
-### Entity State Update
+### [Entity State Update PDU](https://github.com/open-dis/DISTutorial/wiki/Entity_State_Update_PDU)
 The ES Update PDU reduces network bandwidth by communicating only specific non-static information about an entity's state. This is a complement to, not replacement for, the ESPDU. Information contained mirrors the ESPDU.
 
 ### Attribute
