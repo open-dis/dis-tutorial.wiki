@@ -1,6 +1,6 @@
 This page outlines the types of PDUs that DIS uses. More detailed information can be found in IEEE 1278.1 chapter 5.
 
-## Entity Information/Interaction
+## Entity Information/Interaction Family
 ### [Entity State PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-State-PDU)
 
 The ESPDU communicates the following information about the entity's state. It is often the most used PDU.
@@ -24,16 +24,12 @@ The Fire PDU communicates information associated with the firing of a weapon or 
 
 ### [Detonation PDU](https://github.com/open-dis/DISTutorial/wiki/Detonation-PDU)
 
-The Detonation PDU communicates the impact or detonation of a munition, non-munition explosion, or the burst/ignition of an expendable. IEEE1278.1 5.4.4.1 contains a representative list of detonation types. The Detonation PDU contains the following information:
-1. General Requirements (event identifier, velocity, world location, det result, variable parameter records, indication of munition or non-munition explosion)
-2. Munition Detonation (firing entity identifier, target entity identifier, munition type, munition warhead, fuse, quantity, rate of fire, location wrt target entity)
-3. Non-munition Explosion Detonation (source entity identifier, exploded entity identifier, event identifier, world location, entity location, det result, variable parameter records, description of explosion characteristics)
-4. Expendable Detonation (launching entity identifier, threat entity identifier, expendable entity identifier, expendable type)
+The Detonation PDU communicates the impact or detonation of a munition, non-munition explosion, or the burst/ignition of an expendable. 
 
 ### Directed Energy Fire
 ### Entity Damage Status
 
-## Logistics
+## Logistics Family
 ### Service Request
 ### Resupply Offer
 ### Resupply Received
@@ -41,7 +37,8 @@ The Detonation PDU communicates the impact or detonation of a munition, non-muni
 ### Repair Complete
 ### Repair Response
 
-## Simulation Management
+## Simulation Management Family
+
 ### Create Entity
 ### Remove Entity
 ### Start/Resume
@@ -55,40 +52,40 @@ The Detonation PDU communicates the impact or detonation of a munition, non-muni
 ### Event Report
 ### Comment
 
-## Distributed Emission Regeneration
+## Distributed Emission Regeneration Family
 ### Electromagnetic Emission
 ### Designator
 ### Underwater Acoustic
 ### IFF
 ### Supplemental Emission/Entity State
 
-## Radio Communications
+## Radio Communications Family
 ### Transmission
 ### Signal
 ### Receiver
 ### Intercom Signal
 ### Intercom Control
 
-## Entity Management
+## Entity Management Family
 ### Aggregate State
 ### IsGroupOf
 ### Transfer Ownership
 ### IsPartOf
 
-## Minefield
+## Minefield Family
 ### Minefield State
 ### Minefield Query
 ### Minefield Data
 ### Minefield Response Negative Acknowledgment
 
-## Synthetic Environment
+## Synthetic Environment Family
 ### Environmental Process
 ### Gridded Data
 ### Point Object State
 ### Linear Object State
 ### Areal Object State
 
-## Simulation Management with Reliability
+## Simulation Management with Reliability Family
 ### Create Entity-R
 ### Remove Entity-R
 ### Start/Resume-R
@@ -105,15 +102,15 @@ The Detonation PDU communicates the impact or detonation of a munition, non-muni
 ### Set Record-R
 ### Record-R
 
-## Information Operations
+## Information Operations Family
 ### Information Operations Action
 ### Information Operations Report
 
-## Live Entity
+## Live Entity Family
 ### Time Space Position Information
 ### Appearance
 ### Articulated Parts
 ### LE Fire
 ### LE Detonation
 
-## Non-Real-Time Protocol
+## Non-Real-Time Protocol Family
