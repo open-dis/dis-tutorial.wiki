@@ -14,15 +14,9 @@ Collision-Elastic PDUs provide a mechanism for introducing high-fidelity interac
 ### [Entity State Update PDU](https://github.com/open-dis/DISTutorial/wiki/Entity_State_Update_PDU)
 The ES Update PDU reduces network bandwidth by communicating only specific non-static information about an entity's state. This is a complement to, not replacement for, the ESPDU. Information contained mirrors the ESPDU.
 
-### Attribute
+### [Attribute PDU](https://github.com/open-dis/DISTutorial/wiki/Attribute_PDU)
+
 The Attribute PDU serves two functions. It is a means to extending a PDU with additional information not defined in the PDU itself. It may also be used to communicate attributes that are not associated with a specific PDU type. The attribute PDU contains the following information:
-1. Identification of the originating simulation
-2. Identification of the PDU type to which the Attribute records apply
-3. Identification of the Protocol Version of the PDU type
-4. Identification of the Master Attribute Record Type, if only one record type appears in all Attribute records
-5. An indication of the action that this Attribute PDU represents
-6. One or more Attribute Record Sets, one Entity or Object ID per set
-(Attribute Record Sets contain the entity or object ID to which all Attribute records in the set apply and one or more Attribute records)
 
 ## Warfare
 ### Fire
