@@ -52,7 +52,7 @@ The PDU type is 3.
 
 The Detonation PDU communicates the impact or detonation of a munition, non-munition explosion, or the burst/ignition of an expendable. 
 
-### Directed Energy Fire PDU
+### [Directed Energy PDU](https://github.com/open-dis/DISTutorial/wiki/Directed-Energy-PDU)
 
 The PDU type is 68.
 
