@@ -32,7 +32,7 @@ The ES Update PDU reduces network bandwidth by communicating only specific non-s
 
 ### [Attribute PDU](https://github.com/open-dis/DISTutorial/wiki/Attribute-PDU)
 
-The Attribute PDU has an ID of 
+The Attribute PDU has an ID of 72
 
 The Attribute PDU serves two functions. It is a means to extending a PDU with additional information not defined in the PDU itself. It may also be used to communicate attributes that are not associated with a specific PDU type.
 
