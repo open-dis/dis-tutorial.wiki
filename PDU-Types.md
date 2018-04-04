@@ -10,7 +10,7 @@ The Entity Information/Interaction PDU family members are responsible for exchan
 
 ### [Entity State PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-State-PDU)
 
-The ESPDU communicates the following information about the entity's state. It is often the most used PDU. The value of ESPDU PDU type field in the header is 1.
+The ESPDU communicates the following information about the entity's state. It is often the most used PDU. The value of ESPDU PDU type field in the header is 1. A link to a Javadoc documentation is available.
 
 ### [Collision PDU](https://github.com/open-dis/DISTutorial/wiki/Collision-PDU)
 
@@ -41,9 +41,14 @@ The Attribute PDU serves two functions. It is a means to extending a PDU with ad
 The Warfare Family has a value of 2.
 
 ### [Fire PDU](https://github.com/open-dis/DISTutorial/wiki/Fire-PDU)
+
+The PDU type is 2.
+
 The Fire PDU communicates information associated with the firing of a weapon or expendable. This information feeds visuals, sensors, and effects at the moment of firing and is used to identify the firing entity. 
 
 ### [Detonation PDU](https://github.com/open-dis/DISTutorial/wiki/Detonation-PDU)
+
+The PDU type is 3.
 
 The Detonation PDU communicates the impact or detonation of a munition, non-munition explosion, or the burst/ignition of an expendable. 
 
