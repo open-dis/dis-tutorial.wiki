@@ -67,7 +67,7 @@ Energy damage also relates to lasers.
 
 ## Logistics Family
 
-### [Service Request PDU](https://github.com/open-dis/DISTutorial/wiki/Detonation-PDU)
+### [Service Request PDU](https://github.com/open-dis/DISTutorial/wiki/Service-Replace-PDU)
 
 ### Resupply Offer PDU
 ### Resupply Received PDU
