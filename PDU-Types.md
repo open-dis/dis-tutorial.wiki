@@ -1,4 +1,11 @@
-This page outlines the types of PDUs that DIS uses. More detailed information can be found in IEEE 1278.1 chapter 5.
+This page outlines the types of PDUs that DIS uses. More detailed information can be found in IEEE 1278.1 chapter 7.
+
+To add framework yourself, add a PDU like this:
+
+[Some Name PDU](https://github.com/open-dis/DISTutorial/wiki/Some-Name-PDU)
+
+And then add a page as "Some Name PDU" as a link to link to.
+
 
 ## No Family
 
