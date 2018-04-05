@@ -108,7 +108,7 @@ Energy damage also relates to lasers.
 
 ### [Intercom Signal PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Signal-PDU)
 
-### [Intercom Control](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+### [Intercom Control PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
 
 
 ## Entity Management Family
