@@ -69,7 +69,8 @@ Energy damage also relates to lasers.
 
 ### [Service Request PDU](https://github.com/open-dis/DISTutorial/wiki/Service-Replace-PDU)
 
-### Resupply Offer PDU
+### [Resupply Offer PDU]((https://github.com/open-dis/DISTutorial/wiki/Resuppy-Offer-PDU)
+
 ### Resupply Received PDU
 ### Resupply Cancel PDU
 ### Repair Complete PDU
