@@ -99,11 +99,17 @@ Energy damage also relates to lasers.
 ### Supplemental Emission/Entity State
 
 ## Radio Communications Family
-### Transmission
-### Signal
-### Receiver
-### Intercom Signal
-### Intercom Control
+
+### [Transmission PDU](https://github.com/open-dis/DISTutorial/wiki/Transmission-PDU)
+
+### [Signal PDU](https://github.com/open-dis/DISTutorial/wiki/Signal-PDU)
+
+### [Receiver PDU](https://github.com/open-dis/DISTutorial/wiki/Receiver-PDU)
+
+### [Intercom Signal PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Signal-PDU)
+
+### [Intercom Control](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+
 
 ## Entity Management Family
 ### Aggregate State
