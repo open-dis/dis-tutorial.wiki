@@ -58,7 +58,8 @@ The PDU type is 68.
 
 The Directed Energy PDU relates to lasers.
 
-### [Entity Damage Status PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-Damage-Status-PDU
+### [Entity Damage Status PDU](https://github.com/open-dis/DISTutorial/wiki/Entity-Damage-Status-PDU) 
+
 
 Type PDU type is 69.
 
