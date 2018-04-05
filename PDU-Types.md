@@ -66,12 +66,14 @@ Type PDU type is 69.
 Energy damage also relates to lasers.
 
 ## Logistics Family
-### Service Request
-### Resupply Offer
-### Resupply Received
-### Resupply Cancel
-### Repair Complete
-### Repair Response
+
+### [Service Request PDU](https://github.com/open-dis/DISTutorial/wiki/Detonation-PDU)
+
+### Resupply Offer PDU
+### Resupply Received PDU
+### Resupply Cancel PDU
+### Repair Complete PDU
+### Repair Response PDU
 
 ## Simulation Management Family
 
