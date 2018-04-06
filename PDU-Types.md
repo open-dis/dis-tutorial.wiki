@@ -97,11 +97,12 @@ Energy damage also relates to lasers.
 ### [Comment PDU](https://github.com/open-dis/DISTutorial/wiki/Comment-PDU)
 
 ## Distributed Emission Regeneration Family
-### Electromagnetic Emission
-### Designator
-### Underwater Acoustic
-### IFF
-### Supplemental Emission/Entity State
+
+### [Electromagnetic Emission PDU](https://github.com/open-dis/DISTutorial/wiki/Electromagnetic-Emission-PDU)
+### [Designator PDU](https://github.com/open-dis/DISTutorial/wiki/Designator-PDU)
+### [Underwater Acoustic PDU](https://github.com/open-dis/DISTutorial/wiki/Underwater-Acoustic-PDU)
+### [IFF PDU](https://github.com/open-dis/DISTutorial/wiki/IFF-PDU)
+### [Supplemental Emission-Entity State PDU](https://github.com/open-dis/DISTutorial/wiki/Supplemental-Emission-Entity-State-PDU)
 
 ## Radio Communications Family
 
