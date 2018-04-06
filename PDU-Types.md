@@ -85,18 +85,18 @@ Energy damage also relates to lasers.
 
 ## Simulation Management Family
 
-### Create Entity
-### Remove Entity
-### Start/Resume
-### Stop/Freeze
-### Acknowledge
-### Action Request
-### Action Response
-### Data Query
-### Set Data
-### Data
-### Event Report
-### Comment
+### [Create Entity PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)P
+### [Remove]Entity PDU(https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Start/Resume PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Stop/Freeze PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Acknowledge PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Action Request PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Action Response PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Data Query PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Set Data PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Data PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Event Report PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Comment PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
 
 ## Distributed Emission Regeneration Family
 ### Electromagnetic Emission
