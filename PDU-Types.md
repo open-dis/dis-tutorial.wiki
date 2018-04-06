@@ -154,14 +154,15 @@ Energy damage also relates to lasers.
 ### Record-R
 
 ## Information Operations Family
+
 ### Information Operations Action
 ### Information Operations Report
 
 ## Live Entity Family
 
 ### [Time Space Position Information PDU](https://github.com/open-dis/DISTutorial/wiki/Time-Space-Position-Information-PDU)
-### [Appearance PDU](https://github.com/open-dis/DISTutorial/wiki/Appearance PDU)
-### [Articulated Parts PDU](https://github.com/open-dis/DISTutorial/wiki/Articulated Parts PDU)
+### [Appearance PDU](https://github.com/open-dis/DISTutorial/wiki/Appearance-PDU)
+### [Articulated Parts PDU](https://github.com/open-dis/DISTutorial/wiki/Articulated-Parts-PDU)
 ### [LE Fire PDU](https://github.com/open-dis/DISTutorial/wiki/LE-Fire-PDU)
 ### [LE Detonation PDU](https://github.com/open-dis/DISTutorial/wiki/LE-Fire-PDU)
 
