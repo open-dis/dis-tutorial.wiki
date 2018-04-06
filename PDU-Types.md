@@ -75,13 +75,11 @@ Energy damage also relates to lasers.
 ## Logistics Family
 
 ### [Service Request PDU](https://github.com/open-dis/DISTutorial/wiki/Service-Replace-PDU)
-
 ### [Resupply Offer PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-
-### Resupply Received PDU
-### Resupply Cancel PDU
-### Repair Complete PDU
-### Repair Response PDU
+### [Resupply Received PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Received-PDU)
+### [Resupply Cancel PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Cancel-PDU)
+### [Repair Complete PDU](https://github.com/open-dis/DISTutorial/wiki/Repair-Complete-PDU)
+### [Repair Response PDU](https://github.com/open-dis/DISTutorial/wiki/Repair-Response-PDU)
 
 ## Simulation Management Family
 
