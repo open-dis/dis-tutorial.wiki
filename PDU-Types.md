@@ -159,10 +159,10 @@ Energy damage also relates to lasers.
 
 ## Live Entity Family
 
-### [Time Space Position Information PDU](https://github.com/open-dis/DISTutorial/wiki/Acknowledge-PDU)
-### [Appearance PDU](https://github.com/open-dis/DISTutorial/wiki/Acknowledge-PDU)
-### [Articulated Parts PDU](https://github.com/open-dis/DISTutorial/wiki/Acknowledge-PDU)
-### [LE Fire PDU](https://github.com/open-dis/DISTutorial/wiki/Acknowledge-PDU)
-### [LE Detonation PDU](https://github.com/open-dis/DISTutorial/wiki/Acknowledge-PDU)
+### [Time Space Position Information PDU](https://github.com/open-dis/DISTutorial/wiki/Time-Space-Position-Information-PDU)
+### [Appearance PDU](https://github.com/open-dis/DISTutorial/wiki/Appearance PDU)
+### [Articulated Parts PDU](https://github.com/open-dis/DISTutorial/wiki/Articulated Parts PDU)
+### [LE Fire PDU](https://github.com/open-dis/DISTutorial/wiki/LE-Fire-PDU)
+### [LE Detonation PDU](https://github.com/open-dis/DISTutorial/wiki/LE-Fire-PDU)
 
 ## Non-Real-Time Protocol Family
