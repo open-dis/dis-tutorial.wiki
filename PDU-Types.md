@@ -85,18 +85,18 @@ Energy damage also relates to lasers.
 
 ## Simulation Management Family
 
-### [Create Entity PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Remove Entity PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Start/Resume PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Stop/Freeze PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Acknowledge PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Action Request PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Action Response PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Data Query PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Set Data PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Data PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Event Report PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Comment PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Create Entity PDU](https://github.com/open-dis/DISTutorial/wiki/Create-Entity-PDU)
+### [Remove Entity PDU](https://github.com/open-dis/DISTutorial/wiki/Remove-Entity-PDU])
+### [Start-Resume PDU](https://github.com/open-dis/DISTutorial/wiki/Start-Resume-PDU)
+### [Stop-Freeze PDU](https://github.com/open-dis/DISTutorial/wiki/Stop-Freeze-PDU)
+### [Acknowledge PDU](https://github.com/open-dis/DISTutorial/wiki/Acknowledge-PDU)
+### [Action Request PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Request-PDU)
+### [Action Response PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Response-PDU)
+### [Data Query PDU](https://github.com/open-dis/DISTutorial/wiki/Data-Query-PDU)
+### [Set Data PDU](https://github.com/open-dis/DISTutorial/wiki/Set-Data-PDU)
+### [Data PDU](https://github.com/open-dis/DISTutorial/wiki/Data-PDU)
+### [Event Report PDU](https://github.com/open-dis/DISTutorial/wiki/Event-Report-PDU)
+### [Comment PDU](https://github.com/open-dis/DISTutorial/wiki/Comment-PDU)
 
 ## Distributed Emission Regeneration Family
 ### Electromagnetic Emission
