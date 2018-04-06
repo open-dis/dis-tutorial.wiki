@@ -144,8 +144,7 @@ Energy damage also relates to lasers.
 ### [Start-Resume-R PDU](https://github.com/open-dis/DISTutorial/wiki/Start-Resume-R-PDU)
 ### [Stop/Freeze-R PDU](https://github.com/open-dis/DISTutorial/wiki/Stop-Freeze-R-PDU])
 ### [Acknowledge-R PDU](https://github.com/open-dis/DISTutorial/wiki/Acknowledge-R-PDU)]
-### [Action Request-R
-PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Request-R-PDU)
+### [Action Request-R PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Request-R-PDU)
 ### [Action Response-R PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Response-R-PDU)
 ### [Data Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Data-Query-R-PDU)
 ### [Set Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Set-Data-R-PDU)
