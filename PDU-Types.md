@@ -127,7 +127,7 @@ Energy damage also relates to lasers.
 
 ### [Minefield State PDU](https://github.com/open-dis/DISTutorial/wiki/Minefield-State-PDU)
 ### [Minefield Query PDU](https://github.com/open-dis/DISTutorial/wiki/Minefield-Query-PDU)
-### [Minefield Data PDU](https://github.com/open-dis/DISTutorial/wiki/Minefield Data PDU)
+### [Minefield Data PDU](https://github.com/open-dis/DISTutorial/wiki/Minefield-Data-PDU)
 ### [Minefield Response Negative Acknowledgment PDU](https://github.com/open-dis/DISTutorial/wiki/Minefield-Response-Negative-Acknowledgment-PDU)
 
 ## Synthetic Environment Family
