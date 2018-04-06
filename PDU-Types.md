@@ -130,6 +130,7 @@ Energy damage also relates to lasers.
 ### Minefield Response Negative Acknowledgment
 
 ## Synthetic Environment Family
+
 ### Environmental Process
 ### Gridded Data
 ### Point Object State
@@ -137,21 +138,23 @@ Energy damage also relates to lasers.
 ### Areal Object State
 
 ## Simulation Management with Reliability Family
-### Create Entity-R
-### Remove Entity-R
-### Start/Resume-R
-### Stop/Freeze-R
-### Acknowledge-R
-### Action Request-R
-### Action Response-R
-### Data Query-R
-### Set Data-R
-### Data-R
-### Event Report-R
-### Comment-R Message
-### Record Query-R
-### Set Record-R
-### Record-R
+
+### [Create Entity-R PDU](https://github.com/open-dis/DISTutorial/wiki/Create-Entity-R-PDU)
+### [Remove Entity-R PDU](https://github.com/open-dis/DISTutorial/wiki/Remove-Entity-R-PDU)
+### [Start-Resume-R PDU](https://github.com/open-dis/DISTutorial/wiki/Start-Resume-R-PDU)
+### [Stop/Freeze-R PDU](https://github.com/open-dis/DISTutorial/wiki/Stop-Freeze-R-PDU])
+### [Acknowledge-R PDU](https://github.com/open-dis/DISTutorial/wiki/Acknowledge-R-PDU)]
+### [Action Request-R
+PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Request-R-PDU)
+### [Action Response-R PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Response-R-PDU)
+### [Data Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Data-Query-R-PDU])
+### [Set Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+### [Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+### [Event Report-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+### [Comment-R Message PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+### [Record Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+### [Set Record-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+### [Record-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
 
 ## Information Operations Family
 
