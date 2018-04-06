@@ -107,21 +107,18 @@ Energy damage also relates to lasers.
 ## Radio Communications Family
 
 ### [Transmission PDU](https://github.com/open-dis/DISTutorial/wiki/Transmission-PDU)
-
 ### [Signal PDU](https://github.com/open-dis/DISTutorial/wiki/Signal-PDU)
-
 ### [Receiver PDU](https://github.com/open-dis/DISTutorial/wiki/Receiver-PDU)
-
 ### [Intercom Signal PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Signal-PDU)
-
 ### [Intercom Control PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
 
 
 ## Entity Management Family
-### Aggregate State
-### IsGroupOf
-### Transfer Ownership
-### IsPartOf
+
+### [Aggregate State PDU](https://github.com/open-dis/DISTutorial/wiki/Aggregate-State-PDU)
+### [IsGroupOf PDU](https://github.com/open-dis/DISTutorial/wiki/IsGroupOf-PDU)
+### [Transfer Ownership PDU](https://github.com/open-dis/DISTutorial/wiki/Transfer-Ownership-PDU)
+### [IsPartOf PDU](https://github.com/open-dis/DISTutorial/wiki/IsPartOf-PDU)
 
 ## Minefield Family
 
