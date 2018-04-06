@@ -155,8 +155,8 @@ Energy damage also relates to lasers.
 
 ## Information Operations Family
 
-### [Information Operations Action](https://github.com/open-dis/DISTutorial/wiki/Appearance-PDU)
-### [Information Operations Report](https://github.com/open-dis/DISTutorial/wiki/Appearance-PDU)
+### [Information Operations Action PDU](https://github.com/open-dis/DISTutorial/wiki/Appearance-PDU)
+### [Information Operations Report PDU](https://github.com/open-dis/DISTutorial/wiki/Appearance-PDU)
 
 ## Live Entity Family
 
