@@ -147,14 +147,14 @@ Energy damage also relates to lasers.
 ### [Action Request-R
 PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Request-R-PDU)
 ### [Action Response-R PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Response-R-PDU)
-### [Data Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Data-Query-R-PDU])
-### [Set Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
-### [Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
-### [Event Report-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
-### [Comment-R Message PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
-### [Record Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
-### [Set Record-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
-### [Record-R PDU](https://github.com/open-dis/DISTutorial/wiki/Intercom-Control-PDU)
+### [Data Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Data-Query-R-PDU)
+### [Set Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Set-Data-R-PDU)
+### [Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Data-R-PDU)
+### [Event Report-R PDU](https://github.com/open-dis/DISTutorial/wiki/Event-Report-R-PDU]
+### [Comment-R Message PDU](https://github.com/open-dis/DISTutorial/wiki/Comment-R-Message-PDU
+### [Record Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Record-Query-R-PDU]
+### [Set Record-R PDU](https://github.com/open-dis/DISTutorial/wiki/Set-Record-R-PDU)
+### [Record-R PDU](https://github.com/open-dis/DISTutorial/wiki/Record-R-PDU)
 
 ## Information Operations Family
 
