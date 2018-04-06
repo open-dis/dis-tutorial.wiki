@@ -1,0 +1,1 @@
+Minefield Response Negative Acknowledgment PDU
