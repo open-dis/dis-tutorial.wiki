@@ -150,9 +150,9 @@ PDU](https://github.com/open-dis/DISTutorial/wiki/Action-Request-R-PDU)
 ### [Data Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Data-Query-R-PDU)
 ### [Set Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Set-Data-R-PDU)
 ### [Data-R PDU](https://github.com/open-dis/DISTutorial/wiki/Data-R-PDU)
-### [Event Report-R PDU](https://github.com/open-dis/DISTutorial/wiki/Event-Report-R-PDU]
-### [Comment-R Message PDU](https://github.com/open-dis/DISTutorial/wiki/Comment-R-Message-PDU
-### [Record Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Record-Query-R-PDU]
+### [Event Report-R PDU](https://github.com/open-dis/DISTutorial/wiki/Event-Report-R-PDU)
+### [Comment-R Message PDU](https://github.com/open-dis/DISTutorial/wiki/Comment-R-Message-PD)
+### [Record Query-R PDU](https://github.com/open-dis/DISTutorial/wiki/Record-Query-R-PDU)
 ### [Set Record-R PDU](https://github.com/open-dis/DISTutorial/wiki/Set-Record-R-PDU)
 ### [Record-R PDU](https://github.com/open-dis/DISTutorial/wiki/Record-R-PDU)
 
