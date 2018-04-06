@@ -86,7 +86,7 @@ Energy damage also relates to lasers.
 ## Simulation Management Family
 
 ### [Create Entity PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
-### [Remove]Entity PDU(https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
+### [Remove Entity PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
 ### [Start/Resume PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
 ### [Stop/Freeze PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
 ### [Acknowledge PDU](https://github.com/open-dis/DISTutorial/wiki/Resupply-Offer-PDU)
