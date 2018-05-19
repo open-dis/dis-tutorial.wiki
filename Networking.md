@@ -16,7 +16,7 @@ The illustration below shows the essentials of a four-layer interpretaton of the
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/networking.jpg">
   <br>
-  <a href="">Figure 1: TCP/IP Protocal</a> 
+  <a href="">Figure 1: TCP/IP Protocol</a> 
 </p>
 
 The top layer, the Application Layer, is code simulation programmers write. It includes both code for sending and receiving DIS messages and the simulation program itself.
