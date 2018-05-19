@@ -173,7 +173,7 @@ var websocket;
 Javascript is odd in that it cannot wait for every function to be called. Instead, the original object has methods called whenever the Javascript object, such as a WebSocket, is later prepared to handle the call. These methods handle such operations as becoming available to be written too once the socket write operational.
 
 ~~~
-// Set the format we want to use to receive binary messages
+            // Set the format we want to use to receive binary messages
             websocket.binaryType = 'arraybuffer';
             
             // Attach functions to the the web socket for various events
@@ -252,19 +252,19 @@ This contains links to any source code examples for networking done in Java. Eac
 
 #### Java Multicast Networking
 
-This is an example of using Java at a lower API level to send and receive binary data. The example code presented here uses NetBeans, a free development system available at http://netbeans.org.
+This is an example of using Java at a lower API level to send and receive binary data. The example code presented here uses NetBeans, a free development system available at http://netbeans.org. The development process also uses Maven and Ant to build large files.
 
-The source code does not transmit actual DIS PDUs. Instead, only simple binary data is transmitted. The objective to to demonstrate the use of multicast sockets to transmit data, not specifically DIS. Adding DIS was thought to increase the source code used and obscure the use of sockets. Instead, only 355 lines of source are used, which makes the code purpose more understandable.
+[https://github.com/open-dis/open-dis-java](https://github.com/open-dis/open-dis-java) is a DIS networking program that can be run.
+ 
+An "ant ./runSender.sh" to sends PDUs. A program "ant runReceiver.sh" runs senders and receivers. 
 
-A single run of the application has two threads active: one thread sends data every ten seconds, and the other thread reads from the multicast socket. The sending thread writes to the socket on multicast address “239.1.2.3” and the receiver reads any messages sent to that address. One message is sent every ten seconds.
+The objective was to demonstrate the use of multicast sockets to transmit data, not specifically DIS. Adding DIS was thought to increase the source code used and obscure the use of sockets. Instead, only 355 lines of source are used, which makes the code purpose more understandable.
+
+A single run of the application has two threads active: one thread sends data every few seconds, and the other thread reads from the multicast socket. The sending thread writes to the socket on multicast address “239.1.2.3” and the receiver reads any messages sent to that address.
 
 If the same application is run on two different hosts each will receive the messages of the other. Running on a single host the host will receive all the messages sent by that host.
 
-The multicast socket can subscribe to more than one multicast address. As it stands now, it will not read messages sent to the destination address “239.1.2.100”. It could if the multicast socket performed a “joinGroup” for that address.
-
-Download source code from this URL:
-
-Source Code for Java Multicast Example 
+The multicast socket can subscribe to more than one multicast address. As it stands now, it will not read messages sent to the destination address “239.1.2.100”. It could if the multicast socket performed a “joinGroup” for that IP address.
 
 ##### CPP Networking Source Code Examples
 
