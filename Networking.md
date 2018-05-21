@@ -1,7 +1,6 @@
+Networking is a important feature of a real time exchange of data between distributed simulation hosts. Just as commercial games do, defense simulation applications often use TCP/IP. It can't be implemented without   the concept. A broad form of networking called TCP/IP is the most popular way to do so. Many programmers have a some training with TCP/IP, but not the context TCP/IP context of a distributed simulation system program. Likewise, not all system administrators are aware of what practical TCP/IP DIS networking issues exist. Reading 
 
-If the real time exchange of state data between distributed simulation hosts is going to be accomplished then some way of sending data between hosts over a network must be used. A form of networking called TCP/IP is the most popular way to do this.
-
-Many programmers are familiar with TCP/IP, but not in the context of a distributed simulation system such as DIS. Likewise, not all system administrators are aware of what practical TCP/IP DIS networking issues exist. This topic can help DIS users understand some networking issues.
+This topic can help DIS users understand basic question ranging from TCP protocols (streaming sockets), and UDP sockets that freely drop packets. In DIS code, programs can use unicast, broadcast, and multicast networking. In the modern era multicast is very commonly used. This may change if they use the implementation of WebSockets and WebRTC in a smaller application. 
 
 ## TCP/IP 
 
