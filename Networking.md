@@ -8,9 +8,9 @@ This topic can help DIS users understand basic question ranging from TCP protoco
 
 ## TCP/IP 
 
-Transmission Control Protocol / Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer.
+Transmission Control Protocol/Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer. "TCP/IP" is term that refers to an entire protocol; "TCP sockets" are one way to communicate. "UDP Sockets" are the other popular method.
 
-TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier.
+TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier. Very often these days you can run on one laptop many virtual hosts. To me, it's likely to shift from individual pieces of hardware to Amazon Web Services or another Cloud asset.
 
 ### Overview 
 
@@ -22,17 +22,17 @@ The illustration below shows the essentials of a four-layer interpretaton of the
   <a href="">Figure 1: TCP/IP Protocol</a> 
 </p>
 
-The top layer, the Application Layer, is code simulation programmers write. It includes both code for sending and receiving DIS messages and the simulation program itself.
+The top layer, the Application Layer, is code simulation programmers write. It includes both code for sending and receiving DIS messages and the simulation program itself. You can place TCP or UDP sockets in your code, and you can arrange to have your software send and receive data.
 
-The Transport Layer and how we talk to it are the most important aspect. If lucky, we can largely ignore everything below the Transport Layer. The Application Layer is where we implement the DIS protocol and the simulatinon itself.
+The Transport Layer and how we talk to TCP/IP and are the most important aspect. If lucky, we can largely ignore everything below the Transport Layer. The Application Layer is where we implement the DIS protocol and the simulation itself.
 
-The Internet layer is responsible for changing large collections of data into smaller packets that can be routed and transmitted across the network. Very often it can be ignored by the DIS programmer.
+The Internet Layer is responsible for changing large collections of data into smaller packets that can be routed and transmitted across the network. Very often it can be ignored by the DIS programmer.
 
 The bottom layer, Network Access Layer, is related to the type of network transport used. The bottom layer may use 802.11 wireless networking, or may use gigabit Ethernet, or it may use 10 gigabit Ethernet. The interesting thing is the application can use any of these network types without changing code. An application uses the Transport Layer API, and the layers below that can use slow wireless or fast Ethernet. Our simulation application can use either.
 
 ### Transport Layer APIs 
 
-There are more than one set of features that can be used to exchange messages between hosts. These include TCP and UDP sockets, and within the UDP sockets the additional technologies of broadcast or multicast can be used as well. The API layouts are shown in the graphic below.
+There are more than one set of features that can be used to exchange messages between hosts. These include Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) sockets, and within the UDP sockets the additional technologies of broadcast or multicast can be used as well. The API layouts are shown in the graphic below.
 
 #### TCP
 
@@ -44,7 +44,7 @@ When API to create a socket we can send a contnuous stream of data. The connecti
 
 TCP sockets are responsible for transmitting reliable streams of data. This can be both appealing and limiting.
 
-Imagine sending a stream of hundreds of DIS Protocol Data Units (PDUs) to another host. But what happens if the network has a problem, and drops a PDU? Networks have a difficult problem delivering data reliabley. Imagine sending a copy of the Jane Austen novel Pride and Prejudice. Even using ASCII text, this totals over half a megabyte of data. From a practical API standpoint the programmer can send the entire text of the novel with a single command to the Transport Layer API from the Application Layer. But below the Transport Layer TCP/IP has to break up the half-megabyte of data into smaller packets. Very often the packet size used is around 1500 bytes. Each of these packets is routed through the network, and across dozens of steps. When they arrive at the destination the receiver assembles the smaller packets back into the large message sent.
+Imagine sending a stream of hundreds of DIS Protocol Data Units (PDUs) to another host. What if the network has a problem, and drops a PDU? Networks have a difficult problem delivering data reliabley. Imagine sending a copy of the Jane Austen novel Pride and Prejudice. Even using ASCII text, this totals over half a megabyte of data. From a practical API standpoint the programmer can send the entire text of the novel with a single command to the Transport Layer API from the Application Layer. But below the Transport Layer TCP/IP has to break up the half-megabyte of data into smaller packets. Very often the packet size used is around 1500 bytes. Each of these packets is routed through the network, and across dozens of steps. When they arrive at the destination the receiver assembles the smaller packets back into the large message sent.
 
 What happens if a single smaller packet is dropped? If we are using TCP, we don’t want to lose a single sentence from a Jane Austen novel. We want a guaranteed delivery of the entire novel, undamaged. This is what TCP sockets provide. TCP will detect the loss of a packet that makes up the entire message. It will cause the sender to resend the packet, and eventually the receiver will have all the packets necessary to receive the novel. If we are sending a series of DIS PDU messages, then each PDU will be delivered.
 
