@@ -1,3 +1,5 @@
+### Introduction
+
 Networking is an important feature for exchange of data between simulation hosts. Simulation works in some of the same ways as commercial games.  Games are meant to be fun, while simulations wish to train. Ultimately both commercial and simulation applications use networks for the same thing: achieving fast exchange of information.
 
 TCP/IP (Transmission Control Protocol/Internet Protocol), mentioned earlier and discussed in more depth here, is the most common tool to exchange information. Almost all computers have a TCP/IP interface, from desktops to laptops, mobile phones, videos, watches, and communication with home furniture. The military has some other things in addition to TCP/IP, namely radio connections such as LINK-11 or LINK-16. In reality, DIS is is mostly used in TCP/IP. Keep in mind that we are simplifying here a bit. We may well listen to position report traffic or as a source for voice traffic from the combat radio sources mentioned above. There's a big, complex pile of software, hardware, custom applications, and security that needs to be integrated called "Gateways". We'll talk more about that later.
