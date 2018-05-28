@@ -10,13 +10,13 @@ This topic can help DIS users understand basic question ranging from TCP protoco
 
 ## TCP/IP 
 
-Transmission Control Protocol/Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer. "TCP/IP" is term that refers to an entire protocol; "TCP sockets" are one way to communicate. Different "UDP Sockets" are the other popular method.
+Transmission Control Protocol/Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer. "TCP/IP" is term that refers to an entire protocol; "sockets" are one way to communicate. Different "UDP Sockets" are the other popular method, while "TCP Sockets" are a similar technique.
 
-TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier. Very often these days you can run on one laptop many virtual hosts. To me, it's likely to shift from individual pieces of hardware to Amazon Web Services or another Cloud asset.
+TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier. Very often these days you can run many virtual hosts on one laptop. To me, it's likely to shift from individual pieces of hardware to Amazon Web Services or another Cloud asset.
 
 ### Overview 
 
-The illustration below shows the essentials of a four-layer interpretaton of the TCP/IP protocol.
+The illustration below shows the essentials of a four-layer interpretation of the TCP/IP protocol.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/networking.jpg">
@@ -24,7 +24,7 @@ The illustration below shows the essentials of a four-layer interpretaton of the
   <a href="">Figure 1: TCP/IP Protocol</a> 
 </p>
 
-The top layer, the Application Layer, is written by the code simulation programmers. It includes both code for sending and receiving DIS messages and the simulation program itself. You can place TCP or UDP sockets in your code, and you can arrange to have your software send and receive data.
+The top layer, the Application Layer, is written by the code simulation programmers. Each language includes both code for sending and receiving DIS messages and the simulation program itself. You can place TCP or UDP sockets in your code, and you can arrange to have your software send and receive data. The Java, C++, C, Objective-C, and so on languages have different APIs. Also, the same language can have different APIs on different operating systems. The Microsoft API for your programs making network calls is not quite the same as the Unix API. It requires a programming labor effort.
 
 The Transport Layer and how we talk to TCP/IP and are the most important aspect. If lucky, we can largely ignore everything below the Transport Layer. The Application Layer is where we implement the DIS protocol and the simulation itself.
 
@@ -34,7 +34,7 @@ The bottom layer, Network Access Layer, is related to the type of network transp
 
 ### Transport Layer APIs 
 
-There are more than one set of features that can be used to exchange messages between hosts. These include Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) sockets, and within the UDP sockets the additional technologies of broadcast or multicast can be used as well. The API layouts are shown in the graphic below.
+There are more than one set of features that can be used to exchange messages between hosts. These include Transmission Control Protocol (TCP) sockets, and User Datagram Protocol (UDP) sockets, and within the UDP sockets the additional technologies of broadcast or multicast can be used as well. The API layouts are shown in the graphic below.
 
 #### TCP
 
@@ -54,11 +54,11 @@ What happens if a single message is dropped? If we are using TCP sockets, we don
 
 What's more, the sending side can't send chapter 25 if it hasn't received confirmation that chapter 12 was received. Remember, we want to receive the same stream of information. As far as the sender is concerned, it will continue to resend the message. That can take a lot of time, and it will cease sending more data. Chapter 25 can't be presented to the receiving application until chapter 12 has. 
 
-In the case of DIS, what happens if we have one PDU per message? In the case of TCP sockets having to resend a DIS PDU means no messages after that one will be delivered until resent. That's all done automatically, but can slow things down.
+In the case of DIS, what happens if we have one PDU per message? In the case of TCP sockets having to resend a DIS PDU means no messages after that one will be delivered until resent. That's all done automatically by TCP/IP, but can slow things down.
 
-TCP sockets have other features as well. TCP sockets can automatically lower or increase the speed at which they send depending on how capable the receiver is, for example. If we are sending to a slow mobile device from a fast workstation host, TCP sockets will find a usable send rate that does not overly challenge the mobile device. TCP sockets also always ensures that Austen novels are delivered in the same byte order in which they were send, and ensure that there are no duplicated bytes in the message. The end result is that the receiver gets exactly what was sent by the sender.
+TCP sockets have other features as well. TCP sockets can automatically lower or increase the speed at which they send depending on how capable the receiver is, for example. If we are sending to a slow mobile device from a fast workstation host, TCP sockets will find a usable send rate that does not overly challenge the mobile device. TCP sockets also always ensures that Austen novels are delivered in the same byte order in which they were sent, and ensure that there are no duplicated bytes in the message. The end result is that the receiver gets exactly what was sent by the sender.
 
-This seems attractive in many ways, but there are some limitations. First of all, notice the “one recipient per TCP socket” restriction. If we have 10 participants in a NVE, and we want all nine other participats to receive a PDU, we have to send the messsage nine times across nine TCP sockets. If we have 100 simulation participants we’d need to send the same PDU 99 times.
+Notice the “one recipient per TCP socket” restriction. If we have 10 participants in a NVE, and we want all nine other participants to receive a PDU, we have to send the messsage nine times across nine TCP sockets. If we have 100 simulation participants we’d need to send the same PDU 99 times.
 
 We also have to worry about latency, the averate time necessary to deliver a PDU from one host to another. What happens if the network somehow has a problem delivering a PDU when the network drops a packet? The TCP socket has to discover the loss of the packet after waiting long enough, and then resend it to make up for its loss. Remember TCP sockets also promise in-order delivery and reliable delivery. This means PDUs sent after the one that was lost cannot be delivered, either. The delivery of PDUs will simply stop until the lost PDU problem is fixed.
 
@@ -70,11 +70,11 @@ Rememeber, sometimes libraries that hide Transport Layer API are used, and they 
 
 #### User Datagram Protocol (UDP)
 
-UDP is another API available to applications at the transport Layer, just as TCP sockets are, but they deliver features that address the problems of TCP sockets addressed above. Just as the API can create TCP sockets, we also have an API that can create UDP sockets.
+UDP sockets are another API available to applications at the transport layer, just as TCP sockets are, but they deliver features that address the problems of TCP sockets above. Just as the API can create TCP sockets, we also have an API that can create UDP sockets.
 
-UDP sockets back off on TCP socket features. TCP sockets offer continuous streams of data. The sender and receiver remain stream connected. UDP instead sends distinct, stand-alone messages. A UDP socket will accept a message of any content and then send that message to a destination. The UDP socket does not ensure that the message is actually delivered. If the network causes its loss somewhere, there is no attempt to resend it. For an application sending a continuous stream of messages, such as the vehicle position PDUs discussed above for TCP sockets, this is good. A dropped packet will no longer halt the delivery of later PDUs.
+UDP sockets back off on TCP socket features. TCP sockets offer continuous streams of data, delivered in order, . The sender and receiver remain stream connected. UDP instead sends distinct, stand-alone messages. A UDP socket will accept a message of any content and then send that message to a destination. The UDP socket does not ensure that the message is actually delivered. If the network causes its loss somewhere, there is no attempt to resend it. For an application sending a continuous stream of messages, such as the vehicle position PDUs discussed above for TCP sockets, this is good. A dropped packet will no longer halt the delivery of later PDUs.
 
-UDP sockets also do not insist on delivering messages in the order they were sent. It’s possible that a PDU sent early will be delivered later. For our vehicle position reports this might seem to be a problem, but in fact it turns out to be an easy one to avoid. We can in the message contents simply include a sequence number, and drop any PDUs that are too old or out of ordor. This out of order detection is done by the Application Layer application (i.e, us) rather than the TCP socket, but it’s pretty easy to do.
+UDP sockets also do not insist on processing messages in the order they were sent. It’s possible that a PDU sent early will be delivered later. For our vehicle position reports this might seem to be a problem, but in fact it turns out to be an easy one to avoid. We can in the message contents simply include a sequence number, and drop any PDUs that are too old or out of ordor. This out of order detection is done by the Application Layer application (i.e, us) rather than the TCP socket, but it’s pretty easy to do.
 
 UDP sockets back off on TCP sockets in streaming, reliable delivery, and in-order delivery. They instead deliver messages in indepenent messages, that can (but usually are not) be delivered out of order, or dropped entirely. Networks are usually reliable enough for UDP to work well.
 
