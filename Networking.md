@@ -10,7 +10,7 @@ This topic can help DIS users understand basic question ranging from TCP protoco
 
 ## TCP/IP 
 
-Transmission Control Protocol/Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer. "TCP/IP" is term that refers to an entire protocol; "TCP sockets" are one way to communicate. "UDP Sockets" are the other popular method.
+Transmission Control Protocol/Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer. "TCP/IP" is term that refers to an entire protocol; "TCP sockets" are one way to communicate. Different "UDP Sockets" are the other popular method.
 
 TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier. Very often these days you can run on one laptop many virtual hosts. To me, it's likely to shift from individual pieces of hardware to Amazon Web Services or another Cloud asset.
 
@@ -24,7 +24,7 @@ The illustration below shows the essentials of a four-layer interpretaton of the
   <a href="">Figure 1: TCP/IP Protocol</a> 
 </p>
 
-The top layer, the Application Layer, is code simulation programmers write. It includes both code for sending and receiving DIS messages and the simulation program itself. You can place TCP or UDP sockets in your code, and you can arrange to have your software send and receive data.
+The top layer, the Application Layer, is written by the code simulation programmers. It includes both code for sending and receiving DIS messages and the simulation program itself. You can place TCP or UDP sockets in your code, and you can arrange to have your software send and receive data.
 
 The Transport Layer and how we talk to TCP/IP and are the most important aspect. If lucky, we can largely ignore everything below the Transport Layer. The Application Layer is where we implement the DIS protocol and the simulation itself.
 
@@ -38,19 +38,25 @@ There are more than one set of features that can be used to exchange messages be
 
 #### TCP
 
-TCP is technology to communicate data between hosts, and it has both some advantages and disadvantages.
+TCP is technology to communicate data between hosts, and it has both some advantages and disadvantages when compared to UDP.
 
 A TCP protocol networking socket is a stream-oriented connection between two hosts, and two hosts only. A single TCP socket cannot send a message to a dozen different hosts. Instead there must be a separate TCP socket from our host to each of the dozen other hosts.
 
-When API to create a socket we can send a contnuous stream of data. The connection is full-duplex; messages can travel both directions between the hosts at the same time.
+We can send a continuous stream of data. The connection is full-duplex; messages can travel both directions between the hosts at the same time.
 
 TCP sockets are responsible for transmitting reliable streams of data. This can be both appealing and limiting.
 
-Imagine sending a stream of hundreds of DIS Protocol Data Units (PDUs) to another host. What if the network has a problem, and drops a PDU? Networks have a difficult problem delivering data reliabley. Imagine sending a copy of the Jane Austen novel Pride and Prejudice. Even using ASCII text, this totals over half a megabyte of data. From a practical API standpoint the programmer can send the entire text of the novel with a single command to the Transport Layer API from the Application Layer. But below the Transport Layer TCP/IP has to break up the half-megabyte of data into smaller packets. Very often the packet size used is around 1500 bytes. Each of these packets is routed through the network, and across dozens of steps. When they arrive at the destination the receiver assembles the smaller packets back into the large message sent.
+Imagine sending a stream of hundreds of DIS Protocol Data Units (PDUs) to another host. What if the network has a problem, and drops a PDU? Or what if the receiving application crashes? Networks have a difficult problem delivering data reliably. 
 
-What happens if a single smaller packet is dropped? If we are using TCP, we don’t want to lose a single sentence from a Jane Austen novel. We want a guaranteed delivery of the entire novel, undamaged. This is what TCP sockets provide. TCP will detect the loss of a packet that makes up the entire message. It will cause the sender to resend the packet, and eventually the receiver will have all the packets necessary to receive the novel. If we are sending a series of DIS PDU messages, then each PDU will be delivered.
+Imagine sending a copy of the Jane Austen novel Pride and Prejudice. It's hundreds of pages long. We want to send the entire novel. Even using ASCII text, this totals over half a megabyte of data. From a practical API standpoint the programmer can send the entire text of the novel with a single command to the Transport Layer API from the Application Layer. But below the Transport Layer TCP/IP has to break up the half-megabyte of data into smaller packets. Very often the packet size used is around 1500 bytes. Each of these packets is routed through the network, through dozens of devices. When the smaller packets arrive at the destination the receiving TCP socket assembles the smaller packets back into the large message sent.
 
-TCP sockets have other features as well. TCP sockets can automatically lower or increase the speed at which they send depending on how capable the receiver is, for example. If we are sending to a slow mobile device from a fast workstation host TCP will find a usable send rate that does not overly challenge the mobile device. TCP sockets also always ensures that Austen novels are delivered in the same byte order in which they were send, and ensure that there are no dupliated bytes in the message. The end result is that the receiver gets exactly what was sent by the sender.
+What happens if a single message is dropped? If we are using TCP sockets, we don’t want to lose a single sentence from the Austen novel. We want a guaranteed delivery of the entire novel, undamaged, with every chapter in order. We want chapters from start to finish. This is what TCP sockets provide. TCP will detect the loss of a packet that makes up the entire message. It will cause the sender to resend the packet, and eventually the receiver will have all the packets necessary to receive the novel. If we are sending a series of DIS PDU messages, then each PDU will be delivered. 
+
+What's more, the sending side can't send chapter 25 if it hasn't received confirmation that chapter 12 was received. Remember, we want to receive the same stream of information. As far as the sender is concerned, it will continue to resend the message. That can take a lot of time, and it will cease sending more data. Chapter 25 can't be presented to the receiving application until chapter 12 has. 
+
+In the case of DIS, what happens if we have one PDU per message? In the case of TCP sockets having to resend a DIS PDU means no messages after that one will be delivered until resent. That's all done automatically, but can slow things down.
+
+TCP sockets have other features as well. TCP sockets can automatically lower or increase the speed at which they send depending on how capable the receiver is, for example. If we are sending to a slow mobile device from a fast workstation host, TCP sockets will find a usable send rate that does not overly challenge the mobile device. TCP sockets also always ensures that Austen novels are delivered in the same byte order in which they were send, and ensure that there are no duplicated bytes in the message. The end result is that the receiver gets exactly what was sent by the sender.
 
 This seems attractive in many ways, but there are some limitations. First of all, notice the “one recipient per TCP socket” restriction. If we have 10 participants in a NVE, and we want all nine other participats to receive a PDU, we have to send the messsage nine times across nine TCP sockets. If we have 100 simulation participants we’d need to send the same PDU 99 times.
 
