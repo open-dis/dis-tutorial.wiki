@@ -14,7 +14,16 @@ Transmission Control Protocol/Internet Protocol (TCP/IP) is a software standard 
 
 TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier. Very often these days you can run many virtual hosts on one laptop. To me, it's likely to shift from individual pieces of hardware to Amazon Web Services or another Cloud asset.
 
-### TCP/IP Design 
+### TCP/IP Addresses and Ports
+
+Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll simplify the discussion some; things have gotten complex in the last 30 years as computers have gotten cheap and numerous. 
+
+TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes means 0 to over 4 billion slots. You've probably seen addresses such as 192.168.2.10 in your home. Your daughter's laptop will have an address such as "192.168.2.2" while yours will be "192.168.2.5".
+
+
+TCP/IP has a couple versions out, IPv4 and IPv6. IPv4 was introduced in 1983, and IPv6 in 1998. The hardware and software sold in the mid-90's and beyond made it difficult for IPv6 to take ov
+
+### TCP/IP Design Layers 
 
 The illustration below shows the essentials of a four-layer interpretation of the TCP/IP protocol.
 
