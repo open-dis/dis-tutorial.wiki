@@ -18,10 +18,10 @@ TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as
 
 Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll simplify the discussion some; things have gotten complex in the last 30 years as computers have gotten cheap and numerous. 
 
-TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes means 0 to over 4 billion slots. You've probably seen addresses such as 192.168.2.10 in your home. Your daughter's laptop will have an address such as "192.168.2.2" while yours will be "192.168.2.5".
+TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes means 0 to over 4 billion slots. You've probably seen addresses such as 192.168.2.10 in your home. Your daughter's laptop will have an address such as "192.168.2.2" while yours will be "192.168.2.5". Each computer running TCP/IP has a number assigned to it. 
 
 
-TCP/IP has a couple versions out, IPv4 and IPv6. IPv4 was introduced in 1983, and IPv6 in 1998. The hardware and software sold in the mid-90's and beyond made it difficult for IPv6 to take ov
+
 
 ### TCP/IP Design Layers 
 
