@@ -16,12 +16,15 @@ TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as
 
 ### TCP/IP Addresses and Ports
 
-Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll simplify the discussion some; things have gotten complex in the last 30 years as computers have gotten cheap and numerous. 
+Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll drastically simplify the discussion; things have gotten complex in the last 30 years as computers have gotten cheap and numerous. 
 
-TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes means 0 to over 4 billion slots. You've probably seen addresses such as 192.168.2.10 in your home. Your daughter's laptop will have an address such as "192.168.2.2" while yours will be "192.168.2.5". Each computer running TCP/IP has a number assigned to it. 
+TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes means 0 to over 4 billion slots. You've probably seen addresses such as 192.168.1.10 in your home. Your daughter's laptop will have an address such as "192.168.1.2" while yours will be "192.168.1.5" and the printer "192.168.1.7". You should view a group of computers working together as a network controlled by a single person. You "control" the 192.168.1 group of IPs and what machine is given what number, the first three bytes of the four bytes of the total IP number. The assumption is that you've been assigned the group of the last byte 192.168.1.0-255. (With some exceptions.)
 
+You can easily discover the IP number assigned to your laptop. On Apple devices you can typically look at System Preferences->Network->WiFi->Advanced->TCP/IP. Windows 10 works in a similar way. 
 
-
+#### DNS: How do we use names instead of IP's?
+#### How to assign services to port numbers?
+#### UDP and TCP ports are not in the same meaning
 
 ### TCP/IP Design Layers 
 
