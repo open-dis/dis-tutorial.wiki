@@ -25,6 +25,8 @@ You can easily discover the IP number assigned to your laptop. On Apple devices 
 #### DNS: How do we use names instead of IP's?
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
+#### Socket Pairs
+#### Wireshark
 
 ### TCP/IP Design Layers 
 
