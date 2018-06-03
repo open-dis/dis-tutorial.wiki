@@ -1,3 +1,17 @@
-Dead reckoning is a method for the estimation of the position and orientation of an entity based on a previously known position and orientation and estimates of the passage of simulation time and motion. The purpose of dead reckoning use in simulation is to limit the issue rate of ESPDUs. Estimating the positions and orientations of other entities, it is not necessary to receive a report about every change in position and orientation that occurs in the entity's trajectory, but only when the change is greater than a threshold criteria. This issuance of dead reckoning information that has crossed threshold values is managed both by issuing and receiving entities. Issuing entities send information to other simulation applications once the threshold is crossed. Receiving entities update their estimation using the dead reckoning model based on the most recent position, velocity, and acceleration information.
+Dead reckoning is a method for the estimation of the position and orientation of an entity based on a previously known position and orientation and estimates of the passage of simulation time and motion. The purpose of dead reckonings use in simulation is to limit the issue rate of ESPDUs.
 
 See IEEE 1278.1 Annex E for specifics on the dead reckoning model and governing formulas.
+
+Estimating the positions and orientations of other entities, it is not necessary to receive a report about every change in position and orientation more often than it can be sent. Perhaps we sent an ESPDU for a tank's position once every two seconds, and the tank is driving on a straight line. We'd like to update the position every 1/30th of a second that occurs in the entity's course, even though we receive an update ESPDU every 2 seconds.
+
+This issuance of dead reckoning information that has crossed threshold values is managed both by issuing and receiving simulations. The receiving simulation might not care about getting a position update every two seconds, or it may care deeply about the matter, and as a result run an estimated position algorithms. On the other hand the PDU position and speed generation software knows something about what the entity plans on doing. If the tank is driving in an unaccelerated straight line it's the simulator generating that has the best information. This allows us to not sent a PDU very often.
+
+
+
+
+
+
+
+
+. Issuing entities send information to other simulation applications once the threshold is crossed. Receiving entities update their estimation using the dead reckoning model based on the most recent position, velocity, and acceleration information.
+
