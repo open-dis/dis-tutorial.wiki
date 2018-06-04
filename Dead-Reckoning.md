@@ -22,8 +22,15 @@ setEntityOrientation(EulerAngles pEntityOrientation)
 setEntityLinearVelocity(Vector3Float pEntityLinearVelocity) 
 Vector3Float	getEntityLinearVelocity()
 
+The DeadReckoningParameters object holds several values, including 
 
+setEntityAngularVelocity(Vector3Float pEntityAngularVelocity) 
+setEntityLinearAcceleration(Vector3Float pEntityLinearAcceleration)
 
+setParameters(short[] pParameters)
+setDeadReckoningAlgorithm(short pDeadReckoningAlgorithm)
+
+setParameters(short[] pParameters)
 
 
 
