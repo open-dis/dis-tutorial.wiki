@@ -6,7 +6,22 @@ Estimating the positions and orientations of other entities, it is not necessary
 
 This issuance of dead reckoning information that has crossed threshold values is managed both by issuing and receiving simulations. The receiving simulation might not care about getting a position update every two seconds, or it may care deeply about the matter, and as a result run an estimated position algorithms. On the other hand the PDU position and speed generation software knows something about what the entity plans on doing. If the tank is driving in an unaccelerated straight line it's the simulator generating that has the best information. This allows us to not sent a PDU very often. It also allows the generating simulation, by running it's own dead reckoning thread, to discover when receivers are likely to have bad simulation positions, and resend.
 
-The sender knows it's own position, speed acceleration, and orientation, and includes this in the information sent with the entity state PDU. If it wants the receiving simulation to make use of dead reckoning (DR) it can fill out the expected fields. It can locally run its own speed estimate, and immediately send an ESPDU update when it expacts 
+The sender knows it's own position, speed acceleration, and orientation, and includes this in the information sent with the entity state PDU. If it wants the receiving simulation to make use of dead reckoning (DR) it can fill out the expected fields. It can locally run its own speed estimate, and immediately send an ESPDU update when it expects to.
+
+The fields to be kept updated here are in the ESPDU object. The fields below use the Java API--what's more, the API using open-dis. Other languages or implementations can use different method calls if the designer has made different decisions. 
+
+DeadReckoningParameters	getDeadReckoningParameters() 
+setDeadReckoningParameters(DeadReckoningParameters pDeadReckoningParameters)
+
+Vector3Double	getEntityLocation()
+setEntityLocation(Vector3Double pEntityLocation) 
+ 
+Vector3Float	getEntityOrientation() 
+setEntityOrientation(EulerAngles pEntityOrientation)
+
+setEntityLinearVelocity(Vector3Float pEntityLinearVelocity) 
+Vector3Float	getEntityLinearVelocity()
+
 
 
 
