@@ -12,7 +12,7 @@
    * [PDU Details](https://github.com/open-dis/DISTutorial/wiki/PDU-details)
       * [Entity Identifiers](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers)
       * [Entity Types](https://github.com/open-dis/DISTutorial/wiki/Entity-Types)
-      * [Coordinate Systems](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems)
+      * [Coordinate Systems and Orientation](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems)
       * Orientation
       * [Dead Reckoning](https://github.com/open-dis/DISTutorial/wiki/Dead-Reckoning)
       * [Publishing and Removal of Entities](https://github.com/open-dis/DISTutorial/wiki/Publishing-and-Removal-of-Entities)
