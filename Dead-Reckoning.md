@@ -52,5 +52,5 @@ The animation examples seem to use linear velocity at most, though they can use 
 | Field | Model | Formula | Comments|
 |------ | ----- | ------- | --------|
 |1|STATIC| N/A | Static entities |
-|2| DRM (FPW) | | Constant velocity (or low acceleration) |
+|2| DRM (FPW) |P = P0+V0∆t | Constant velocity (or low acceleration) |
 |3| DRM (RPW) | | Similar to DRM 2 but where orientation is required (e.g., visual simulation)|
