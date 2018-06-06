@@ -20,29 +20,11 @@ The IEEE-1278 Annex E says
 >
 >DRM (FPW)
 
-The fields to be kept updated here are in the ESPDU object. The fields below use the Java API--what's more, the API using open-dis. Other languages or implementations can use different method calls if the designer has made different decisions. 
+The fields to be kept updated here are in the ESPDU object. The fields below use the Java API--what's more, the API using open-dis. Other languages or implementations can use different method calls if the designer has made different decisions. The important values are the entityID, entityLocation, and entityLinearVelocity.
 
->DeadReckoningParameters	getDeadReckoningParameters() 
->setDeadReckoningParameters(DeadReckoningParameters pDeadReckoningParameters)
->
->Vector3Double	getEntityLocation()
->setEntityLocation(Vector3Double pEntityLocation) 
-> 
->Vector3Float	getEntityOrientation() 
->setEntityOrientation(EulerAngles pEntityOrientation)
->
->setEntityLinearVelocity(Vector3Float pEntityLinearVelocity) 
->Vector3Float	getEntityLinearVelocity()
+The deadReckoningParameters are additional space taken up by every ESPDU. This includes angularVelocity and linearAcceleration, triple values each. Sixteen bits of spaced are allowed for extra space. 
 
-The DeadReckoningParameters object holds several values, including 
-
->setEntityAngularVelocity(Vector3Float pEntityAngularVelocity) 
->setEntityLinearAcceleration(Vector3Float pEntityLinearAcceleration)
-
->setParameters(short[] pParameters)
->setDeadReckoningAlgorithm(short pDeadReckoningAlgorithm)
->
->setParameters(short[] pParameters)
+Finally a 16 bit field can be filled with what parameters you want to use.
 
 
 The DeadReckoningParameter values are kept in a class:
