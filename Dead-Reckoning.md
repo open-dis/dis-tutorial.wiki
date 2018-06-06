@@ -22,31 +22,43 @@ The IEEE-1278 Annex E says
 
 The fields to be kept updated here are in the ESPDU object. The fields below use the Java API--what's more, the API using open-dis. Other languages or implementations can use different method calls if the designer has made different decisions. 
 
-DeadReckoningParameters	getDeadReckoningParameters() 
-setDeadReckoningParameters(DeadReckoningParameters pDeadReckoningParameters)
-
-Vector3Double	getEntityLocation()
-setEntityLocation(Vector3Double pEntityLocation) 
- 
-Vector3Float	getEntityOrientation() 
-setEntityOrientation(EulerAngles pEntityOrientation)
-
-setEntityLinearVelocity(Vector3Float pEntityLinearVelocity) 
-Vector3Float	getEntityLinearVelocity()
+>DeadReckoningParameters	getDeadReckoningParameters() 
+>setDeadReckoningParameters(DeadReckoningParameters pDeadReckoningParameters)
+>
+>Vector3Double	getEntityLocation()
+>setEntityLocation(Vector3Double pEntityLocation) 
+> 
+>Vector3Float	getEntityOrientation() 
+>setEntityOrientation(EulerAngles pEntityOrientation)
+>
+>setEntityLinearVelocity(Vector3Float pEntityLinearVelocity) 
+>Vector3Float	getEntityLinearVelocity()
 
 The DeadReckoningParameters object holds several values, including 
 
-setEntityAngularVelocity(Vector3Float pEntityAngularVelocity) 
-setEntityLinearAcceleration(Vector3Float pEntityLinearAcceleration)
+>setEntityAngularVelocity(Vector3Float pEntityAngularVelocity) 
+>setEntityLinearAcceleration(Vector3Float pEntityLinearAcceleration)
 
-setParameters(short[] pParameters)
-setDeadReckoningAlgorithm(short pDeadReckoningAlgorithm)
-
-setParameters(short[] pParameters)
-
-
+>setParameters(short[] pParameters)
+>setDeadReckoningAlgorithm(short pDeadReckoningAlgorithm)
+>
+>setParameters(short[] pParameters)
 
 
+The DeadReckoningParameter values are kept in a class:
 
-. Issuing entities send information to other simulation applications once the threshold is crossed. Receiving entities update their estimation using the dead reckoning model based on the most recent position, velocity, and acceleration information.
+~~~
+public class DeadReckoningParameters extends Object implements Serializable
+{
+   /** Algorithm to use in computing dead reckoning. See EBV doc. */
+   protected short  deadReckoningAlgorithm;
 
+   /** Dead reckoning parameters. Contents depends on algorithm. */
+   protected short[]  parameters = new short[15]; 
+
+   /** Linear acceleration of the entity */
+   protected Vector3Float  entityLinearAcceleration = new Vector3Float(); 
+
+   /** Angular velocity of the entity */
+   protected Vector3Float  entityAngularVelocity = new Vector3Float(); 
+~~~
