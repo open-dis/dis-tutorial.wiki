@@ -44,3 +44,11 @@ public class DeadReckoningParameters extends Object implements Serializable
    /** Angular velocity of the entity */
    protected Vector3Float  entityAngularVelocity = new Vector3Float(); 
 ~~~
+
+## Example
+
+The animation examples seem to use linear velocity at most, though they can use others, or non at all. The table of algorithms described above is as below:
+
+| Field | Model | Formula | Comments|
+|------ | ----- | ------- | --------|
+|1|STATIC| N/A | Static entities |
