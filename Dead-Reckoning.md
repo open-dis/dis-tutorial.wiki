@@ -11,14 +11,14 @@ The sender knows it's own position, speed acceleration, and orientation, and inc
 The IEEE-1278 Annex E says 
 
 >A DRM notation shall consist of three elements. The first element shall indicate whether the model specifies rotation as either fixed (F) or rotating (R). The second element shall specify dead reckoning rates to be held constant as either rate of position (P) or rate of velocity (V). The third element shall specify the coordinate system to be used with the dead reckoning algorithm as either world coordinates (W) or body axis coordinates (B). The second element identifies the algorithm as being first (P) or second (V) order with respect to position. If the first element specifies rotation (R), the algorithm is first order with respect to orientation.
-
+>
 >This notation may be summarized as follows: 
-
+>
 >DRM (F or R, P or V, W or B)
-
+>
 >For example, a DRM that considers orientation fixed and a constant rate of position in world coordinates would be expressed as:
-
->DRM (FPW)"
+>
+>DRM (FPW)
 
 The fields to be kept updated here are in the ESPDU object. The fields below use the Java API--what's more, the API using open-dis. Other languages or implementations can use different method calls if the designer has made different decisions. 
 
