@@ -60,3 +60,5 @@ The animation examples seem to use linear velocity at most, though they can use 
 |7| DRM (RPB) |  | Similar to DRM 3 but when body-centered calculation is preferred |
 |8| DRM (RVB) |  | Similar to DRM 4 but when body-centered calculation is preferred |
 |9| DRM (FVB) |  | Similar to DRM 5 but when body-centered calculation is preferred |
+
+Algorithms 4 to 8 are described in the IEEE-1278.1 document.
