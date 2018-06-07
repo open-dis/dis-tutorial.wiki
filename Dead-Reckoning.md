@@ -53,7 +53,7 @@ The animation examples seem to use linear velocity at most, though they can use 
 |1|STATIC| N/A | Static entities |
 |2| DRM (FPW) |[[https://github.com/open-dis/DISTutorial/blob/master/images/wiki/model2.jpg]] | Constant velocity (or low acceleration) |
 |3| DRM (RPW) | [[https://github.com/open-dis/DISTutorial/blob/master/images/wiki/model3.jpg]] | Similar to DRM 2 but where orientation is required (e.g., visual simulation)|
-|4| DRM (RVW) | [[https://github.com/open-dis/DISTutorial/blob/master/images/wiki/model4.jpg]]| Similar to DRM 5 but where orientation is required (e.g., visual simulation)|
+|4| DRM (RVW) | [[https://github.com/open-dis/DISTutorial/blob/master/images/wiki/model4.jpg]] | Similar to DRM 5 but where orientation is required (e.g., visual simulation)|
 |5| DRM (FVW) | [[https://github.com/open-dis/DISTutorial/blob/master/images/wiki/model5.jpg]] | High speed (e.g., missile) or maneuvering at any speed |
 |6| DRM (FPB) | [[https://github.com/open-dis/DISTutorial/blob/master/images/wiki/model6.jpg]] | Similar to DRM 2 but when body-centered calculation is preferred |
 |7| DRM (RPB) | [[https://github.com/open-dis/DISTutorial/blob/master/images/wiki/model7.jpg]] | Similar to DRM 3 but when body-centered calculation is preferred |
