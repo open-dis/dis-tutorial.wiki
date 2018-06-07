@@ -54,3 +54,9 @@ The animation examples seem to use linear velocity at most, though they can use 
 |1|STATIC| N/A | Static entities |
 |2| DRM (FPW) |P = P0+V0∆t | Constant velocity (or low acceleration) |
 |3| DRM (RPW) | | Similar to DRM 2 but where orientation is required (e.g., visual simulation)|
+|4| DRM (RVW) || Similar to DRM 5 but where orientation is required (e.g., visual simulation)|
+|5| DRM (FVW) |  | High speed (e.g., missile) or maneuvering at any speed |
+|6| DRM (FPB) |  | Similar to DRM 2 but when body-centered calculation is preferred |
+|7| DRM (RPB) |  | Similar to DRM 3 but when body-centered calculation is preferred |
+|8| DRM (RVB) |  | Similar to DRM 4 but when body-centered calculation is preferred |
+|9| DRM (FVB) |  | Similar to DRM 5 but when body-centered calculation is preferred |
