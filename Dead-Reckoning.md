@@ -20,11 +20,11 @@ The IEEE-1278 Annex E says
 >
 >DRM (FPW)
 
-The fields to be kept updated here are in the ESPDU object. The fields below use the Java API--what's more, the API using open-dis. Other languages or implementations can use different method calls if the designer has made different decisions. The important values are the entityID, entityLocation, and entityLinearVelocity.
+Some fields, such as the entity location and entity orientation, are to be kept updated in the ESPDU object. In addition in the dead reckoning parameters record are 8 bits that specify what is held by the ESPDU. The fields below use the Java API--what's more, the API using open-dis. Other languages or implementations can use different method calls if the designer has made different decisions. It must be carried by the implementor. The important values for dead reckoning are the what algorithm is specified by the sender, entityLocation, and entityLinearVelocity, and 11 bytes of room for other data.
 
-The deadReckoningParameters are additional space taken up by every ESPDU. This includes angularVelocity and linearAcceleration, triple values each. Sixteen bits of spaced are allowed for extra space. 
+The deadReckoningParameters are additional space taken up by every ESPDU. This includes angularVelocity and linearAcceleration, triple values each, though only 4 bytes per number (a float). 
 
-Finally a 16 bit field can be filled with what parameters you want to use.
+Finally a 8 bit field can be filled with what parameters you want to use.
 
 The DeadReckoningParameter values are kept in a class:
 
@@ -61,3 +61,6 @@ The animation examples seem to use linear velocity at most, though they can use 
 |9| DRM (FVB) | [[https://github.com/open-dis/DISTutorial/blob/master/images/wiki/model9.jpg]] | Similar to DRM 5 but when body-centered calculation is preferred |
 
 Algorithms 4 to 8 are described in the IEEE-1278.1 document.
+
+Dead reckoning is not always used. If you don't mind a update every five seconds you can leave it blank.
+
