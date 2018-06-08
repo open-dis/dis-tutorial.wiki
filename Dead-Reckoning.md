@@ -22,6 +22,20 @@ The IEEE-1278 Annex E says
 
 Some fields, such as the entity location and entity orientation, are to be kept updated in the ESPDU object. In addition in the dead reckoning parameters record are 8 bits that specify what is held by the ESPDU. The fields below use the Java API--what's more, the API using open-dis. Other languages or implementations can use different method calls if the designer has made different decisions. It must be carried by the implementor. The important values for dead reckoning are the what algorithm is specified by the sender, entityLocation, and entityLinearVelocity, and 11 bytes of room for other data.
 
+The algorithm used for dead reckoning values as follows:
+
+|Field Value | Dead-Reckoning Algorithm |
+| 0 | Other |
+| 1 | Static (Entity does not move.) DRM(F, P, W)|
+| 2 | DRM(R, P, W)|
+| 3 | DRM(R, V, W) |
+| 4 | DRM(R, V, W)|
+| 5 | DRM(F, V, W)|
+| 6 | DRM(F, P, B) |
+| 7 | DRM(R, P, B) |
+| 8 | DRM(R, V, B) |
+| 9 | DRM(F, V, B) |
+
 The deadReckoningParameters are additional space taken up by every ESPDU. This includes angularVelocity and linearAcceleration, triple values each, though only 4 bytes per number (a float). 
 
 Finally a 8 bit field can be filled with what parameters you want to use.
