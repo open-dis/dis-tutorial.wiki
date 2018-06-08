@@ -25,6 +25,7 @@ Some fields, such as the entity location and entity orientation, are to be kept 
 The algorithm used for dead reckoning values as follows:
 
 |Field Value | Dead-Reckoning Algorithm |
+| ---------- | ------------------------ |
 | 0 | Other |
 | 1 | Static (Entity does not move.) DRM(F, P, W)|
 | 2 | DRM(R, P, W)|
