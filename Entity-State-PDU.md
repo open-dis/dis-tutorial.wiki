@@ -6,7 +6,7 @@ The Java javadoc for examining the [ESPDU is](https://github.com/open-dis/open-d
 
 ## PDU Header
 
-Every ESPDU starts with the PDU header, just as does every other PDU. 
+Every ESPDU starts with the PDU header, just as does every other PDU. You should set the PDU family to 1. The PDUm Type is pre-set to 1.
 
 ## Entity ID
 
