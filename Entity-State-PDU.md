@@ -6,11 +6,11 @@ The Java javadoc for examining the [ESPDU is](https://github.com/open-dis/open-d
 
 ## PDU Header
 
-Every ESPDU starts with the PDU header, just as does every other PDU. You should set the PDU family to 1. The PDUm Type is pre-set to 1.
+Every ESPDU starts with the PDU header, just as does every other PDU. You should set the PDU family to 1. The PDU Type is pre-set to 1.
 
 ## Entity ID
 
-Every entity handled by DIS--every vehicle, every person whose position is described, every ship, every aircraft, every minefield--must have an ID to uniquely identify it. This is what the entity ID is. It is described later, but it consists of a triplet of three numeric values: {Site, Application, Entity}. The triplet, together, must be unique. Arriving ESPDUs decode the entity ID and use it to update the position and orientation of the entity it is tracking.
+Every entity handled by DIS--every vehicle, every person whose position is described, every ship, every aircraft, every minefield--must have an ID to uniquely identify it. This is what the defined entity ID is. It is described later, but it consists of a triplet of three numeric values: {Site, Application, Entity}. The triplet, together, must be unique. Arriving ESPDUs decode the entity ID and use it to update the position and orientation of the entity it is tracking.
 
 [The Entity ID](https://github.com/open-dis/DISTutorial/wiki/Entity-Identifiers) is a is a more eleaborate treatment.
 
@@ -47,7 +47,7 @@ The coordinate system used in the field varies. It could be global, with a coord
 
 ## Entity Location
 
-The entity location is interesting. It uses a three-value record, X, Y, and Z, that measures the distance from the center of earth. These values can be converted to latitude, longitude, and altitude with some mathematical work, or to MGRS coordinates, or to a local coordinate system placed with its origin at a known location.
+The entity location is natural, and a bit involved. It uses a three-value record, X, Y, and Z, that measures the distance from the center of earth. These values can be converted to latitude, longitude, and altitude with some mathematical work, or to MGRS coordinates, or to a local coordinate system placed with its origin at a known location.
 
 Entity Location is discussed used many places when discussing [ESPDUs](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems).
 
@@ -67,7 +67,7 @@ This is another subject discussed elsewhere. (Sigh.)
 
 ## Entity Marking
 
-This is a useful debugging measure. The marking is has one byte in the zeroth first byte followed by 11 characters. This lets presenting applications use the string to have a small description drawn along with the 3D model. Viewers can view something like "Open-DISApp" or "FooApp".
+This is a useful debugging measure. The marking is has one byte in the zeroth first byte followed by 11 characters. This lets presenting applications use the string to have a small description drawn along with the 3D model. Viewers can view something like "Open-DISApp" or "FooApp". The description cannot go over 11 characters.
 
 ## Capabilities
 
