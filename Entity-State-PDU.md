@@ -6,7 +6,9 @@ The Java javadoc for examining the [ESPDU is](https://github.com/open-dis/open-d
 
 ## PDU Header
 
-Every ESPDU starts with the PDU header, just as does every other PDU. You should set the PDU family to 1. The PDU Type is pre-set to 1.
+Every ESPDU starts with the PDU header, just as does every other PDU. You should set the PDU family to 1. The PDU Type is pre-set to 1. The PDU below shows a typical appearance when decoded by Wireshark, which has a built-in decoder of DIS.
+
+[](https://drudgereport.com)
 
 ## Entity ID
 
