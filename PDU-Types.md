@@ -1,15 +1,16 @@
-This page outlines the types of PDUs that DIS uses. More detailed information can be found in IEEE 1278.1 chapter 7.
+This page outlines the types of PDUs that DIS uses. More detailed information can be found in IEEE 1278.1 chapter 7. The description numbers have not changed since version 5; it is now at release 7.
 
 To add framework yourself, add a PDU like this:
-
+~~~
 [Some Name PDU](https://github.com/open-dis/DISTutorial/wiki/Some-Name-PDU)
+~~~
 
 And then add a page as "Some Name PDU" as a link to link to.
 
 
 ## No Family
 
-Sometimes programmers overlook setting up default values, such as the families set to zero, or the PDU type set to zero or a very large number. Without having values for these fields you'll cause problems.
+Sometimes programmers overlook setting up default family values in the header values. Without having values for fields fields you could cause problems. Perhaps one simulation will receive and decode DIS families for PDUs it can't handle, such as logistics or radio communication. Not handing off the PDUs to decode can save some cycles. 
 
 ## Entity Information/Interaction Family
 
