@@ -125,7 +125,7 @@ Sedris SRM site
 
 The SEDRIS site includes tutorials about the theory behind the process and also tutorials about using the Java and C++ packages they provide. If you're doing serious work with position, orientation, and velocity then a prefab package that handles the conversions is highly recommended. You probably shouldn't trust the math I discuss below all that much.
 
-##Coordinate System Transformations: Latitude and Longitude to Geocentric
+## Coordinate System Transformations: Latitude and Longitude to Geocentric
 
 Especially in naval simulations it's popular to describe the position of entities using latitude, longitude, and altitude. We need to convert between latitude and longitude and the geocentric coordinate system.
 
