@@ -45,7 +45,7 @@ How fast the entity is moving. Three coordinate values (x, y, and z) are used. T
 
 The coordinate system used in the field varies. It could be global, with a coordinate system that has its origin at the center of the earth, or it may use a more local coordinate system. The type of coordinate system used in the field is set in the dead reckoning field below.
 
-[Entity Moving](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems)
+[Entity Movement](https://github.com/open-dis/DISTutorial/wiki/Coordinate-Systems)
 
 ## Entity Location
 
