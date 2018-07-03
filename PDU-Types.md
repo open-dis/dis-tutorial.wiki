@@ -8,6 +8,39 @@ To add framework yourself, you can edit a PDU to go with. There are some inheren
 
 And then add a page as "Some Name PDU" as a link. 
 
+Here's a grouping if PDU types, for example "Entity Information" and "Combat:" This is a grouping of EntityInformation or Radio Communication 
+
+| PDU Family | PDU Names |  
+| ---------- | --------- |
+| Entity Information/Interaction |Entity State PDU, Collision PDU|
+| Warfare    | Fire PDU, Detonation PDU |
+| Logistics  | Service Request PDU, Resupply Offer PDU, Resupply Received PDU, Resupply Cancel PDU, Repair Complete PDU, Repair Response PDU |
+
+
+
+
+d) Simulation Management
+1) Start/Resume PDU
+2) Stop/Freeze PDU
+3) Acknowledge PDU
+4) Action Request PDU
+5) Action Response PDU
+6) Data Query PDU
+7) Set Data PDU
+8) Data PDU
+9) Event Report PDU
+10) Comment PDU
+11) Create Entity PDU
+12) Remove Entity PDU
+e) Distributed Emission Regeneration
+1) Electromagnetic Emission PDU
+2) Designator PDU
+f) Radio Communications
+1) Transmitter PDU
+2) Signal PDU
+3) Receiver PDU
+
+
 ## No Family
 
 Sometimes programmers overlook setting up default family values in the header values. Without having values for fields you could cause problems. (From your own programming standpoint, you should discard a PDU with a zero in the PDU Header field.) Perhaps one simulation will receive and decode DIS families for PDUs it can't handle, such as logistics or radio communication. Not handing off the PDUs to decode can save some cycles. 
