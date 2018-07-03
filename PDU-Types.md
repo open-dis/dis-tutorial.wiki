@@ -15,31 +15,9 @@ Here's a grouping if PDU types, for example "Entity Information" and "Combat:" T
 | Entity Information/Interaction |Entity State PDU, Collision PDU|
 | Warfare    | Fire PDU, Detonation PDU |
 | Logistics  | Service Request PDU, Resupply Offer PDU, Resupply Received PDU, Resupply Cancel PDU, Repair Complete PDU, Repair Response PDU |
-
-
-
-
-d) Simulation Management
-1) Start/Resume PDU
-2) Stop/Freeze PDU
-3) Acknowledge PDU
-4) Action Request PDU
-5) Action Response PDU
-6) Data Query PDU
-7) Set Data PDU
-8) Data PDU
-9) Event Report PDU
-10) Comment PDU
-11) Create Entity PDU
-12) Remove Entity PDU
-e) Distributed Emission Regeneration
-1) Electromagnetic Emission PDU
-2) Designator PDU
-f) Radio Communications
-1) Transmitter PDU
-2) Signal PDU
-3) Receiver PDU
-
+| Simulation Management |Stop/Freeze PDU, Acknowledge PDU, Action Request PDU, Action Response PDU, Data Query PDU, Set Data PDU, Data PDU, Event Report PDU, Comment PDU, Create Entity PDU, Remove Entity PDU |
+| Distributed Emission Regeneration | Electromagnetic Emission PDU, Designator PDU |
+| Radio Communications | Transmitter PDU, Signal PDU, Receiver PDU |
 
 ## No Family
 
