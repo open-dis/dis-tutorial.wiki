@@ -12,10 +12,10 @@ Here's a grouping if PDU types, for example "Entity Information" and "Combat:" T
 
 | PDU Family | PDU Names |  
 | ---------- | --------- |
-| Entity Information/Interaction |Entity State PDU, Collision PDU|
-| Warfare    | Fire PDU, Detonation PDU |
-| Logistics  | Service Request PDU, Resupply Offer PDU, Resupply Received PDU, Resupply Cancel PDU, Repair Complete PDU, Repair Response PDU |
-| Simulation Management |Stop/Freeze PDU, Acknowledge PDU, Action Request PDU, Action Response PDU, Data Query PDU, Set Data PDU, Data PDU, Event Report PDU, Comment PDU, Create Entity PDU, Remove Entity PDU |
+| Entity Information/Interaction |Entity State PDU  (1), Collision PDU (4), Collision-Elastic (66), Entity State Update (67), Attribute (72)|
+| Warfare    | Fire PDU (2), Detonation PDU (3), Directed Energy Fire (68), Entity Damage Status (69) |
+| Logistics  | Service Request PDU (5), Resupply Offer PDU (6), Resupply Received PDU (7), Resupply Cancel PDU (8), Repair Complete PDU (9), Repair Response PDU (10) |
+| Simulation Management |Stop/Freeze PDU (11), Acknowledge PDU, Action Request PDU, Action Response PDU, Data Query PDU, Set Data PDU, Data PDU, Event Report PDU, Comment PDU, Create Entity PDU, Remove Entity PDU |
 | Distributed Emission Regeneration | Electromagnetic Emission PDU, Designator PDU |
 | Radio Communications | Transmitter PDU, Signal PDU, Receiver PDU |
 
