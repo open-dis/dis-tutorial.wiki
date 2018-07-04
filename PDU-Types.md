@@ -18,9 +18,9 @@ Here's a grouping if PDU types, for example "Entity Information" and "Combat".
 | **Simulation Management (5)** |Create Entity PDU (11), Remove Entity (12), Start/Resume (13),  Stop/Freeze (14), Acknowledge (15), Action Request (16) Action Response (17),Data Query (18), Set Data (19), Data(20), EventReport(21), Comment(22) |
 | **Distributed Emission Regeneration (3)** |  Electromagnetic Emission(23), Designator PDU (24), Underwater Acoustic (UA) (29), IFF (28),Supplemental Emission/Entity State (SEES) (30) |
 | **Radio Communications (4)** | Transmitter (25), Signal (26), Receiver (27, Intercom Signal (31), Intercom Control (32)|
-| **Entity Management (7)* | Aggregate State (33), IsGroupOf (34), Transfer Ownership (35), IsPartOf (36) |
-| **Minefield (8) **| IsPartOf (36),  Minefield State (37), Minefield Query (38), Minefield Data (39), Minefield Response Negative Acknowledgment (NACK) (40) |
-|Synthetic Environment (9)| Environmental Process (41), Gridded Data (42), Point Object State (43), Linear Object State (44), Areal Object State (45) |
+| **Entity Management (7)** | Aggregate State (33), IsGroupOf (34), Transfer Ownership (35), IsPartOf (36) |
+| **Minefield (8)**| IsPartOf (36),  Minefield State (37), Minefield Query (38), Minefield Data (39), Minefield Response Negative Acknowledgment (NACK) (40) |
+|**Synthetic Environment (9)** | Environmental Process (41), Gridded Data (42), Point Object State (43), Linear Object State (44), Areal Object State (45) |
 |**Simulation Management with Reliability (10)**| Create Entity-R (51), Remove Entity-R (52), Start/Resume-R (53), Stop/Freeze-R (54), Acknowledge-R (55), Action Request-R (56), Action Response-R (57), Data Query-R (58), Set Data-R (59), Data-R(60), EventReport-R(61), Comment-RMessage(62), RecordQuery-R(65), SetRecord-R(64), Record-R(63) |
 |**Information Operations (13)**| Information Operations Action (70), Information Operations Report (71) |
 |**Live Entity (LE) (11) (defined in Clause 9)**| Time Space Position Information (TSPI) (46), Appearance (47), Articulated Parts (48), LE Fire (49), LE Detonation (50) |
