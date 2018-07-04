@@ -19,7 +19,7 @@ Here's a grouping if PDU types, for example "Entity Information" and "Combat".
 | Distributed Emission Regeneration |  Electromagnetic Emission(23), Designator PDU (24), Underwater Acoustic (UA) (29), IFF (28),Supplemental Emission/Entity State (SEES) (30) |
 | Radio Communications (4) | Transmitter (25), Signal (26), Receiver (27, Intercom Signal (31), Intercom Control (32)|
 |Entity Management (7) | Aggregate State (33), IsGroupOf (34), Transfer Ownership (35), IsPartOf (36) |
-|Minefield (8) | IsPartOf (36) | Minefield State (37), Minefield Query (38), Minefield Data (39), Minefield Response Negative Acknowledgment (NACK) (40) |
+|Minefield (8) | IsPartOf (36),  Minefield State (37), Minefield Query (38), Minefield Data (39), Minefield Response Negative Acknowledgment (NACK) (40) |
 |Synthetic Environment (9)| Environmental Process (41), Gridded Data (42), Point Object State (43), Linear Object State (44), Areal Object State (45) |
 |Simulation Management with Reliability (10)| Create Entity-R (51), Remove Entity-R (52), Start/Resume-R (53), Stop/Freeze-R (54), Acknowledge-R (55), Action Request-R (56), Action Response-R (57), Data Query-R (58), Set Data-R (59), Data-R(60), EventReport-R(61), Comment-RMessage(62), RecordQuery-R(65), SetRecord-R(64), Record-R(63) |
 |Information Operations (13)| Information Operations Action (70), Information Operations Report (71) |
