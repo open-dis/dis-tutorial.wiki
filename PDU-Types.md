@@ -15,9 +15,9 @@ Here's a grouping if PDU types, for example "Entity Information" and "Combat".
 | **Entity Information/Interaction (1)** | Entity State PDU  (1), Collision PDU (4), Collision-Elastic (66), Entity State Update (67), Attribute (72)|
 | **Warfare (2)** | Fire PDU (2), Detonation PDU (3), Directed Energy Fire (68), Entity Damage Status (69) |
 | **Logistics (3)** | Service Request PDU (5), Resupply Offer PDU (6), Resupply Received PDU (7), Resupply Cancel PDU (8), Repair Complete PDU (9), Repair Response PDU (10) |
-| **Simulation Management (5)** |Create Entity PDU (11), Remove Entity (12), Start/Resume (13),  Stop/Freeze (14), Acknowledge (15), Action Request (16) Action Response (17),Data Query (18), Set Data (19), Data(20), EventReport(21), Comment(22) |
+| **Simulation Management (5)** |Create Entity PDU (11), Remove Entity (12), Start/Resume (13),  Stop/Freeze (14), Acknowledge (15), Action Request (16) Action Response (17), Data Query (18), Set Data (19), Data(20), EventReport(21), Comment(22) |
 | **Distributed Emission Regeneration (3)** |  Electromagnetic Emission(23), Designator PDU (24), Underwater Acoustic (UA) (29), IFF (28),Supplemental Emission/Entity State (SEES) (30) |
-| **Radio Communications (4)** | Transmitter (25), Signal (26), Receiver (27, Intercom Signal (31), Intercom Control (32)|
+| **Radio Communications (4)** | Transmitter (25), Signal (26), Receiver (27), Intercom Signal (31), Intercom Control (32)|
 | **Entity Management (7)** | Aggregate State (33), IsGroupOf (34), Transfer Ownership (35), IsPartOf (36) |
 | **Minefield (8)**| IsPartOf (36),  Minefield State (37), Minefield Query (38), Minefield Data (39), Minefield Response Negative Acknowledgment (NACK) (40) |
 |**Synthetic Environment (9)** | Environmental Process (41), Gridded Data (42), Point Object State (43), Linear Object State (44), Areal Object State (45) |
