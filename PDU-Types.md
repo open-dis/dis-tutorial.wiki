@@ -10,7 +10,7 @@ And then add a page as "Some Name PDU" as a link.
 
 Here's a grouping if PDU types, for example "Entity Information" and "Combat". 
 
-| PDU Family Names and Number| PDU Names and PDU Numbers |  
+| PDU Family Names and Number| PDU Names and Numbers |  
 | ---------- | --------- |
 | **Entity Information/Interaction (1)** | Entity State PDU  (1), Collision PDU (4), Collision-Elastic (66), Entity State Update (67), Attribute (72)|
 | **Warfare (2)** | Fire PDU (2), Detonation PDU (3), Directed Energy Fire (68), Entity Damage Status (69) |
