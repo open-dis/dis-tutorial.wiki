@@ -24,7 +24,7 @@ Here's a grouping if PDU types, for example "Entity Information" and "Combat".
 |**Simulation Management with Reliability (10)**| Create Entity-R (51), Remove Entity-R (52), Start/Resume-R (53), Stop/Freeze-R (54), Acknowledge-R (55), Action Request-R (56), Action Response-R (57), Data Query-R (58), Set Data-R (59), Data-R(60), EventReport-R(61), Comment-RMessage(62), RecordQuery-R(65), SetRecord-R(64), Record-R(63) |
 |**Information Operations (13)**| Information Operations Action (70), Information Operations Report (71) |
 |**Live Entity (LE) (11) (defined in Clause 9)**| Time Space Position Information (TSPI) (46), Appearance (47), Articulated Parts (48), LE Fire (49), LE Detonation (50) |
-|**Non-Real-Time Protocol (12) **| Defined in IEEE-1268.1 Clause 8 |
+|**Non-Real-Time Protocol (12)**| Defined in IEEE-1268.1 Clause 8 |
 
 ## No Family
 
