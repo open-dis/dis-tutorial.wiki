@@ -64,7 +64,7 @@ PDUs used to manage an exercise and facilitate the operation of the exercise net
 
 "PDUs have been developed with a smaller footprint to support live participants using instrumented ranges where there is limited bandwidth. Live entities include life forms such as soldiers, vehicles, aircraft, and ships. DIS is one of several protocols used on instrumented ranges. In some cases, a gateway may convert live participants represented by DIS or other protocols used on a range into regular simulation entities. In this case, DIS supports the identification of a simulated entity as representing a live participant."
 
-
+# PDU Type Table
 
 
 | PDU Family Names and Number| PDU Names and Numbers |  
