@@ -18,11 +18,51 @@ Collision interactions that are currently supported include elastic and in-elast
 
 ## Warfare
 
-"Warfare. The PDUs that provide basic warfare information are contained in this functional area. These PDUs support the firing or launch of weapons, including directed energy weapons, the detonation of munitions, the simulation of non-munition explosions, the release of expendables, and the calculation and dissemination of damage effects. When an entity fires a weapon or releases an expendable, the simulation controlling the entity communicates information regarding the fire event that may be needed by other simulations. The detonation of munitions, non-munitions (e.g., fuel tanks), and expendables is also communicated by the simulation controlling the munition, explosion, or expendable. Using the information in the detonation message, all simulation applications controlling affected entities assess damage to their entities. Directed energy weapons are supported by conveying detailed characteristics of the energy deposition such as the type of weapon, duration, and beam shape. The effects of weapons fire, collisions, or other sources of damage are communicated in entity damage status messages."
+"The PDUs that provide basic warfare information are contained in this functional area. These PDUs support the firing or launch of weapons, including directed energy weapons, the detonation of munitions, the simulation of non-munition explosions, the release of expendables, and the calculation and dissemination of damage effects. When an entity fires a weapon or releases an expendable, the simulation controlling the entity communicates information regarding the fire event that may be needed by other simulations. The detonation of munitions, non-munitions (e.g., fuel tanks), and expendables is also communicated by the simulation controlling the munition, explosion, or expendable. Using the information in the detonation message, all simulation applications controlling affected entities assess damage to their entities. Directed energy weapons are supported by conveying detailed characteristics of the energy deposition such as the type of weapon, duration, and beam shape. The effects of weapons fire, collisions, or other sources of damage are communicated in entity damage status messages."
 
 ## Logistics
 
-"Logistics. Repair and resupply logistic services are modeled in a simulation exercise by means of the logistics PDUs. Messages representing requests for services and the transfer of supplies are exchanged between simulations that are providers of the repair or resupply service and those simulated entities in need of such services."
+"Repair and resupply logistic services are modeled in a simulation exercise by means of the logistics PDUs. Messages representing requests for services and the transfer of supplies are exchanged between simulations that are providers of the repair or resupply service and those simulated entities in need of such services."
+
+## Simulation Management
+
+PDUs used to manage an exercise and facilitate the operation of the exercise network are contained in the simulation management function. DIS management functions are divided into network management and simulation management. Basic network management functions such as load management, monitoring of nodes and gateways, and error reporting are covered by standard network protocols and tools and are not addressed by the Simulation Management function. Functions of simulation management covered by the Simulation Management function include starting, restarting, pausing, and stopping an exercise; exchanging initialization data; ordering the instantiation and removal of entities; and supporting data collection and dissemination.
+
+## Distributed Emission Regeneration 
+
+"This functional area supports the simulation of designator lasers; active electromagnetic emitters such as radars and electronic identification and surveillance systems; and active acoustic emissions such as from sonar systems. The messages representing these emission sources are designed to provide sufficient data to allow a receiving sensor simulation to properly detect and interact with the emitter source. The local receiving model recreates the interaction of the system being simulated by using operational parameters in the received PDU along with information from stored databases that describe the system’s capabilities."
+
+## Radio and Intercom Communications. 
+
+"Audio and digital message communications play an important role in DIS exercises. The sending (transmitting) entity sends a message defining the details of the communicating device and then the communicated message (voice or digital data). Entities receiving the message can determine their capability to receive the transmitted data and subsequently how to process the received data. Audio communication includes both radio and intercom communications. Tactical data link messages may be conveyed using PDUs in this functional area regardless of which medium is used to send the messages (i.e., a radio, satellite link, a land-based cable, wide area networks, or any other form of communications)."
+
+## Entity Management
+
+"This functional area supports larger DIS exercises by providing mechanisms to allow the aggregation or grouping of entities during an exercise and for the reporting of the state of the group or aggregate in place of the states of the individual entities. Specific protocols are contained in this standard that support these capabilities and the capability to transfer the ownership of an entity from one simulation to another."
+
+## Minefields
+
+"The simulation of minefields and individual mines is supported by the PDUs that belong to this functional area. The exchange of information about mines and minefields can be executed in either a heartbeat or a query response mode."
+
+## Synthetic Environment 
+
+"PDUs within this functional area support the simulation of nonentity synthetic environment objects such as weather, diurnal effects, natural and human-made disturbances (e.g., volcano explosions, earthquakes, and dust and smoke clouds from vehicles or explosions), and terrain-, space-, and water-related environments. This information may include changes to the synthetic environment objects, for instance, the dispersion of chemical clouds over time or changes in terrain by either engineering effects, such as the construction of a bridge or a berm or the destruction of buildings, or by natural effects such as flooding."
+
+## Simulation Management with Reliability. 
+
+"PDUs within this functional area perform the same tasks as the Simulation Management family [see item d)]. In addition, this family specifies mechanisms for reliable communication so that critical management tasks are completed even if individual PDUs are dropped."
+
+## Information Operations 
+
+"Information Operations (IO) supports the interoperability of simulated electronic warfare, computer network operations, military deception, and similar operations used to influence or disrupt enemy decision making. DIS conveys the details of IO attacks in IO action messages. IO Action messages can also contain the predicted effects of an attack. The actual effects of an attack are communicated in IO report messages."
+
+## Non-Real-Time Protocol 
+
+"Most DIS exercises operate with a human in the loop or have other real- time requirements; therefore, simulation time has to advance at the same rate as real-world time. However, this standard supports other time methods to allow simulation time to advance at a rate other than real-world time. This is accomplished by describing how existing DIS messages can be used to support non-real-time exercises and experiments."
+
+## Live Entity Information/Interaction 
+
+"PDUs have been developed with a smaller footprint to support live participants using instrumented ranges where there is limited bandwidth. Live entities include life forms such as soldiers, vehicles, aircraft, and ships. DIS is one of several protocols used on instrumented ranges. In some cases, a gateway may convert live participants represented by DIS or other protocols used on a range into regular simulation entities. In this case, DIS supports the identification of a simulated entity as representing a live participant."
 
 
 
