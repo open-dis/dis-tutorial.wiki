@@ -77,5 +77,5 @@ The animation examples seem to use linear velocity at most, though they can use 
 
 Algorithms 4 to 8 are described in the IEEE-1278.1 document.
 
-Dead reckoning is not always used. If you don't mind a update every five seconds you can leave it blank.
+Dead reckoning is not always used. If you don't mind an update every five seconds you can leave it empty.
 
