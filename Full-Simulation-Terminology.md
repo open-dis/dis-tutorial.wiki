@@ -5,7 +5,7 @@ real-time platform-level wargaming across multiple host computers and is used wo
 especially by military organizations but also by other agencies such as those involved in
 space exploration and medicine.
 
-### Wikipedia: Distributed Interactive Simulation
+Wikipedia: [Distributed Interactive Simulation](https://ieeexplore.ieee.org/document/6387564/)
 
 ## Standards Documents
 
@@ -14,7 +14,7 @@ NPS personnel can obtain the following standards without charge when accessing v
 
 **1278.1-2012. IEEE Standard for Distributed Interactive Simulation (DIS) - Application Protocols**
 
-https://ieeexplore.ieee.org/document/6387564
+[https://ieeexplore.ieee.org/document/6387564](https://ieeexplore.ieee.org/document/6387564)
 
 Abstract.
 Data messages, known as Protocol Data Units (PDUs), that are exchanged on a network among simulation applications are defined. These PDUs are for interactions that take place within specified domains called protocol families, which include Entity Information/ Interaction, Warfare, Logistics, Simulation Management, Distributed Emission Regeneration, Radio Communications, Entity Management, Minefield, Synthetic Environment, Simulation Management with Reliability, Information Operations, Live Entity Information/Interaction, and Non-Real-Time protocol.
