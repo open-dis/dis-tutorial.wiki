@@ -1,27 +1,22 @@
-IEEE Distributed Interactive Simulation (DIS) Protocol
+## IEEE Distributed Interactive Simulation (DIS) Protocol
 
 Distributed Interactive Simulation (DIS) is an IEEE standard for conducting 
 real-time platform-level wargaming across multiple host computers and is used worldwide,
 especially by military organizations but also by other agencies such as those involved in
 space exploration and medicine.
 
+### Wikipedia: Distributed Interactive Simulation
 
-Wikipedia: Distributed Interactive Simulation
-
-
-
-
-Standards Documents
+## Standards Documents
 
 An IEEEExplore account is required to access or purchase these standards documents.
 NPS personnel can obtain the following standards without charge when accessing via nps.edu networks.
 
-1278.1-2012. IEEE Standard for Distributed Interactive Simulation (DIS) - Application Protocols
-
+**1278.1-2012. IEEE Standard for Distributed Interactive Simulation (DIS) - Application Protocols**
 
 https://ieeexplore.ieee.org/document/6387564
 
-Abstract. 
+Abstract.
 Data messages, known as Protocol Data Units (PDUs), that are exchanged on a network among simulation applications are defined. These PDUs are for interactions that take place within specified domains called protocol families, which include Entity Information/ Interaction, Warfare, Logistics, Simulation Management, Distributed Emission Regeneration, Radio Communications, Entity Management, Minefield, Synthetic Environment, Simulation Management with Reliability, Information Operations, Live Entity Information/Interaction, and Non-Real-Time protocol.
 Date of Publication: 19 Dec. 2012
 Electronic ISBN: 978-0-7381-7310-8
