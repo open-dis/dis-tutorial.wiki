@@ -1,4 +1,4 @@
-__## IEEE Distributed Interactive Simulation (DIS) Protocol
+## IEEE Distributed Interactive Simulation (DIS) Protocol
 
 Distributed Interactive Simulation (DIS) is an IEEE standard for conducting 
 real-time platform-level wargaming across multiple host computers and is used worldwide,
