@@ -74,7 +74,7 @@ Here’s a list of some online HLA tutorials:
 
 #### Pitch Technologies
 
-Pitch Technologies HLA Tutorial
+[Pitch](http://pitchtechnologies.com/hlatutorial/) 
 
 #### McGill University
 
