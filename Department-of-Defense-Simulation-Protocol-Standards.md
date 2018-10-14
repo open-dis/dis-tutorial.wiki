@@ -44,7 +44,7 @@ While generation 3 applications (the mooted DIS version 8 and beyond) may not be
 
 ### Versions
 
-It's not at all unusual to see incomplete DIS implementations. Many DIS applications use positions, others use voice applications, and a few use a use a Directed Energy (DE) PDU. Some DIS applications may use the skill of the programmer for a few applications. On the other hand, DIS doesn't demand a certain style of code, nor care about the type of applications code. It can be C++, Java, C-Sharp, and more.
+It's not at all unusual to see incomplete DIS implementations. Many DIS applications use positions, others use voice applications, and a few use a use a Directed Energy (DE) PDU. Some DIS applications may use the skill of the programmer for a few applications. On the other hand, DIS doesn't demand a certain style of code, nor care about the type of applications code. It can be C++, Java, C-Sharp, Python, and more.
 
 ## High Level Architecture
 
