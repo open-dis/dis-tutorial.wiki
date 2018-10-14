@@ -42,6 +42,10 @@ Generation 1 applications are almost entirely dead and gone. (Though you never k
 
 While generation 3 applications (the mooted DIS version 8 and beyond) may not be binary-compatible, any realistic implementation will be able to operate with the aid of gateways or bridges that act as translators. The gateway would receive a DIS version 6 PDU and translate it to DIS version 8 format.
 
+### Versions
+
+It's not at all unusual to see incomplete DIS implementations. Many DIS applications use positions, others use voice applications, and a few use Version 7, which uses a Directed Energy (DE) Fire PDU. Some DIS applications may use the skill of the programmer for a few applications, and even some commercial DIS applications don't implement all the PDUs. On the other hand, DIS doesn't demand a certain style of code, nor care about the type of code. It can be C++, Java, and more.
+
 ## High Level Architecture
 
 DIS was the first military standard for distributed simulations. Some time later it was believed that it could be improved upon by using different approaches than those of the 80’s, when DIS was begun. This resulted in High Level Architecture (HLA).
