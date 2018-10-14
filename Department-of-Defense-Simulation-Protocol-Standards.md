@@ -22,7 +22,7 @@ The host that receives the message can decode the Entity State PDU (ESPDU) accor
 
 Not all message exchanges consist of simple and atomic state updates. Simulating a shooting event in DIS can require that multiple messages be transmitted with the shooter, target, and the munition being fired. The sequence in which the messages must be exchanged is also specified by the DIS standard.
 
-Many simulations using DIS only partially implement the full DIS standard. If a simulation makes no use of electromagnetic warfare PDUs then the implementation of DIS used in that application may well not implement them. This means that they will be deaf to any of the PDUs with information about electromagnetic operations that were sent by other simulation participants--if the application receives a PDU that describes an electromagnetic happening it may simply ignore the PDU.
+Many simulations using DIS only partially implement the full DIS standard. If a simulation makes no use of electromagnetic warfare PDUs then the implementation of DIS used in that application may well not implement them. This means that they will be deaf to any of the PDUs with information about electromagnetic operations that were sent by other simulation participants--if the application receives a PDU that describes an electromagnetic happening it may simply ignore the PDU. 
 
 ### What Does DIS Standardize?
 
@@ -66,29 +66,6 @@ While HLA standardizes the API, the standard is silent about the format of messa
 
 The HLA standard has gone through a number of revisions over the years. The first published standard, from the Defense Modeling and Simulation Office, was made available in 1998 as HLA 1.3. Subsequent versions were promulgated through SISO and, eventually, IEEE. The first IEEE-promulgated standard was IEEE-1516. HLA was adopted by NATO as STANAG-4603. HLA was further updated in 2010 in an updated IEEE standard, IEEE-1516-2010. As of this writing this is the latest version.
 
-### Off-Site Tutorials
-
-There are several interesting tutorials about HLA already present. Rather than attempting to supply yet another, the approach in this section is to simply link to the existing HLA tutorials.
-
-Here’s a list of some online HLA tutorials:
-
-#### Pitch Technologies
-
-[Pitch](http://pitchtechnologies.com/hlatutorial/) 
-
-#### McGill University
-
-McGill University, Roger MacFarlane
-
-#### Center for Object Technology
-
-How to become an HLA guru in a short(er) time
-
-#### Georgia Institute of Technology, Computational Science and Engineering Division, Richard M. Fujimoto
-
-## The High Level Architecture: Introduction
-
-### HLA and DIS
 
 #### RPR-FOM
 
@@ -176,6 +153,24 @@ If the two appliations are to interoperate one option is to use the same HLA imp
 Another option is for each application to share its data in DIS format. In addition to using HLA internally the application may issue a feed to the network about entity movement in DIS format. Perhaps the other application that can then receive the DIS feed and share it into its own HLA implementation. The TankApp uses SuperHLA and also issues DIS traffic; AircraftApp uses software to read the DIS issued by TankApp and feed the information into AwesomeHLA.
 
 The DIS solution becomes more practical as the two applicatons start becoming more differing. For example imagine TankApp has a slightly different FOM than AircraftApp. After that four other applications are added to the interaction pool with the intention of all six applications working with each other. The applications use slightly different FOMs, and three differnet versions of HLA by default. For a situation such as that described above, DIS can be a useful tool. Examples of this include that of Interservice/Industry Training, Simulation and Education Conference I/ITSEC, called Operation Blended Warrior.
+
+### Off-Site Tutorials
+
+There are several interesting tutorials about HLA already present. Rather than attempting to supply yet another, the approach in this section is to simply link to the existing HLA tutorials.
+
+Here’s a list of some online HLA tutorials:
+
+#### Pitch Technologies
+
+[Pitch](http://pitchtechnologies.com/hlatutorial/) is a solid HLA tutorial. There's a small HLA training software that's free, and runs C++ and Java. It makes it a very good thing to learns HLA from
+
+#### McGill University
+
+[McGill University, Roger MacFarlane](http://msdl.cs.mcgill.ca/people/hv/teaching/MSBDesign/COMP762B2003/presentations/HLA1.pdf)
+is a PDF about HLA is set up.
+
+#### [Georgia Institute of Technology, Computational Science and Engineering Division, Richard M. Fujimoto](https://www.acm-sigsim-mskr.org/Courseware/Fujimoto/Slides/FujimotoSlides-20-HighLevelArchitectureIntro.pdf)
+
 
 ### Conclusions
 
