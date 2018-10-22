@@ -29,9 +29,9 @@ MACE is a physics-based, many-on-many simulation and threat environment with a l
 
 ### ACM 
 
-The ACM project is a free game that can be used in the debian operating system.
+The ACM project is a free game that can be used in the Debian operating system.
 
-A major web site is at ACM
+A major web site is at the [ACM sites](https://packages.debian.org/sid/games/acm)
 
 According to the site, this is multiplayer aerial combat simulation. Players engage in air to air combat against one another using heat seeking missiles and cannons.
 
