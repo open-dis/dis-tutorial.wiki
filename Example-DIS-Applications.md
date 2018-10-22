@@ -2,9 +2,9 @@ There are a number of example applications of DIS available. This section simply
 
 ### MetaVR and VRSG 
 
-The company MetaVR has created an application that uses DIS called the Virtual Reality Scene Generator (VRSG). The VRSG application can implement views of terrain, with varying weather, and that includes aircraft.
+The company [MetaVR](http://www.metavr.com/) has created a scene application that uses a DIS implementation they called the [Virtual Reality Scene Generator](http://www.metavr.com/technology/papers/97S-SIW-159.html) (VRSG). The VRSG application can implement views of terrain, with varying weather, and includes aircraft.
 
-MetaVR Has a web page devoted to the Virtual Reality Scene Generator application. Another web site for VRSG is at here, which features aircraft at the Yuma proving grounds and ships at the Strait of Hormuz.
+MetaVR Has an example web page devoted to the Virtual Reality Scene Generator application. Another web site for VRSG is at here, which features aircraft at the Yuma proving grounds and ships at the Strait of Hormuz.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/hormuz.jpg">
