@@ -1,5 +1,3 @@
-
-
 There are a number of example applications of DIS available. This section simply shows a few so the reader can get an idea of what DIS is capable of helping implement. Some of the applicatons shown are commercial.
 
 ### MetaVR and VRSG 
@@ -39,11 +37,11 @@ According to the site, this is multiplayer aerial combat simulation. Players eng
 
 Main features include:
 
-*Simulation with 6 degrees of freedom.
-*Structural limit to the vertical positive/negative load.
-*Classic instruments, navigation and head-up display (HUD).
-*Several aircraft models implemented, both civil and military.
-*Two scenes provided, with many runways and radio stations.
+* Simulation with 6 degrees of freedom.
+* Structural limit to the vertical positive/negative load.
+* Classic instruments, navigation and head-up display (HUD).
+* Several aircraft models implemented, both civil and military.
+* Two scenes provided, with many runways and radio stations.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/debian.png">
