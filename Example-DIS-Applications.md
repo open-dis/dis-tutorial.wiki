@@ -19,7 +19,7 @@ MetaVR Has a web page devoted to the Virtual Reality Scene Generator application
 
 ### Battlespace Simulations and Modern Air Combat Environment
 
-This application is put out by Battlespace Simulations, Inc. Their web site is at MASE According to company Battlespace Simulations,
+This application is put out by Battlespace Simulations, Inc.
 
 MACE is a physics-based, many-on-many simulation and threat environment with a large order of battle, ideally suited for both standalone mission rehearsal and distributed mission simulation. MACE provides computer generated forces (CGF), sometimes called semi-autonomous forces (SAF), as well as scenario creation, management and IOS features. Using MACE, you can quickly and easily extend your distributed simulation framework. MACE supports the Distributed Interactive Simulation (DIS) architecture including simulation management, entity state, fire, detonate and emissions PDUs.
 
@@ -39,11 +39,11 @@ According to the site, this is multiplayer aerial combat simulation. Players eng
 
 Main features include:
 
-Simulation with 6 degrees of freedom.
-Structural limit to the vertical positive/negative load.
-Classic instruments, navigation and head-up display (HUD).
-Several aircraft models implemented, both civil and military.
-Two scenes provided, with many runways and radio stations.
+*Simulation with 6 degrees of freedom.
+*Structural limit to the vertical positive/negative load.
+*Classic instruments, navigation and head-up display (HUD).
+*Several aircraft models implemented, both civil and military.
+*Two scenes provided, with many runways and radio stations.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/debian.png">
