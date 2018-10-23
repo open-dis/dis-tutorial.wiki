@@ -74,4 +74,7 @@ Blended Warrior involves dozens of exhibitors and vendors, and various governmen
 The link is to youtube video for the 2016 event. The papers generated for each year's Blended Warrior and published by I/ITSEC are also good reading.
 
 [Blended Warrior Video](https://www.youtube.com/watch?v=70H7ilVEETc)
+
+I/ITSEC shows an example PDF showing a pre-planned example of Blended Warrior:
+
 > https://exhibits.iitsec.org/2016//custom/Playbook_OBW_NTSAfinal1110.pdf
