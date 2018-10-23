@@ -51,12 +51,9 @@ Main features include:
 
 ### DISWebGateway
 
-[DISWebGateway](https://github.com/open-dis/DISWebGateway) is a small web-based  project. As with other applications, DISWebGateway reads DIS applications. But the unusual step is to send the applications running a web-based application inside of a web browser, such as Google Chrome, FireFox, Apple Safari, Microsoft Edge, and Opera. The web-based applications all run on JavaScript applications, and as it happens we have a JavaScript DIS implementations. In the past few years the WebTCP and WebRTC applications have made TCP and IP applications (covered later) to send legitimate network traffic. In addition other utilities can be used. The web terrains such as [Google Maps](https://developers.google.com/maps/documentation/javascript/examples/), [OpenStreetMap](https://www.openstreetmap.org), or [Microsoft Bing](https://bingdesign.com/tag/microsoft/) all function, as do things such as current traffic jams, weather, and more.
+[DISWebGateway](https://github.com/open-dis/DISWebGateway) is a small web-based  project. The a least a sort-lived example lies running at [track.movesinstitute.org](http://track.movesinstitute.org) As with other applications, DISWebGateway reads DIS applications. But the unusual step is running a web-based application inside of a web browser, such as Google Chrome, FireFox, Apple Safari, Microsoft Edge, and Opera. The web-based applications all run on JavaScript web-based applications, which lets them achieve inexpensive upgrades and deployments. 
 
-The web *server* sends its DIS traffic on to *web pages*. For example the code. In the example below, an application on the server
-
-
-The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways, including 3D graphics, mapping, log reporting and application state, and more. Users can use their web browser to visit the server and see the effect.
+In the past few years the WebTCP and WebRTC applications have made TCP and IP applications (covered later) to send legitimate network traffic. In addition other utilities can be used. The web applications such as [Google Maps](https://developers.google.com/maps/documentation/javascript/examples/), [OpenStreetMap](https://www.openstreetmap.org), or [Microsoft Bing](https://bingdesign.com/tag/microsoft/) let you use them for terrain. The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways, including 3D graphics, mapping, log reporting and application state, and more. 
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/WebBasedApp.jpg">
