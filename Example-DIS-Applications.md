@@ -51,7 +51,7 @@ Main features include:
 
 ### DISWebGateway
 
-[DISWebGateway](https://github.com/open-dis/DISWebGateway) is a small open-dis project. The application can natively read DIS TCP traffic on the network. Again, the DIS applications can use any program it likes, including JavaScript applications such as other projects. 
+[DISWebGateway](https://github.com/open-dis/DISWebGateway) is a small web-based  project. As with other applications, DISWebGateway reads DIS applications. But the unusual step is to send the applications running a web-based application inside of a web browser, such as Google Chrome, FireFox, Apple Safari, Microsoft Edge, and Opera. The web-based applications all run on JavaScript applications, and as it happens we have a JavaScript DIS implementations. In the past few years the WebTCP and WebRTC applications have made TCP and IP applications (covered later) to send legitimate network traffic. In addition other utilities can be used. The web terrains such as [Google Maps](https://developers.google.com/maps/documentation/javascript/examples/), [OpenStreetMap](https://www.openstreetmap.org), or [Microsoft Bing](https://bingdesign.com/tag/microsoft/) all function, as do things such as current traffic jams, weather, and more.
 
 The web *server* sends its DIS traffic on to *web pages*. For example the code. In the example below, an application on the server
 
