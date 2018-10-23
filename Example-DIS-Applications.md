@@ -51,7 +51,12 @@ Main features include:
 
 ### DISWebGateway
 
-DISWebGateway is a small open-dis project. The application can natively read DIS traffic on the network; the application that reads data on the network is also a WWW html web server. The web server sends the DIS traffic on to web pages, and the web pages have Javascript code. The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways, including 3D graphics, mapping, log reporting and application state, and more. Users can use their web browser to visit the server and see the effect.
+[DISWebGateway](https://github.com/open-dis/DISWebGateway) is a small open-dis project. The application can natively read DIS TCP traffic on the network. Again, the DIS applications can use any program it likes, including JavaScript applications such as other projects. 
+
+The web *server* sends its DIS traffic on to *web pages*. For example the code. In the example below, an application on the server
+
+
+The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways, including 3D graphics, mapping, log reporting and application state, and more. Users can use their web browser to visit the server and see the effect.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/WebBasedApp.jpg">
