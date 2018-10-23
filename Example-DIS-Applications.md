@@ -17,7 +17,7 @@ MetaVR Has an example web page devoted to the Virtual Reality Scene Generator ap
 
 ### Battlespace Simulations and Modern Air Combat Environment
 
-This application is put out by Battlespace Simulations, Inc.
+This application is put out by [Battlespace Simulations, Inc.](https://www.bssim.com/)
 
 MACE is a physics-based, many-on-many simulation and threat environment with a large order of battle, ideally suited for both standalone mission rehearsal and distributed mission simulation. MACE provides computer generated forces (CGF), sometimes called semi-autonomous forces (SAF), as well as scenario creation, management and IOS features. Using MACE, you can quickly and easily extend your distributed simulation framework. MACE supports the Distributed Interactive Simulation (DIS) architecture including simulation management, entity state, fire, detonate and emissions PDUs.
 
@@ -52,7 +52,6 @@ Main features include:
 ### DISWebGateway
 
 DISWebGateway is a small open-dis project. The application can natively read DIS traffic on the network; the application that reads data on the network is also a WWW html web server. The web server sends the DIS traffic on to web pages, and the web pages have Javascript code. The DIS traffic can be interpreted by a Javascript implementation of DIS and used in a variety of ways, including 3D graphics, mapping, log reporting and application state, and more. Users can use their web browser to visit the server and see the effect.
-
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/WebBasedApp.jpg">
