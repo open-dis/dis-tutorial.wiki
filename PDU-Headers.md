@@ -3,7 +3,7 @@ There are dozens of PDUs, but remember that every one of them in DIS starts with
 
 | Field Name | Data Type | Purpose |
 |------------|-----------|---------|
-| Protocol Version | 8 bit enumeration | What version of DIS |
+| Protocol Version | 8 bit enumeration | Version of DIS; usually 6 or 7 |
 | Exercise ID | 8 bit unsigned integer | ID if this simulation |
 | PDU Type | 8 bit enumeration | Type of message |
 | Protocol Family | 8 bit integer | Group PDU belongs to |
