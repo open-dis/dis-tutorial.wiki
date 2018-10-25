@@ -1,11 +1,11 @@
 
 There are dozens of PDUs, but remember that every one of them in DIS starts with the same few fields. You can think of the header as the superclass that all subclasses possess.  Remember again that the programming language representation of the problem in DIS can work with any network traffic. The language implementation need not have inheritance in their language.
 
-Remember, [Wireshark](https://www.wireshark.org) has good features to interpret DIS PDUs. If you can capture DIS PDUs it's useful to see what yours in sending. 
+Remember, [Wireshark](https://www.wireshark.org) has good features to interpret DIS PDUs. You can start up a DIS PDU and see what each of the applications are doing.
 
 | Field Name | Data Type | Purpose |
 |------------|-----------|---------|
-| Protocol Version | 8 bit enumeration | Version of DIS; usually 6 or 7 |
+| Protocol Version | 8 bit enumeration | Version of DIS; often 6 or 7 |
 | Exercise ID | 8 bit unsigned integer | ID if this simulation |
 | PDU Type | 8 bit enumeration | Type of message |
 | Protocol Family | 8 bit integer | Group PDU belongs to |
