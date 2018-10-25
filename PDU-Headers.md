@@ -1,6 +1,8 @@
 
 There are dozens of PDUs, but remember that every one of them in DIS starts with the same few fields. You can think of the header as the superclass that all subclasses possess.  Remember again that the programming language representation of the problem in DIS can work with any network traffic. The language implementation need not have inheritance in their language.
 
+Remember, [Wireshark](https://www.wireshark.org) has good features to interpret DIS PDUs. If you can capture DIS PDUs it's useful to see what yours in sending. 
+
 | Field Name | Data Type | Purpose |
 |------------|-----------|---------|
 | Protocol Version | 8 bit enumeration | Version of DIS; usually 6 or 7 |
@@ -18,7 +20,7 @@ This fields are at the start of every one of the dozens of PDUs. The the values 
 
 As with many software implementations new and updated software is sometimes released. In the case of DIS, there are typically three versions of DIS that some use by developers.
 
-DIS Protocol Version 5 is is a IEEE standard of DIS introduced in 1995. The binary value for 5 is placed in the field. Version 5 is somewhat rarely seen in lab applications.
+DIS Protocol Version 5 is is a IEEE standard of DIS introduced in 1995. The binary value for 5 is placed in the field. Version 5 is somewhat rarely seen in lab applications, but they are seen. 
 
 DIS Protocol Version 6 was introduced by a later IEEE version in 1998. It corrected some ambiguous or incorrect implementations of DIS. It is likely the most seen version of DIS used in applications.
 
