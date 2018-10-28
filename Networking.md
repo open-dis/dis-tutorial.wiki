@@ -21,8 +21,9 @@ Almost everything is done over TCP/IP, a framework for communications between de
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/HostIllutration.jpg">
   <br>
-  <a href="">TCP/IP Protocol</a> 
+  <a href="">Networks</a> 
 </p>
+We send messages from one to other hosts. For example, we could run an application such as Chrome or FireFox to contact a server running http://www.nps.edu, or http://amazon.com. The example of the three computers above could be sitting on one table sitting in a lab, or the applications across the world. That means we need a way to uniquely address a host, and what's more multiple applications running within a host. It may be that we have our application, but it also needs a www host and an email servers. We'll discuss how to send messages in that way: an address that describes a unique value for the address at the computer; with what's called a port; and how to translate a unique value to a name, such as "www.nps.edu" or "amazon.com".
 
 ### TCP/IP Addresses and Ports
 
