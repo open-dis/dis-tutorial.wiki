@@ -25,11 +25,15 @@ Almost everything is done over TCP/IP, a framework for communications between de
 </p>
 We send messages from one to other hosts. For example, we could run an application such as Chrome or FireFox to contact a server running http://www.nps.edu, or http://amazon.com. The example of the three computers above could be sitting on one table sitting in a lab, or the applications across the world. That means we need a way to uniquely address a host, and what's more multiple applications running within a host. It may be that we have our application, but it also needs a www host and an email servers. We'll discuss how to send messages in that way: an address that describes a unique value for the address at the computer; with what's called a port; and how to translate a unique value to a name, such as "www.nps.edu" or "amazon.com".
 
-### TCP/IP Addresses and Ports
+### TCP/IP Addresses
 
-Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll drastically simplify the discussion; things have gotten complex in the last 30 years as computers have gotten cheap and numerous. 
+Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll drastically simplify the discussion; things have become complex in the last 30 years as computers have become cheap and numerous. 
 
-TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes means 0 to over 4 billion slots. You've probably seen addresses such as 192.168.1.10 in your home. Your daughter's laptop will have an address such as "192.168.1.2" while yours will be "192.168.1.5" and the printer "192.168.1.7". You should view a group of computers working together as a network controlled by a single person. You "control" the 192.168.1 group of IPs and what machine is given what number, the first three bytes of the four bytes of the total IP number. The assumption is that you've been assigned the group of the last byte 192.168.1.0-255. (With some exceptions.)
+TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes seemed to have over 4 billion slots initially. The TCP/IP version 4 seemed huge when it was adopted back in 1983, when there where _hundreds_ of computers in the network to be differentiated among. It seemed to be silly-large in 1983, but it's not so with PCs, workstations, phone devices, commercial applications, and more. The IPv6 version uses a 128 byte version, but most all applications are made to (somewhat) use IPv4. 
+
+You can think of the Ethernet computers above to have TCP/IP uniquely assigned to it. 
+
+You've probably seen addresses such as 192.168.1.10 in your home. Your daughter's laptop will have an address such as "192.168.1.2" while yours will be "192.168.1.5" and the printer "192.168.1.7". You should view a group of computers working together as a network controlled by a single person. You "control" the 192.168.1 group of IPs and what machine is given what number, the first three bytes of the four bytes of the total IP number. The assumption is that you've been assigned the group of the last byte 192.168.1.0-255. (With some exceptions.)
 
 You can easily discover the IP number assigned to your laptop. On Apple devices you can typically look at System Preferences->Network->WiFi->Advanced->TCP/IP. Windows 10 works in a similar way. 
 
