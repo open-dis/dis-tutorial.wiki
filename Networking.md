@@ -29,9 +29,15 @@ We send messages from one to other hosts. For example, we could run an applicati
 
 Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll drastically simplify the discussion; things have become complex in the last 30 years as computers have become cheap and numerous. 
 
-TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes seemed to have over 4 billion slots initially. The TCP/IP version 4 seemed huge when it was adopted back in 1983, when there where _hundreds_ of computers in the network to be differentiated among. It seemed to be silly-large in 1983, but it's not so with PCs, workstations, phone devices, commercial applications, and more. The IPv6 version uses a 128 byte version, but most all applications are made to (somewhat) use IPv4. 
+TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes seems to have over 4 billion slots initially, but it's not true even up to that level. The TCP/IP version 4 seemed huge when it was adopted back in 1983, when there where _hundreds_ of computers in the network to be differentiated among. It seemed to be silly-large in 1983, but it's not so with PCs, workstations, phone devices, commercial applications, and more. The IPv6 version uses a 128 byte version, but most all applications are made to (somewhat) use IPv4. 
 
 You can think of the Ethernet computers above to have TCP/IP uniquely assigned to it. 
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/IPNumberAssigment.jpg">
+  <br>
+  <a href="">Networks</a> 
+</p>
 
 You've probably seen addresses such as 192.168.1.10 in your home. Your daughter's laptop will have an address such as "192.168.1.2" while yours will be "192.168.1.5" and the printer "192.168.1.7". You should view a group of computers working together as a network controlled by a single person. You "control" the 192.168.1 group of IPs and what machine is given what number, the first three bytes of the four bytes of the total IP number. The assumption is that you've been assigned the group of the last byte 192.168.1.0-255. (With some exceptions.)
 
