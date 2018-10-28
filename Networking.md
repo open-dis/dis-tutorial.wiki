@@ -14,6 +14,14 @@ Transmission Control Protocol/Internet Protocol (TCP/IP) is a software standard 
 
 TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier. Very often these days you can run many virtual hosts on one laptop. To me, it's likely to shift from individual pieces of hardware to Amazon Web Services or another Cloud asset.
 
+### TCP/IP High Level
+
+Almost everything is done over TCP/IP, a framework for communications between devices Note that TCP/IP is a software concept, independent of hardware TCP/IP runs on all sorts of different media, including Ethernet wire, fiber optic, and wireless. An illustration is below:
+
+[Host Illustration]
+
+
+
 ### TCP/IP Addresses and Ports
 
 Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll drastically simplify the discussion; things have gotten complex in the last 30 years as computers have gotten cheap and numerous. 
