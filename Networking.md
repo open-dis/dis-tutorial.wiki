@@ -18,7 +18,7 @@ TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as
 
 Almost everything is done over TCP/IP, a framework for communications between devices Note that TCP/IP is a software concept, independent of hardware TCP/IP runs on all sorts of different media, including Ethernet wire, fiber optic, and wireless. An illustration is below:
 
-[Host Illustration]
+![](HostsImages)
 
 
 
