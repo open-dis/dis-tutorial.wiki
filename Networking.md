@@ -45,7 +45,15 @@ You can easily discover the IP number assigned to your laptop. On Apple devices 
 
 You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "10000010.00000101.00000101.00011001" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizeable decimal numbers. It turns out that the "10000010.00000101.00000101.00011001" number can be equally well represented as "130.5.5.25". The bottom 8 bits "100011001" are a binary representation of "25", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value. Nor would "205.17.15.280", because anything above 255 doesn't have enough space in 8 bits.
 
+If we want to address another host we need to specify what the IPs we saw above a host specify. The above example of 10.0.0.238 is one thing we have use if we're trying to access an application at 10.0.0.110. Each is uniquely identified. How did that happen? How'd the different Ethernet connections get different numbers?
 
+It depends.
+
+It's possible to go to every machine, bring it up, type an IP number such as 192.1.1.23, which is known by you to be different from other hosts. It's possible. It's valuable in a few instances.
+
+You've probably done something differently in your own home, or often at work. You've probably had a wireless base device. The device starts up, then starts listening at the very low level for how to assign the IP number not held by anyone else. If it's your laptop it may assign 192.168.0.28 to it when it starts. You don't have to assign your own IP at all.
+
+The interesting thing is that this is always a limited time. The IP is given out not for a lifetime. The wireless home device (a wired Ethernet service works the same way) accepts it, but when it does so it can start offering a limit for how long it will last. If your host does not respond for a long enough time the IP is recycled.
 
 
 #### DNS: How do we use names instead of IP's?
