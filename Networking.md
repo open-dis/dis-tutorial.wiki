@@ -51,7 +51,16 @@ It depends.
 
 It's possible to go to every machine, bring it up, type an IP number such as 192.1.1.23, which is known by you to be different from other hosts. It's possible. It's valuable in a few instances.
 
-You've probably done something differently in your own home, or often at work. You've probably had a wireless base device. The device starts up, then starts listening at the very low level for how to assign the IP number not held by anyone else. If it's your laptop it may assign 192.168.0.28 to it when it starts. You don't have to assign your own IP at all.
+You've probably done something differently in your own home, or often at work. You've probably had a wireless base device, just as that below.
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/ WirelessEthernet.jpg">
+  <br>
+  <a href="">Devices to Assign IPs</a> 
+</p>
+
+
+ The device starts up, then starts listening at the very low level for how to assign the IP number not held by anyone else. If it's your laptop it may assign 192.168.0.28 to it when it starts. You don't have to assign your own IP at all.
 
 The interesting thing is that this is always a limited time. The IP is given out not for a lifetime. The wireless home device (a wired Ethernet service works the same way) accepts it, but when it does so it can start offering a limit for how long it will last. If your host does not respond for a long enough time the IP is recycled.
 
