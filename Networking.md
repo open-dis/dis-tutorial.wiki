@@ -54,7 +54,7 @@ It's possible to go to every machine, bring it up, type an IP number such as 192
 You've probably done something differently in your own home, or often at work. You've probably had a wireless base device, just as that below.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/ WirelessEthernet.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/WirelessEthernet.jpg">
   <br>
   <a href="">Devices to Assign IPs</a> 
 </p>
@@ -78,7 +78,7 @@ The illustration below shows the essentials of a four-layer interpretation of th
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/networking.jpg">
   <br>
-  <a href="">Figure 1: TCP/IP Protocol</a> 
+  <a href="">TCP/IP Protocol</a> 
 </p>
 
 The top layer, the Application Layer, is written by the code simulation programmers. Each language includes both code for sending and receiving DIS messages and the simulation program itself. You can place TCP or UDP sockets in your code, and you can arrange to have your software send and receive data. The Java, C++, C, Objective-C, and so on languages have different APIs. Also, the same language can have different APIs on different operating systems. The Microsoft API for your programs making network calls is not quite the same as the Unix API. It requires a programming labor effort.
