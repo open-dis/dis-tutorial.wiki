@@ -12,11 +12,11 @@ This subject can help DIS users understand basic question ranging from TCP proto
 
 Transmission Control Protocol/Internet Protocol (TCP/IP) is a software standard that has been developed for decades and is today installed on nearly every computer. "TCP/IP" is term that refers to an entire protocol; "sockets" are one way to communicate. Different "UDP Sockets" are the other popular method, while "TCP Sockets" are a similar technique.
 
-TCP/IP can be a complex topic, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier. Very often these days you can run many virtual hosts on one laptop. To me, it's likely to shift from individual pieces of hardware to Amazon Web Services or another Cloud asset.
+TCP/IP can be a complex affair, but this tutorial will attempt to be as simple as possible. If you wish to learn more about the subject, two good books are *The TCP/IP Guide: A Comprehensive, Illustrated Internet Protocols Reference*, by Charles M. Kozierok, *TCP/IP Illustrated, Volume 1: The Protocols (2nd Edition)*, by W. Richard Stevens. Again, that’s if want to learn more. Today there are many web sites that explain network communications over TCP/IP as well. This includes implementation libraries that make the programmer’s life easier. Very often these days you can run many virtual hosts on one laptop. To me, it's likely to shift from individual pieces of hardware to Amazon Web Services or another Cloud asset.
 
 ### TCP/IP High Level
 
-Almost everything is done over TCP/IP, a framework for communications between devices Note that TCP/IP is a software concept, independent of hardware TCP/IP runs on all sorts of different media, including Ethernet wire, fiber optic, and wireless. An illustration is below:
+Almost everything is done over TCP/IP, a framework for communications between devices. Note that TCP/IP is a software concept, independent of hardware. TCP/IP runs on all sorts of different media, including Ethernet wire, fiber optic, and wireless. An illustration is below:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/HostIllutration.jpg">
@@ -42,6 +42,11 @@ You can think of the Ethernet computers above to have TCP/IP uniquely assigned t
 You've probably seen addresses such as 192.168.1.10 in your home. Your daughter's laptop will have an address such as "192.168.1.2" while yours will be "192.168.1.5" and the printer "192.168.1.7". You should view a group of computers working together as a network controlled by a single person. You "control" the 192.168.1 group of IPs and what machine is given what number, the first three bytes of the four bytes of the total IP number. The assumption is that you've been assigned the group of the last byte 192.168.1.0-255. (With some exceptions.)
 
 You can easily discover the IP number assigned to your laptop. On Apple devices you can typically look at System Preferences->Network->WiFi->Advanced->TCP/IP. Windows 10 works in a similar way. 
+
+You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "10000010.00000101.00000101.00011001" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizeable decimal numbers. It turns out that the "10000010.00000101.00000101.00011001" number can be equally well represented as "130.5.5.25". The bottom 8 bits "100011001" are a binary representation of "25", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value.
+
+
+
 
 #### DNS: How do we use names instead of IP's?
 #### How to assign services to port numbers?
