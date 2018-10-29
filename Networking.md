@@ -43,7 +43,7 @@ You've probably seen addresses such as 192.168.1.10 in your home. Your daughter'
 
 You can easily discover the IP number assigned to your laptop. On Apple devices you can typically look at System Preferences->Network->WiFi->Advanced->TCP/IP. Windows 10 works in a similar way. 
 
-You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "10000010.00000101.00000101.00011001" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizeable decimal numbers. It turns out that the "10000010.00000101.00000101.00011001" number can be equally well represented as "130.5.5.25". The bottom 8 bits "100011001" are a binary representation of "25", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value.
+You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "10000010.00000101.00000101.00011001" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizeable decimal numbers. It turns out that the "10000010.00000101.00000101.00011001" number can be equally well represented as "130.5.5.25". The bottom 8 bits "100011001" are a binary representation of "25", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value. Nor would "205.17.15.280", because anything above 255 doesn't have enough space in 8 bits.
 
 
 
