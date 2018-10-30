@@ -69,7 +69,7 @@ You'll notice that your IP is very often something like 192.168.1.12. It's diffe
 
 Instead, your home system uses the single IP your user has given to you. Your LinkSys or equivalent devices contacts the single IP. 
 
-When your game laptop tries to contact your wife's game laptop, the two are on the same networks. They both got the IPs assigned by the same LinkSys, so the two of them know how to send messages to each other. 
+When your game laptop tries to contact your wife's game laptop, the two are on the same networks. They both got the IPs assigned by the same LinkSys, so the two of them know how to send messages to each other. If you want to exchange messages with your wife, you can do that directly with something like 192.168.1.12. But it won't contact your 
 
 
 #### DNS: How do we use names instead of IP's?
