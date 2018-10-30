@@ -59,10 +59,13 @@ You've probably done something differently in your own home, or often at work. Y
   <a href="">Devices to Assign IPs</a> 
 </p>
 
+The device starts up, then starts listening at the very low level for how to assign the IP number not held by anyone else. If it's your laptop it may assign 192.168.0.28 to it when it starts. You don't have to assign your own IP at all. In your home, it's done for you.
 
- The device starts up, then starts listening at the very low level for how to assign the IP number not held by anyone else. If it's your laptop it may assign 192.168.0.28 to it when it starts. You don't have to assign your own IP at all.
+The interesting thing is that this is always a limited time. The IP is not given out not for a lifetime. The wireless home device (a wired Ethernet service works the same way) accepts it, but when it does so it can start offering a limit for how long it will last. If your host does not respond for a long enough time the IP is recycled.
 
-The interesting thing is that this is always a limited time. The IP is given out not for a lifetime. The wireless home device (a wired Ethernet service works the same way) accepts it, but when it does so it can start offering a limit for how long it will last. If your host does not respond for a long enough time the IP is recycled.
+#### How do we get Unique IPs?
+
+You'll notice that your IP is very often something like 192.168.1.12. It's different from every other host in your home, and usually but it may be the same as your neighbor. How did that happen? We used to supply limitless IPs to computers because worldwide we had around 4 billion of them. That turned out to be no where close to meeting demands. Even now, there's a  We'd give you some figure of IPs, such as 255, or several thousand.
 
 
 #### DNS: How do we use names instead of IP's?
