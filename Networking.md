@@ -63,9 +63,13 @@ The device starts up, then starts listening at the very low level for how to ass
 
 The interesting thing is that this is always a limited time. The IP is not given out not for a lifetime. The wireless home device (a wired Ethernet service works the same way) accepts it, but when it does so it can start offering a limit for how long it will last. If your host does not respond for a long enough time the IP is recycled.
 
-#### How do we get Unique IPs?
+#### How do We Get Unique IPs?
 
-You'll notice that your IP is very often something like 192.168.1.12. It's different from every other host in your home, and usually but it may be the same as your neighbor. How did that happen? We used to supply limitless IPs to computers because worldwide we theoretical limit of around 4 billion of them. That turned out to be no where close to meeting demands. Originally there would a fixed ip range, as from 131.120.17.0-131.120.17.255. That's about a total of 255 hosts. But of course they can't make it inflate to 1024    We'd give you some figure of IPs, such as 255, or several thousand.
+You'll notice that your IP is very often something like 192.168.1.12. It's different from every other host in your home, and usually but it may be the same as your neighbor. How did that happen? We used to supply limitless IPs to computers because worldwide we theoretical limit of around 4 billion of them. That turned out to be no where close to meeting demands. Originally there would a fixed IP range, as from 131.120.17.0-131.120.17.255. That's about a total of 255 hosts. But of course they can't make it inflate to be 1024 hosts, because the limit of the network originally couldn't be expanded in the same range. Our newly expanded application needs IPs that seem to start in the same range. 
+
+Instead, your home system uses the single IP your user has given to you. Your LinkSys or equivalent devices contacts the single IP. 
+
+When your game laptop tries to contact your wife's game laptop, the two are on the same networks. They both got the IPs assigned by the same LinkSys, so the two of them know how to send messages to each other. 
 
 
 #### DNS: How do we use names instead of IP's?
