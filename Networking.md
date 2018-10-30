@@ -65,7 +65,7 @@ The interesting thing is that this is always a limited time. The IP is not given
 
 #### How do we get Unique IPs?
 
-You'll notice that your IP is very often something like 192.168.1.12. It's different from every other host in your home, and usually but it may be the same as your neighbor. How did that happen? We used to supply limitless IPs to computers because worldwide we had around 4 billion of them. That turned out to be no where close to meeting demands. Even now, there's a  We'd give you some figure of IPs, such as 255, or several thousand.
+You'll notice that your IP is very often something like 192.168.1.12. It's different from every other host in your home, and usually but it may be the same as your neighbor. How did that happen? We used to supply limitless IPs to computers because worldwide we theoretical limit of around 4 billion of them. That turned out to be no where close to meeting demands. Originally there would a fixed ip range, as from 131.120.17.0-131.120.17.255. That's about a total of 255 hosts. But of course they can't make it inflate to 1024    We'd give you some figure of IPs, such as 255, or several thousand.
 
 
 #### DNS: How do we use names instead of IP's?
