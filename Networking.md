@@ -71,7 +71,7 @@ Instead, your home system uses the single IP your user has given to you. Your Li
 
 When your game laptop tries to contact your wife's game laptop, the two are on the same networks. They both got the IPs assigned by the same LinkSys, so the two of them know how to send messages to each other. If you want to exchange messages with your wife, you can do that directly with something like 192.168.1.12. But it won't contact your neighbor, who maybe also has a laptop with 192.168.1.12.
 
-The key is for the LinkSys IP to make use of the one IP assigned to it. Your IP uses the 192.168.1.12, but uses the IP assigned to the device. When your laptop sends a message to a remote machine, such as the machine at 176.32.103.205, (Amazon.com), there's another substitution of your origin. The LinkSys substitutes it's own, single IP, provided by its own keeper. 
+The key is for the LinkSys IP to make use of the one IP assigned to it. Your IP uses the 192.168.1.12, but uses the IP assigned to the device. When your laptop sends a message to a remote machine, such as the machine at 176.32.103.205, there's another substitution of your origin. The LinkSys substitutes its own, single IP, provided by its own keeper. The LinkSys gets one for IP itself, and provides as many for the local hosts as it wants. 
 
 
 #### DNS: How do we use names instead of IP's?
