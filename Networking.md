@@ -65,13 +65,17 @@ The interesting thing is that this is always a limited time. The IP is not given
 
 #### How do We Get Unique IPs?
 
-You'll notice that your IP is very often something like 192.168.1.12. It's different from every other host in your home, and usually but it may be the same as your neighbor. How did that happen? We used to supply limitless IPs to computers because worldwide we theoretical limit of around 4 billion of them. That turned out to be no where close to meeting demands. Originally there would a fixed IP range, as from 131.120.17.0-131.120.17.255. That's about a total of 255 hosts. But of course they can't make it inflate to be 1024 hosts, because the limit of the network originally couldn't be expanded in the same range. Our newly expanded application needs IPs that seem to start in the same range. 
+You'll notice that your IP is very often something like 192.168.1.12. That seems to happen often, with 192.168.x.x. It's different from every other host in your home, and usually but it may be the same as your neighbor. How did that happen? 
+
+We used to supply limitless IPs to computers because worldwide we theoretical limit of around 4 billion of them. That turned out to be no where close to meeting demands. Originally there would a fixed IP range, as from 131.120.17.0-131.120.17.255. That's about a total (theoretical) of 255 hosts. But of course they can't make it inflate to be 1024 hosts, because the limit of the network originally couldn't be expanded in the same range. Our newly expanded application needs IPs that seem to start in the same range. 
 
 Instead, your home system uses the single IP your user has given to you. Your LinkSys or equivalent devices contacts the single IP. 
 
 When your game laptop tries to contact your wife's game laptop, the two are on the same networks. They both got the IPs assigned by the same LinkSys, so the two of them know how to send messages to each other. If you want to exchange messages with your wife, you can do that directly with something like 192.168.1.12. But it won't contact your neighbor, who maybe also has a laptop with 192.168.1.12.
 
 The key is for the LinkSys IP to make use of the one IP assigned to it. Your IP uses the 192.168.1.12, but uses the IP assigned to the device. When your laptop sends a message to a remote machine, such as the machine at 176.32.103.205, there's another substitution of your origin. The LinkSys substitutes its own, single IP, provided by its own keeper. The LinkSys gets one for IP itself, and provides as many for the local hosts as it wants. 
+
+The local IP range context differs--192.168.0.0 to an extent. You can read differing views at [https://tools.ietf.org/html/rfc6890](https://tools.ietf.org/html/rfc6890).
 
 
 #### DNS: How do we use names instead of IP's?
