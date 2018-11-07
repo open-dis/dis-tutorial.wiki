@@ -79,10 +79,7 @@ The local IP range context differs--192.168.0.0 to an extent. You can read diffe
 
 #### DNS: How do we use names instead of IP's?
 
-At the above point was get assigned an IP to a unique way. It's not very realistic to type in http://205.155.65.12 instead of http://www.nps.edu, to be real. No one can remember four numbers (plus other data) into turning a web data into a real system, but it feels realistic
-
-You can keep it to use http://205.155.65.12 if you like. In Safari, Firefox, Chrome, and others with IPs you will be told you'll be stalked by criminals. (Not by NPS Academics, though)
-=
+At the above point was get assigned an IP to a unique way. It's not very realistic to type in http://205.155.65.12 instead of http://www.nps.edu, to be real. No one can remember four numbers (plus other data) into turning a web data into a real system, but it feels realistic. For those that like it and are possessing it to use http://205.155.65.12 if you like. In Safari, Firefox, Chrome, and others with IPs you will be told you'll be stalked by criminals. (Not by NPS Academics, though)
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
