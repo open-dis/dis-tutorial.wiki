@@ -92,10 +92,9 @@ Run it on the command line using like this:
 </p>
 
 In this one you will happen to see billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. The [Widows Setup](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) profiles more of your windows laptop.
+You can see the two 
 
-Now we can point a pointer 
-
-You can supply your own configuration file that matches IP devices, such has 192.168.1.12, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. 
+You can supply your own configuration file that matches IP devices, such has 192.168.1.12, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. Something like Firefox in every
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
