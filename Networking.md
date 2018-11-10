@@ -79,9 +79,23 @@ The local IP range context differs--192.168.0.0 to an extent. You can read diffe
 
 #### DNS: How do we use names instead of IP's?
 
-At the above point was get assigned an IP to a unique way. It's not very realistic to type in http://205.155.65.12 instead of http://www.nps.edu to be real. No one can remember four numbers (plus other data) into turning a web data into a real system, but it feels realistic. For those that like it and are possessing it to use http://205.155.65.12 if you like. In Safari, Firefox, Chrome, and others with IPs you will be told you'll be stalked by criminals.  
+At the above point was get assigned an IP to a unique way. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic to see where the IPs really are. No one can remember four numbers (plus other data) into turning a web data into a real system, but we can do a procedure to reveal it.
 
-You can supply your own configuration file that matches IP devices, such has 192.168.1.12, to names, such as "helo1" on the local network. You can configure by typing in "helo1" instead of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on.  
+First of all, you can a utility called nslookup on Windows, Mac, and Linux installs. In some places they have _not_ been installed, and there's some irritating things used tools to install it. Run it on the command line using like this:
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/nslookup.jpg">
+  <br>
+  <a href="">nslookup</a> 
+</p>
+
+
+
+In Safari, Firefox, Chrome, and others with IPs and the HTTP protocols you will be told you'll be stalked by criminals by those that practice it. For example, this uses
+
+
+For those that like it can use http://205.155.65.12. 
+You can supply your own configuration file that matches IP devices, such has 192.168.1.12, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on.  
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
