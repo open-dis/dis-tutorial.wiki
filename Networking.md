@@ -43,7 +43,7 @@ You've probably seen addresses such as 192.168.1.10 in your home. Your daughter'
 
 You can easily discover the IP number assigned to your laptop. On Apple devices you can typically look at System Preferences->Network->WiFi->Advanced->TCP/IP. Windows 10 works in a similar way. 
 
-You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "11000000.10101000.00000001.00001100" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizeable decimal numbers. It turns out that the "11000000.10101000.00000001.00001100" number can be equally well represented as "192.168.1.12". The bottom 8 bits "00001100" are a binary representation of "12", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value. Nor would "205.17.15.280", because anything above 255 doesn't have enough space in 8 bits. (Take your web to [https://www.rapidtables.com/convert/number/decimal-to-binary.html](https://www.rapidtables.com/convert/number/decimal-to-binary.html) if you want to convert yourself in this era.)
+You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "11000000.10101000.00000001.00001100" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizeable decimal numbers. It turns out that the "11000000.10101000.00000001.00001100" number can be equally well represented as "192.168.1.12". The bottom 8 bits "00001100" are a binary representation of "12", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value. Nor would "205.17.15.280", because anything above 255 doesn't have enough space in 8 bits. (Take your web to [https://www.rapidtables.com/convert/number/decimal-to-binary.html](https://www.rapidtables.com/convert/number/decimal-to-binary.html) if you want to convert yourself.)
 
 If we want to address another host we need to specify what the IPs we saw above a host specify. The above example of 192.168.1.12 is one thing we have use if we're trying to access an application at 192.168.1.42. Each is uniquely identified, let's say at 205.155.65.12. (At this time it is the how did that happen? How'd the different Ethernet connections get different numbers?
 
@@ -81,7 +81,9 @@ The local IP range context differs--192.168.0.0 to an extent. You can read diffe
 
 At the above point was get assigned an IP to a unique way. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic to see where the IPs really are. No one can remember four numbers (plus other data) into turning a web data into a real system, but we can do a procedure to reveal it.
 
-First of all, you can a utility called nslookup on Windows, Mac, and Linux installs. In some places they have _not_ been installed, and there's some irritating things used tools to install it. Run it on the command line using like this:
+First of all, you can a utility called nslookup on Windows, Mac, and Linux installs. In some places they have _not_ been installed, and there's some irritating things used tools to install it. You can Mac and Linux using "dig" [DiG Howto](https://www.madboa.com/geek/dig/) if you'd like to use them more. You can install them via Mac [https://brew.sh/](https://brew.sh/), CentOS via yum, and Ubuntu via a [sudo apt-get install dnsutils](https://askubuntu.com/questions/25098/how-do-i-install-dig)
+
+Run it on the command line using like this:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/nslookup.jpg">
@@ -89,14 +91,11 @@ First of all, you can a utility called nslookup on Windows, Mac, and Linux insta
   <a href="">nslookup</a> 
 </p>
 
-In this one you will happen to see billy.nps.edu will happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices.
+In this one you will happen to see billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. The [Widows Setup](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) profiles more of your windows laptop.
 
+Now we can point a pointer 
 
-In Safari, Firefox, Chrome, and others with IPs and the HTTP protocols you will be told you'll be stalked by criminals by those that practice it. For example, this uses
-
-
-For those that like it can use http://205.155.65.12. 
-You can supply your own configuration file that matches IP devices, such has 192.168.1.12, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on.  
+You can supply your own configuration file that matches IP devices, such has 192.168.1.12, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. 
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
@@ -205,7 +204,7 @@ Broadcast was used from early on, but in the mid-90’s a technology called mult
 
 Multicast uses UDP sockets that have been specially configured, and that use a special set of IP numbers. Any IP number in the range 224.0.0.0 to 239.255.255.255 is a “multicast address,” or group number.
 
-Lets pick the multicast number 239.1.2.3, which is within the range mentioned above. We can (with a properly configured UDP socket) have a group of hosts subscribe to this address, while the rest of the hosts do not. With broadcast, every host on the network would be subscribed to messages sent to that address. In a network with 100 hosts, we might make only 20 subscribe to the address 239.1.2.3 for messages.
+Let's pick the multicast number 239.1.2.3, which is within the range mentioned above. We can (with a properly configured UDP socket) have a group of hosts subscribe to this address, while the rest of the hosts do not. With broadcast, every host on the network would be subscribed to messages sent to that address. In a network with 100 hosts, we might make only 20 subscribe to the address 239.1.2.3 for messages.
 
 In our simulation application we may want to send out updates for the position of ships to other ships, and tanks to other tanks. We can set up ship applications to be subscribed to the multicast ship addres, 239.1.2.3. Any message sent to that address will be handled by hosts that have chosen to be subscribed. Likewide the tank appliations at the multicast address 239.1.2.4 will receive messages sent for tanks. The administrative application which wants to receive both tank and ship messages can subscribe to both 239.1.2.3 and 239.1.2.4.
 
