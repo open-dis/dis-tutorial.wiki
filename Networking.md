@@ -89,6 +89,7 @@ First of all, you can a utility called nslookup on Windows, Mac, and Linux insta
   <a href="">nslookup</a> 
 </p>
 
+In this one you will happen to see billy.nps.edu will happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices.
 
 
 In Safari, Firefox, Chrome, and others with IPs and the HTTP protocols you will be told you'll be stalked by criminals by those that practice it. For example, this uses
