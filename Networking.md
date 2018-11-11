@@ -81,9 +81,11 @@ The local IP range context differs--192.168.0.0 to an extent. You can read diffe
 
 At the above point was get assigned an IP to a unique way. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic to see where the IPs really are. No one can remember four numbers (plus other data) into turning a web data into a real system, but we can do a procedure to reveal it.
 
-First of all, you can a utility called nslookup on Windows, Mac, and Linux installs. In some places they have _not_ been installed, and there's some irritating things used tools to install it. You can Mac and Linux using "dig" [DiG Howto](https://www.madboa.com/geek/dig/) if you'd like to use them more. You can install them via Mac [https://brew.sh/](https://brew.sh/), CentOS via yum, and Ubuntu via a [sudo apt-get install dnsutils](https://askubuntu.com/questions/25098/how-do-i-install-dig)
+First of all, you can a utility called nslookup on Windows, Mac, and Linux installs. In some places they have _not_ been installed in pro Windows. Otherwise its and installed problem, and it's somewhat deep to find the solution.
 
-Run it on the command line using like this:
+You can Mac and Linux using "dig" [DiG Howto](https://www.madboa.com/geek/dig/) if you'd like to use them more to use that the nslookup utility. You can install them via Mac [https://brew.sh/](https://brew.sh/), CentOS via yum, and Ubuntu via a [sudo apt-get install dnsutils](https://askubuntu.com/questions/25098/how-do-i-install-dig)
+
+Run it on the nslookup command line using like this:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/nslookup.jpg">
@@ -92,9 +94,13 @@ Run it on the command line using like this:
 </p>
 
 In this one you will happen to see billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. The [Widows Setup](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) profiles more of your windows laptop.
-You can see the two 
 
-You can supply your own configuration file that matches IP devices, such has 192.168.1.12, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. Something like Firefox in every
+The dig utility is that running in Mac and Unix like the following:
+
+You can supply your own configuration file that matches IP devices, such has 192,168., to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. 
+
+Now you can add an add a way to attribute a name to a number. We can 
+
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
