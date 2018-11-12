@@ -98,14 +98,14 @@ In this one you will happen to see billy.nps.edu will also happen to see www.nps
 The dig utility is that running in Mac and Unix like the following:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/dig.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DigStig.jpg">
   <br>
-  <a href="">dig</a> 
+  <a href="">DiG</a> 
 </p>
 
-You can supply your own configuration file that matches IP devices, such has 192,168., to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. 
+You can supply your own configuration file that matches IP devices, such has 192.168.1.15, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. 
 
-Now you can add an add a way to attribute a name to a number. Remember, we can review an IP layer called 192.168.1.40, with your own real called name of, say, of what the the many machines better.
+Now you can add an add a way to attribute a name to a number. Remember, we can review an IP layer called 192.168.1.40, with your own IP called, which up a name like "tank".
 
 
 #### How to assign services to port numbers?
