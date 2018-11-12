@@ -110,7 +110,7 @@ Now you can add an add a way to attribute a name to a number. Remember, we can r
 We used to do that with single configuration definitions defined at every level, from  individual to every one. One definition on every host receiver has usually called /etc/hosts on the receiver even if receiver was different that the others. It looks like this:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/etcHosts.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/editHosts.jpg">
   <br>
   <a href="">/etc/hosts</a> 
 </p>
