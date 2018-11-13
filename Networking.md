@@ -23,6 +23,7 @@ Almost everything is done over TCP/IP, a framework for communications between de
   <br>
   <a href="">Networks</a> 
 </p>
+
 We send messages from one to other hosts. For example, we could run an application such as Chrome or FireFox to contact a server running http://www.nps.edu, or http://amazon.com. The example of the three computers above could be sitting on one table sitting in a lab, or the applications across the world. That means we need a way to uniquely address a host. And it means it means we should address several completely different applications running multiple applications running within a host. It may be that we have our application, but it also needs a www host and an email servers. We'll discuss how to send messages in that way: an address that describes a unique value for the address at the computer; with what's called a port; and how to translate a unique value to a name, such as "www.nps.edu" or "amazon.com".
 
 ### TCP/IP Addresses
@@ -107,7 +108,7 @@ You can supply your own configuration file that matches IP devices, such has 192
 
 Now you can add an add a way to attribute a name to a number. Remember, we can review an IP layer called 192.168.1.40 with a name we now call "M1A2" or "IronHorse".
 
-We used to do that with single configuration definitions defined at every level, from  individual to every one. One definition on every host receiver has usually called /etc/hosts on the receiver even if receiver was different that the others. It looks like this:
+We used to do that with single configuration definitions defined at every level, from individual to every one. One definition on every host receiver has usually called /etc/hosts on the receiver even if receiver was different that the others. It looks like this:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/editHosts.jpg">
@@ -115,6 +116,7 @@ We used to do that with single configuration definitions defined at every level,
   <a href="">/etc/hosts</a> 
 </p>
 
+The 
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
