@@ -125,7 +125,7 @@ That's called Domain Name Service (DNS).
 You've got a DNS installed on a local machine. The DNS machine may appear in the background when it is also handing out IPs to those with that are not assigned to them. It looks like the below, so simplify:
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/simplifedDNS.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DNSSimple.jpg">
   <br>
   <a href="">Simple DNS</a> 
 </p>
