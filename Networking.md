@@ -116,7 +116,11 @@ We used to do that with single configuration definitions defined at every level,
   <a href="">/etc/hosts</a> 
 </p>
 
-The 
+The history of the positions is at [wikipedia](https://en.wikipedia.org/wiki/Hosts_(file)) shows the position of various standards, including Microsoft Windows.
+
+This is pretty good, so long since no one makes no one makes a single mistake as millions of names of hosts are configured to the names of IPs as we manually configure names to IPs. We want to create an automated, limited tool that depends on us to depend on amazon.com name depends on an assigned IP of 176.32.103.205.
+
+That's called Domain Name Service (DNS).  
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
