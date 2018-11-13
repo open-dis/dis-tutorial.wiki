@@ -120,7 +120,15 @@ The history of the positions is at [wikipedia](https://en.wikipedia.org/wiki/Hos
 
 This is pretty good, so long since no one makes no one makes a single mistake as millions of names of hosts are configured to the names of IPs as we manually configure names to IPs. We want to create an automated, limited tool that depends on us to depend on amazon.com name depends on an assigned IP of 176.32.103.205.
 
-That's called Domain Name Service (DNS).  
+That's called Domain Name Service (DNS).
+
+You've got a DNS installed on a local machine. The DNS machine may appear in the background when it is also handing out IPs to those with that are not assigned to them. It looks like the below, so simplify:
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/simplifedDNS.jpg">
+  <br>
+  <a href="">Simple DNS</a> 
+</p>
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
