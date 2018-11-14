@@ -122,13 +122,15 @@ This is pretty good, so long since no one makes no one makes a single mistake as
 
 That's called Domain Name Service (DNS).
 
-You've got a DNS installed on a local machine. The DNS machine may appear in the background when it is also handing out IPs to those with that are not assigned to them. It looks like the below, so simplify:
+You've got a DNS is installed  on a machine. The DNS machine may appear in the background when it is also handing out IPs to those with that are not assigned to them. It looks like the below, so simplify:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DNSSimple.jpg">
   <br>
   <a href="">Simple DNS</a> 
 </p>
+
+This is the most simple DNS example. The DNS example is in this case at the very low level, and can issue a IP to a host. This is actually eqivalent 
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
