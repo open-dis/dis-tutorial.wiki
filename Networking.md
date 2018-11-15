@@ -138,6 +138,13 @@ This is the most simple DNS example. The DNS example is in this case at the very
   <a href="">ifconfig</a> 
 </p> 
 
+This is a Mac that can make use of its use of ifconfig; right now, only one wireless config at the listed at 192.168.86.33, and one very interesting script of 127.0.0.1. 
+
+127.0.0.1 is consistently used on every single TCP/IP host. It doesn't need any DNS, because every single host running is required to refer to their own hosts as 127.0.0.1. That allows you need a host to communicate with yourself, and only yourself, by using 127.0.0.1. You can't contact an amazon.com through 127.0.0.1.
+
+The 192.168.86.33 host that lets you contact other machines is your other networks.
+ 
+
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
 #### Socket Pairs
