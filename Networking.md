@@ -130,7 +130,13 @@ You've got a DNS is installed  on a machine. The DNS machine may appear in the b
   <a href="">Simple DNS</a> 
 </p>
 
-This is the most simple DNS example. The DNS example is in this case at the very low level, and can issue a IP to a host. This is actually eqivalent 
+This is the most simple DNS example. The DNS example is in this case at the very low level, and can issue a IP to reach both and wired host host. A more complex is with more both "ghost" with the ifconfig to also see what else is up:
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/ifconfig.jpg">
+  <br>
+  <a href="">ifconfig</a> 
+</p> 
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
