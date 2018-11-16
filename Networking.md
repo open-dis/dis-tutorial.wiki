@@ -138,11 +138,11 @@ This is the most simple DNS example. The DNS example is in this case at the very
   <a href="">ifconfig</a> 
 </p> 
 
-This is a Mac that can make use of its use of ifconfig; right now, only one wireless config at the listed at 192.168.86.33, and one very interesting script of 127.0.0.1. 
+This is a Mac that can make use of its use of ifconfig; right now, only one wireless config at the listed at 192.168.86.33, and one very interesting script of 127.0.0.1. The 127.0.0.1 is consistently used on every single TCP/IP host. It doesn't need any DNS, because every single host running is required to refer to their own hosts as 127.0.0.1. That allows you need a host to communicate with yourself, and only yourself, by using 127.0.0.1. You can't contact an amazon.com through 127.0.0.1.
 
-127.0.0.1 is consistently used on every single TCP/IP host. It doesn't need any DNS, because every single host running is required to refer to their own hosts as 127.0.0.1. That allows you need a host to communicate with yourself, and only yourself, by using 127.0.0.1. You can't contact an amazon.com through 127.0.0.1.
+Right now the aspects scan sensibly can use 192.168.86.33 can be used to reach other machines with a name. Maybe you've named it "airplane15", and it's running as a web browser. At the top level you'll you can directly aim that the browser will process "airplane15" by the local conversion DNS to convert it to an IP.
 
-The 192.168.86.33 host that lets you contact other machines is your other networks.
+This gets broader as you get out of your own network as you're trying to get to amazon.com from inside your own home machine. Recall that you configured with your own, public IP. Your own device connects to the public network; it doesn't depend on 192.169.86.x. Instead the DNS uses it to swap the package we're using it to swap the old destination address with a new one. 
  
 
 #### How to assign services to port numbers?
