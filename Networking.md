@@ -149,7 +149,7 @@ The image is below:
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DNSGlobal.jpg">
   <br>
-  <a href="">DNS Global Representing Amazon</a> 
+  <a href="">DNS Representing Amazon</a> 
 </p> 
 
  
