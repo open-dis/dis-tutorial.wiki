@@ -1,6 +1,6 @@
 ## Introduction
 
-Networking is a typical feature between simulations. Simulation works in many of the same ways as commercial games--both strive to exchange data, and both of them exchange data via networks.  Games are meant to be fun, while simulations seek to train. Ultimately both commercial and simulation applications use networks for the same thing: achieving fast exchange of information. That's the objective of DIS sent over TCP/IP networks.
+Simulation works in many of the same ways as commercial games--both strive to exchange data, and both of them exchange data via networks.  Games are meant to be fun, while simulations seek to train. Ultimately both commercial and simulation applications use networks for the same thing: achieving fast exchange of information. That's the objective of DIS sent over TCP/IP networks.
 
 Transmission Control Protocol/Internet Protocol (TCP/IP), mentioned earlier and discussed in more depth here, is the most common tool to exchange information. Almost all computers have a TCP/IP interface, from desktops to laptops, mobile phones, videos, watches, and home furniture. The military has some other things in addition to TCP/IP, including radio connections such as LINK-11 or LINK-16. The uses of radios are complex in their own part, but we'll ignore them now. A big, complex pile of software, hardware, and custom applications exist in a collection we sometimes call "Gateways". We'll talk more about that later and concentrate on programming in TCP/IP right now.
 
@@ -60,7 +60,7 @@ You've probably done something differently in your own home, or often at work. Y
   <a href="">Devices to Assign IPs</a> 
 </p>
 
-The device starts up, then starts listening at the very low level for how to assign the IP number not held by anyone else. If it's your laptop it may assign 192.168.0.28 to it when it starts. You don't have to assign your own IP at all. In your home, it's done for you.
+The device starts up, then starts listening at the very low level for how to assign the IP number not held by anyone else. If it's your laptop it may assign 192.168.1.28 to it when it starts. You don't have to assign your own IP at all. In your home, it's done for you.
 
 The interesting thing is that this is always a limited time. The IP is not given out not for a lifetime. The wireless home device (a wired Ethernet service works the same way) accepts it, but when it does so it can start offering a limit for how long it will last. If your host does not respond for a long enough time the IP is recycled.
 
@@ -116,7 +116,7 @@ We used to do that with single configuration definitions defined at every level,
   <a href="">/etc/hosts</a> 
 </p>
 
-The history of the positions is at [wikipedia](https://en.wikipedia.org/wiki/Hosts_(file)) shows the position of various standards, including Microsoft Windows.
+The history of the positions is at [wikipedia](https://en.wikipedia.org/wiki/Hosts_(file)) shows the position of various standards, including Microsoft Windows. (In Windows this is often at C:\Windows\System32\drivers\etc\hosts; it Macs is often at /private/etc/hosts; and Unix is usually at /etc/hosts.)
 
 This is pretty good, so long since no one makes no one makes a single mistake as millions of names of hosts are configured to the names of IPs as we manually configure names to IPs. We want to create an automated, limited tool that depends on us to depend on amazon.com name depends on an assigned IP of 176.32.103.205.
 
@@ -130,7 +130,7 @@ You've got a DNS is installed  on a machine. The DNS machine may appear in the b
   <a href="">Simple DNS</a> 
 </p>
 
-This is the most simple DNS example. The DNS example is in this case at the very low level, and can issue a IP to reach both and wired host host. A more complex is with more both "ghost" with the ifconfig to also see what else is up:
+This is the most simple DNS example. The DNS example is in this case at the very low level, and can issue an IP to reach both and wired and Ethernet host. A more complex is with more both "ghost devices" with the ifconfig to also see what else on the current machine is up:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/ifconfig.jpg">
@@ -143,6 +143,15 @@ This is a Mac that can make use of its use of ifconfig; right now, only one wire
 Right now the aspects scan sensibly can use 192.168.86.33 can be used to reach other machines with a name. Maybe you've named it "airplane15", and it's running as a web browser. At the top level you'll you can directly aim that the browser will process "airplane15" by the local conversion DNS to convert it to an IP.
 
 This gets broader as you get out of your own network as you're trying to get to amazon.com from inside your own home machine. Recall that you configured with your own, public IP. Your own device connects to the public network; it doesn't depend on 192.169.86.x. Instead the DNS uses it to swap the package we're using it to swap the old destination address with a new one. 
+
+The image is below:
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DNSGlobal.jpg">
+  <br>
+  <a href="">DNS Global Representing Amazon</a> 
+</p> 
+
  
 
 #### How to assign services to port numbers?
