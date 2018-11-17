@@ -152,6 +152,9 @@ The image is below:
   <a href="">DNS Representing Amazon</a> 
 </p> 
 
+You can imagine other host requests the amazon.com DNS server, and makes use of it. Amazon.com has many offers from other DNS machines; it ships the IPs where the are wanted and they are cached and remained. Amazon can choose to remain on other IPs for some period, for example.
+
+
  
 
 #### How to assign services to port numbers?
