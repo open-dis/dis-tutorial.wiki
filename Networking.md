@@ -152,10 +152,12 @@ The image is below:
   <a href="">DNS Representing Amazon</a> 
 </p> 
 
-You can imagine other host requests the amazon.com DNS server, and makes use of it. Amazon.com has many offers from other DNS machines; it ships the IPs where the are wanted and they are cached and remained. Amazon can choose to remain on other IPs for some period, for example.
+You can imagine other host requests the amazon.com DNS server. Amazon.com has many thousands of other DNS machines and hosts, and ships the IPs where the are wanted and they are cached and remained. Amazon can choose to remain on other IPs for some period, for example; it may last for five minutes or five weeks depending on what the DNS server believes. What's more, they can return results based on East or West coasts to you, which depends on shipping.
+
+The other thing you need to become answered: how are IP names handed out to DNS entries? Do we know how the answer to amazon.com is known to us?
 
 
- 
+The other how Amazon secured amazon  
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
