@@ -156,7 +156,7 @@ You can imagine other host requests the amazon.com DNS server. Amazon.com has ma
 
 The other thing you need to become answered: how are IP names handed out to DNS entries? Recall our IP is limited by a theoretical range of 32 bytes, and we need a limited access to it. That's ICANN.org, more elderly known as iana.org. Recall our IP is limited by a theoretical range of four eight byte characters, and we have limit of them of far less than that. 
 
-At some point we contact the group that owns it. 
+At some point we contact the group that owns it. Your base DNS 
 
 
 #### How to assign services to port numbers?
