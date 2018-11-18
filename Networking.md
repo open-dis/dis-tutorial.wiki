@@ -96,7 +96,7 @@ Run it on the nslookup command line using like this:
 
 In this one you will happen to see billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. The [Widows Setup](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) profiles more of your windows laptop.
 
-The dig utility is that running in Mac and Unix, and occasional Windows like the following:
+The dig utility is that running in Mac and Unix, and occasional Windows, like the following:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DigStig.jpg">
@@ -154,10 +154,10 @@ The image is below:
 
 You can imagine other host requests the amazon.com DNS server. Amazon.com has many thousands of other DNS machines and hosts, and ships the IPs where the are wanted and they are cached and remained. Amazon can choose to remain on other IPs for some period, for example; it may last for five minutes or five weeks depending on what the DNS server believes. What's more, they can return results based on East or West coasts to you, which depends on shipping.
 
-The other thing you need to become answered: how are IP names handed out to DNS entries? Do we know how the answer to amazon.com is known to us?
+The other thing you need to become answered: how are IP names handed out to DNS entries? Recall our IP is limited by a theoretical range of 32 bytes, and we need a limited access to it. That's ICANN.org, more elderly known as iana.org. Recall our IP is limited by a theoretical range of four eight byte characters, and we have limit of them of far less than that. 
 
+At some point we contact the group that owns it. 
 
-The other how Amazon secured amazon  
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
