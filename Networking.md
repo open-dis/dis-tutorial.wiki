@@ -154,9 +154,18 @@ The image is below:
 
 You can imagine other host requests the amazon.com DNS server. [Amazon.com](https://amazon.com) has many thousands of queries from other DNS machines and hosts, from oregonstate.edu, nps.edu, your home release, or iPhone callers. The IPs where the are wanted and they are cached and remained. Amazon can choose to remain off other IPs for some period, for example; it may last for five minutes or five weeks depending on what the DNS server believes. What's more, they can return results based on East or West coasts to you, which depends on shipping.
 
-The other thing you need to become answered: how are IP names handed out to DNS entries? Recall our IP is limited by a theoretical range of 32 bytes, and we need a limited access to it. That's [ICANN.org], more elderly known as iana.org. Recall our IP is limited by a theoretical range of four eight byte characters, and we have limit of them of far less than that. 
+The other thing you need to become answered: how are IP names handed out to DNS entries? Recall our IP is limited by a theoretical range of 32 bytes, and we need a limited access to it. That's [ICANN.org](https://www.icann.org/), more elderly known as iana.org. Recall our IP is limited by a theoretical range of four eight byte characters, and we have limit of them of far less than that. 
 
-At some point we contact the group that owns it. Your base DNS 
+At some point we contact the group that owns it, named for example [http://www.iitsec.org/](http://www.iitsec.org/) or [www.rockstargames.com](https://www.rockstargames.com). It turns can at the when they register the exact is specified, and where the DNS has been demonstrated. 
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/whois.jpg">
+  <br>
+  <a href="">whois</a> 
+</p>  
+
+This can also be
+[https://www.verisign.com/en_US/security-services/public-dns/index.xhtml](https://www.verisign.com/en_US/security-services/public-dns/index.xhtml) has this  right now
 
 
 #### How to assign services to port numbers?
