@@ -164,7 +164,9 @@ At some point we contact the group that owns it, named for example [http://www.i
   <a href="">whois</a> 
 </p>  
 
-This can also be
+This can also be shown the organization to distribute  
+
+
 [https://www.verisign.com/en_US/security-services/public-dns/index.xhtml](https://www.verisign.com/en_US/security-services/public-dns/index.xhtml) has this  right now
 
 
