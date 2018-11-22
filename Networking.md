@@ -130,7 +130,7 @@ You've got a DNS is installed  on a machine. The DNS machine may appear in the b
   <a href="">Simple DNS</a> 
 </p>
 
-This is the most simple DNS example. The DNS example is in this case at the very low level, and can issue an IP to reach both and wired and Ethernet host. A more complex is with more both "ghost devices" with the ifconfig to also see what else on the current machine is up:
+This is the most simple DNS example. The DNS example is in this case at the very low level, and can issue an IP to reach wired, fiber net, and Ethernet host. A more complex is with more both "ghost devices" with the ifconfig to also see what else on the current machine is up:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/ifconfig.jpg">
@@ -154,17 +154,17 @@ The image is below:
 
 You can imagine other host requests the amazon.com DNS server. [Amazon.com](https://amazon.com) has many thousands of queries from other DNS machines and hosts, from oregonstate.edu, nps.edu, your home release, or iPhone callers. The IPs where the are wanted and they are cached and remained. Amazon can choose to remain off other IPs for some period, for example; it may last for five minutes or five weeks depending on what the DNS server believes. What's more, they can return results based on East or West coasts to you, which depends on shipping.
 
-The other thing you need to become answered: how are IP names handed out to DNS entries? Recall our IP is limited by a theoretical range of 32 bytes, and we need a limited access to it. That's [ICANN.org](https://www.icann.org/), more elderly known as iana.org. Recall our IP is limited by a theoretical range of four eight byte characters, and we have limit of them of far less than that. 
+The other thing you need to become answered: how are IP names handed out to DNS entries? Recall our IP is limited by a theoretical range of 32 bits, and we need a limited access to it. (It theoretically also treats IPv6 as well.) 
 
-At some point we contact the group that owns it, named for example [http://www.iitsec.org/](http://www.iitsec.org/) or [www.rockstargames.com](https://www.rockstargames.com). It turns can at the when they register the exact is specified, and where the DNS has been demonstrated. 
+At some point we contact the group that owns it, named for example [www.rockstargames.com](https://www.rockstargames.com) or [http://www.iitsec.org/](http://www.iitsec.org/), can add it to arbitrary searchers liked. It turns can at the when they register the exact is specified.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/whois.jpg">
   <br>
-  <a href="">whois</a> 
+  <a href="">whois.org</a> 
 </p>  
 
-This can also be shown the organization to distribute  
+This can also be shown by the organization to distribute DNS IP names. In this case, the names NS43.WORLDINC.COM and NS44.WORLDINC.COM, the DNS names are are present as well, and the whois list. When they contact iitsec.org c
 
 
 [https://www.verisign.com/en_US/security-services/public-dns/index.xhtml](https://www.verisign.com/en_US/security-services/public-dns/index.xhtml) has this  right now
