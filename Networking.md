@@ -171,7 +171,7 @@ This can also be shown by the organization to distribute DNS IP names. In this c
 Another use of whois in on the Mac.
 
 <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/FullTapedWho.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/FullTapedWhois.jpg">
   <br>
   <a href="">Naval Postgraduate School</a> 
 </p>  
