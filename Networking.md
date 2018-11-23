@@ -94,7 +94,9 @@ Run it on the nslookup command line using like this:
   <a href="">nslookup</a> 
 </p>
 
-In this one you will happen to see billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. The [Widows Setup](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) profiles more of your windows laptop.
+In is this one it will happen to be faulty with a command "** server can't find http://www.nps.edu/: NXDOMAIN". I like to copy-and-paste. It works out for me poorly, and will out for you poorly as well. billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. 
+
+The [Widows Setup](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) profiles if you some setups for windows commands.
 
 The dig utility is that running in Mac and Unix, and occasional Windows, like the following:
 
