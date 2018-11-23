@@ -168,7 +168,7 @@ At some point we contact the group that owns it, named for example [www.rockstar
 
 This can also be shown by the organization to distribute DNS IP names. In this case, the names NS43.WORLDINC.COM and NS44.WORLDINC.COM, the DNS names, are are present as well.  
 
-Another use of whois in on the Mac.
+Another use of whois in on the Mac and most Unixes. (Try that yourself.)
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/FullTapedWhois.jpg">
