@@ -166,7 +166,16 @@ At some point we contact the group that owns it, named for example [www.rockstar
   <a href="">whois.org</a> 
 </p>  
 
-This can also be shown by the organization to distribute DNS IP names. In this case, the names NS43.WORLDINC.COM and NS44.WORLDINC.COM, the DNS names are are present as well, and the whois list. When they contact iitsec.org c
+This can also be shown by the organization to distribute DNS IP names. In this case, the names NS43.WORLDINC.COM and NS44.WORLDINC.COM, the DNS names, are are present as well.  
+
+Another use of whois in on the Mac.
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/FullTapedWho.jpg">
+  <br>
+  <a href="">Naval Postgraduate School</a> 
+</p>  
+
 
 
 [https://www.verisign.com/en_US/security-services/public-dns/index.xhtml](https://www.verisign.com/en_US/security-services/public-dns/index.xhtml) has this  right now
