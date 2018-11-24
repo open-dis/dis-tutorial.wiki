@@ -173,10 +173,10 @@ Another use of whois in on the Mac and most Unixes. (Try that yourself.)
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/FullTapedWhois.jpg">
   <br>
-  <a href="">Naval Postgraduate School</a> 
+  <a>Naval Postgraduate School</a> 
 </p>  
 
-
+These are bottom of the DNS being adveristed as 
 
 [https://www.verisign.com/en_US/security-services/public-dns/index.xhtml](https://www.verisign.com/en_US/security-services/public-dns/index.xhtml) has this  right now
 
