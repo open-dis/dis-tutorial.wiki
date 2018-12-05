@@ -176,10 +176,11 @@ Another use of whois in on the Mac and most Unixes. (Try that yourself.)
   <a>Naval Postgraduate School</a> 
 </p>  
 
-These are bottom of the DNS being adveristed as 
+Notice the public DNS traffic server always is provided to others? You can see this at [https://www.verisign.com/en_US/security-services/public-dns/index.xhtml](https://www.verisign.com/en_US/security-services/public-dns/index.xhtml) has this, as long as is not outdated.
 
-[https://www.verisign.com/en_US/security-services/public-dns/index.xhtml](https://www.verisign.com/en_US/security-services/public-dns/index.xhtml) has this  right now
+The first options are given to it by the early DNS servers running. The
 
+ This where your computer to the local DNS server is running. It has some effort effort to start if up
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
@@ -236,9 +237,9 @@ We also have to worry about latency, the averate time necessary to deliver a PDU
 
 Do we always need a delivery of all PDUs? Not necessarily. Imagine a PDU that describes the locaton of a vehicle. A PDU that determines the location of the vehicle is sent every 1/30th of a second, about the frame rate of a 3D display. What if one of these position updates is dropped? We’d have to wait long enough to discover its loss, then ask the sender to resend it. It would also stop the delivery of the rest of the position updates. That could make the movement of the vehicle worse.
 
-TCP sockets are used in NVEs for several reasons. They can be used to send DIS PDUs, though designers should note the liminations inherent in the TCP sockets. TCP can be used for other reasons as well. A TCP socket can be used to download or transmit large files, such as terrain data or graphical data when the simulation starts. For these reasons and others knowing something about TCP can be useful.
+TCP sockets are used in NVEs for several reasons. They can be used to send DIS PDUs, though designers should note the limitations inherent in the TCP sockets. TCP can be used for other reasons as well. A TCP socket can be used to download or transmit large files, such as terrain data or graphical data when the simulation starts. For these reasons and others knowing something about TCP can be useful.
 
-Rememeber, sometimes libraries that hide Transport Layer API are used, and they make the programmer’s life easier. But the fundamental limitations of using a TCP socket are not changed, and the simulation application designer has to realize this.
+Remember, sometimes libraries that hide Transport Layer API are used, and they make the programmer’s life easier. But the fundamental limitations of using a TCP socket are not changed, and the simulation application designer has to realize this.
 
 #### User Datagram Protocol (UDP)
 
