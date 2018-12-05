@@ -80,7 +80,7 @@ The local IP range context differs--192.168.0.0 to an extent. You can read diffe
 
 #### DNS: How do we use names instead of IP's?
 
-At the above point was get assigned an IP to a unique way. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic to see where the IPs really are. No one can remember four numbers (plus other data) into turning a web data into a real system. 
+At the above point was get assigned an IP to a unique way to. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic to see where the IPs really are. No one can remember four numbers (plus other data) into turning a web data into a real system. 
 
 First of all, you can a utility called nslookup on Windows, Mac, and Linux installs. In some places they have _not_ been installed in "Pro Windows". Otherwise its and installed problem, and it's somewhat deep to find the solution.
 
