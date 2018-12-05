@@ -194,7 +194,7 @@ There is no seven starts to the beginner these days. It's a few thousand limits 
 
 
 
-These have names registered with names given to you handed IANA at least two DNS servers. These have to define correct issues like what DNS for things are for that once were .edu, .com, and .org a few years earlier. The "edu" DNS gave you "nps,edu" and the DNS entry, the "org" would have the "movesinstitite.org" entry org served up from ".org",  The They're at [https://www.internic.net/domain/named.root](https://www.internic.net/domain/named.root)
+These have names registered with names given to you handed IANA at least two DNS servers. These have to define correct issues like what DNS for things are for that once were .edu, .com, and .org a few years earlier. The "edu" DNS gave you "nps,edu" and the DNS entry, the "org" would have the "movesinstitite.org" entry org served up from ".org",  The They're at [https://www.internic.net/domain/named/root](https://www.internic.net/domain/named.root)
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/UnsupectedNames.jpg">
