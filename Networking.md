@@ -180,7 +180,7 @@ Notice the public DNS traffic server always is provided to others? You can see t
 
 The first options are given to it by the your early DNS servers running. The
 
-This where your computer to the local DNS server is running. It has some effort effort to start if up; you can start a DNS server with thirteen "root name servers" in them. [https://en.wikipedia.org/wiki/Root_name_server](https://en.wikipedia.org/wiki/Root_name_server) is the [https://www.iana.org/domains/root/servers](https://www.iana.org/domains/root/servers). These are below:
+This where your computer to the local DNS server is running. It has some effort to start if up; you can start a DNS server with thirteen "root name servers" in them. [https://en.wikipedia.org/wiki/Root_name_server](https://en.wikipedia.org/wiki/Root_name_server) is the [https://www.iana.org/domains/root/servers](https://www.iana.org/domains/root/servers). These are below:
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/RootServers.jpg">
@@ -188,7 +188,7 @@ This where your computer to the local DNS server is running. It has some effort 
   <a>Root Servers</a> 
 </p> 
 
-These have names registered with names given to you handed IANA at least two DNS servers. These have to define correct issues like what DNS for things like .edu, .com, and .org a few years earlier. The "edu" gave you "nps,edu" and the DNS entry.
+These have names registered with names given to you handed IANA at least two DNS servers. These have to define correct issues like what DNS for things are for .edu, .com, and .org a few years earlier. The "edu" gave you "nps,edu" and the DNS entry. They're at [https://www.internic.net/domain/named.root](https://www.internic.net/domain/named.root)
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/UnsupectedNames.jpg">
@@ -196,7 +196,7 @@ These have names registered with names given to you handed IANA at least two DNS
   <a>Unsuspected To-Level Names that Work Out</a> 
 </p> 
 
-You can see the
+You can see the https://www.iana.org/domains/root/db  
 
 
 #### How to assign services to port numbers?
