@@ -188,7 +188,16 @@ This where your computer to the local DNS server is running. It has some effort 
   <a>Root Servers</a> 
 </p> 
 
-These have names registered with names given to you handed IANA at least two DNS servers.  
+These have names registered with names given to you handed IANA at least two DNS servers. These have to define correct issues like what DNS for things like .edu, .com, and .org a few years earlier. The "edu" gave you "nps,edu" and the DNS entry.
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/UnsupectedNames.jpg">
+  <br>
+  <a>Unsuspected To-Level Names that Work Out</a> 
+</p> 
+
+You can see the
+
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
