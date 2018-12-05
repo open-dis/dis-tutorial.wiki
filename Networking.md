@@ -178,9 +178,17 @@ Another use of whois in on the Mac and most Unixes. (Try that yourself.)
 
 Notice the public DNS traffic server always is provided to others? You can see this at [https://www.verisign.com/en_US/security-services/public-dns/index.xhtml](https://www.verisign.com/en_US/security-services/public-dns/index.xhtml) has this, as long as is not outdated.
 
-The first options are given to it by the early DNS servers running. The
+The first options are given to it by the your early DNS servers running. The
 
- This where your computer to the local DNS server is running. It has some effort effort to start if up
+This where your computer to the local DNS server is running. It has some effort effort to start if up; you can start a DNS server with thirteen "root name servers" in them. [https://en.wikipedia.org/wiki/Root_name_server](https://en.wikipedia.org/wiki/Root_name_server) is the [https://www.iana.org/domains/root/servers](https://www.iana.org/domains/root/servers). These are below:
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/RootServers.jpg">
+  <br>
+  <a>Root Servers</a> 
+</p> 
+
+These have names registered with names given to you handed IANA at least two DNS servers.  
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
