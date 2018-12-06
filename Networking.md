@@ -188,7 +188,11 @@ This where your computer to the local DNS server is running. It has some effort 
   <a>Root Servers</a> 
 </p> 
 
-Once upon a time there was a limit to .com., .edu., .gov., .mil., .net., and .org. in the US. Sort of. Those had a those had an absolute domain name for looking up DNS results. It only does not work for putting in a DNS limit for matching looking up DNS entries. See [http://www.dns-sd.org/trailingdotsindomainnames.html](http://www.dns-sd.org/trailingdotsindomainnames.html).
+There are more actually kept than single ones than that, scattered around the US and the world. 
+
+Once upon a time there was a limit to .com., .edu., .gov., .mil., .net., and .org. in the US. Sort of. Those had a those had an absolute domain name to begin looking up DNS results, but a limited results. The real names had seven ending names, starting with things like nps.edu, mit.edu, and stanford.edu, or nintendo.com, epicgames.com, and idsoftware.com. The thirteen DNS names returned things like the owners of the companies, and at least more importantly the location of at least two DNS for every single name. 
+
+It only does not work for putting in a DNS limit for matching looking up DNS entries. See [http://www.dns-sd.org/trailingdotsindomainnames.html](http://www.dns-sd.org/trailingdotsindomainnames.html).
 
 There is no seven starts to the beginner these days. It's a few thousand limits that are out there beyond seven if applied to the 
 
