@@ -108,7 +108,7 @@ The dig utility is that running in Mac and Unix, and occasional Windows, like th
 
 You can supply your own configuration file that matches IP devices, such has 192.168.1.15, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. 
 
-Now you can add an add a way to attribute a name to a number. Remember, we can review an IP layer called 192.168.1.40 with a name we now call "M1A2" or "IronHorse".
+Now you can add an add a way to attribute a name to a number. Remember, we can review an IP layer called 192.168.1.40 with a name we now call "M1A2" or "IronHorse". It will naturally split either "M1A2" or "IronHorse" to 192.168.1.40 or 192.168.1.50.
 
 We used to do that with single configuration definitions defined at every level, from individual to every one. One definition on every host receiver has usually called /etc/hosts on the receiver even if receiver was different that the others. It looks like this:
 
