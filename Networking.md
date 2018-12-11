@@ -148,7 +148,7 @@ The 127.0.0.1 is consistently used on every single TCP/IP host. It doesn't need 
 
 Right now the aspects scan sensibly can use 192.168.86.33 can be used to reach other machines with a name. Maybe you've named it "airplane15", and it's running as a web browser. At the top level you'll you can directly aim that the browser will process "airplane15" by the local conversion DNS to convert it to an IP. Recall, you can can also have different networks as the if shows the different ifconfig results.
 
-This gets broader as you get out of your own network. We're trying to get get, say, amazon.com from inside your own home machine. Recall that you were trying to get all configured names to our own, public IP. Your own device connects to the public network; it doesn't depend on 192.169.86.x. Instead the DNS uses it to swap the package we're using it to swap the old destination address with a new one. 
+This gets broader as you get out of your own network. We're trying to get get, say, amazon.com from inside your own home machine. Recall that you were trying to get all configured names to our own, public IP. Your own device connects to the public network; it doesn't depend on 192.169.86.x. We don't initially set or even know what amazon.com is. Instead the DNS uses it to swap the old destination address with a new one. 
 
 The image is below:
 
@@ -158,7 +158,9 @@ The image is below:
   <a href="">DNS Representing Amazon</a> 
 </p> 
 
-You can imagine other host requests the amazon.com DNS server. [Amazon.com](https://amazon.com) has many thousands of queries from other DNS machines and hosts, from oregonstate.edu, nps.edu, your home release, or iPhone callers. The IPs where the are wanted and they are cached and remained. Amazon can choose to remain off other IPs for some period, for example; it may last for five minutes or five weeks depending on what the DNS server believes. What's more, they can return results based on East or West coasts to you, which depends on shipping.
+You can imagine other host requests the amazon.com DNS server. [Amazon.com](https://amazon.com) has many thousands of queries from other DNS machines and hosts, from oregonstate.edu, nps.edu, or your home release. We send the amazon.com DNS request; they'll send back the IP. 
+
+Our local DNS can keep the correct IP for a while. The IPs where the are wanted and they are cached and remained. Amazon can choose to remain off other IPs for some period, for example; it may last for five minutes or five weeks depending on what the DNS server believes. What's more, they can return results based on East or West coasts to you, which depends on shipping.
 
 The other thing you need to become answered: how are IP names handed out to DNS entries? Recall our IP is limited by a theoretical range of 32 bits, and we need a limited access to it. (It theoretically also treats IPv6 as well.) 
 
