@@ -200,9 +200,7 @@ Once upon a time there was a limit to .com., .edu., .gov., .mil., .net., and .or
 
 It only does not work for putting in a DNS limit for matching looking up DNS entries. See [http://www.dns-sd.org/trailingdotsindomainnames.html](http://www.dns-sd.org/trailingdotsindomainnames.html).
 
-There is no seven starts to the beginner these days. It's a few thousand limits that are out there beyond seven if applied to the 
-
-
+There is no seven starts to the beginner these days. It's a few thousand limits that are out there beyond seven if applied to the early staged.
 
 These have names registered with names given to you handed IANA at least two DNS servers. These have to define correct issues like what DNS for things are for that once were .edu, .com, and .org a few years earlier. The "edu" DNS gave you "nps,edu" and the DNS entry, the "org" would have the "movesinstitite.org" entry org served up from ".org",  The They're at [https://www.internic.net/domain/named/root](https://www.internic.net/domain/named.root)
 
@@ -214,6 +212,13 @@ These have names registered with names given to you handed IANA at least two DNS
 
 You can see the https://www.iana.org/domains/root/db  
 
+We can see the final feature of DNS:
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/LayerDNS.jpg">
+  <br>
+  <a>How Layer DNS Work</a> 
+</p> 
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
