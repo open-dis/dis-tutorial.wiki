@@ -220,6 +220,8 @@ We can see the final feature of DNS:
   <a>How Layer DNS Work</a> 
 </p> 
 
+At last, we know how it works. A new DNS starts up, and it installs the thirteen DNS with the from the root standards. Your own DNS knows a little about names and IPs now--not all the data in them, but how to reach all data if they need it. They know nothing about www.nps.edu or www.marines.mil or .pub, but if they want to get 
+
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
 #### Socket Pairs
