@@ -220,7 +220,11 @@ We can see the final feature of DNS:
   <a>How Layer DNS Work</a> 
 </p> 
 
-At last, we know how it works. A new DNS starts up, and it installs the thirteen DNS with the from the root standards. Your own DNS knows a little about names and IPs now--not all the data in them, but how to reach all data if they need it. They know nothing about www.nps.edu or www.marines.mil or .pub, but if they want to get 
+At last, we know how it works. A new DNS starts up, and it installs the thirteen DNS with the from the root standards. Your own DNS knows a little about names and IPs now--not all the data in them, but how to reach all data if they need it. They know nothing about www.nps.edu or www.marines.mil, but if they want to get it, load the thirteen standards from . As soon as you load www.marines.mil you can get the .mil DNS sever--there are (theoretical) marines.mil, army.mil, and af.mil out there. Your new DNS can connect to the marines.mil DNS, and you find out what the www.marines.mil IP. If you ping it you can pass in the www.marines.mil and get back 104.70.217.137. 
+
+The DNS place a limited time on the IPs and names, and the differences can change. They may place coverages based on how fast the DNS loads the IP; for example; or they think Marine recruits might be in Alaska, the single IP of the servers in Florida, and that could be a good practical change to another WWW site with a different DNS result. 
+
+There's a lot of complexity of DNS. I've always had to provide answers because nobody likes my primitive answers.
 
 #### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
