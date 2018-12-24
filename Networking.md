@@ -76,7 +76,7 @@ When your game laptop tries to contact your wife's game laptop, the two are on t
 
 The key is for the LinkSys IP to make use of the one IP assigned to it. Your IP uses the 192.168.1.12, but uses the IP assigned to the device. When your laptop sends a message to a remote machine, such as the machine at 205.155.65.12, there's another substitution of your origin. The LinkSys substitutes its own, single IP, provided by its own keeper. The LinkSys gets one for IP itself, and provides as many for the local hosts as it wants. Of course you may have individual machines with multiple Ethernet devices as well; there could be a servers that run across four separate cables with different IPs, for example.  
 
-The local IP range context differs--192.168.0.0 to an extent. You can read differing views at [https://tools.ietf.org/html/rfc6890](https://tools.ietf.org/html/rfc6890), if you want more precise  descriptions of 192.168.0.0, 10.0.0.0, and other IPs.
+The local IP range context differs--192.168.0.0 to an extent. You can read differing views at [https://tools.ietf.org/html/rfc6890](https://tools.ietf.org/html/rfc6890), if you want more precise  descriptions of 192.168.0.0, 10.0.0.0, and other IPs. As a good procedure, don't. (https://www.lifewire.com/private-ip-address-range-818387)
 
 #### DNS: How do we use names instead of IP's?
 
