@@ -222,7 +222,9 @@ We can see the final feature of DNS:
 
 At last, we know how it works. A new DNS starts up, and it installs the thirteen DNS with the from the root standards. Your own DNS knows a little about names and IPs now--not all the data in them, but how to reach all data if they need it. They know nothing about www.nps.edu or www.marines.mil, but if they want to get it, load the thirteen standards from . As soon as you load www.marines.mil you can get the .mil DNS sever--there are (theoretical) marines.mil, army.mil, and af.mil out there. Your new DNS can connect to the marines.mil DNS, and you find out what the www.marines.mil IP. If you ping it you can pass in the www.marines.mil and get back 104.70.217.137. 
 
-The DNS place a limited time on the IPs and names, and the differences can change. They may place coverages based on how fast the DNS loads the IP; for example; or they think Marine recruits might be in Alaska, the single IP of the servers in Florida, and that could be a good practical change to another WWW site with a different DNS result. 
+The DNS place a limited time on the IPs and names, and the differences can change. They may place coverages based on how fast the DNS loads the IP; for example; or they think Marine recruits might be in Alaska, the single IP of the servers in Florida, and that could be a good practical change to another WWW site with a different DNS result in Alaska.
+
+In other nations there are different groups that use other nations to be issued IPs. The US got a lot of IPv4s and the others got IPv6's. The site shows https://www.iana.org/numbers is a good example for RIPE NCC (Europe), LACNIC (South America), AFRINIC (Africa), and APNIC (Australia, New Zealand, China). Although China runs its own DNS site with its own data. (https://public-dns.info/nameserver/cn.html)
 
 There's a lot of complexity of DNS. I've always had to provide answers because nobody likes my primitive answers.
 
@@ -340,6 +342,15 @@ In our simulation application we may want to send out updates for the position o
 Multicast is even more powerful because it is not limited to the local network. Broadcast required all the hosts to be on a single, local network. Multicat can, if configured correctly, include more than one network. For simulations, multicast networking can be used in a network that ranges across continents.
 
 Multicast is the preferred solution over broadcast. Both broadcast and multicast are usually the preferred solutions over using single host addresses.
+
+#### Ports
+
+What if you want to run multiple more than one service on a single host? We see this a lot, for example with a single host that keeps a web site, a DIS service, a DNS service, FTP, SSH, and a Database. It's not enough to only separate based on IPs. We use what are called "ports" which give a single place for things to attach. 
+
+There are actually at least two stacks of ports, from zero to 65535, are in use. One stack for TCP sockets, and another stack for UDP. TCP and UDP sockets won't interfere with each other. These are completely different sockets.
+
+ 
+
 
 #### Web-Based technology
 
