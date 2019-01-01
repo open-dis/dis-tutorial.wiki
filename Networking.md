@@ -228,7 +228,6 @@ In other nations there are different groups that use other nations to be issued 
 
 There's a lot of complexity of DNS. I've always had to provide answers because nobody likes my primitive answers.
 
-#### How to assign services to port numbers?
 #### UDP and TCP ports are not in the same meaning
 #### Socket Pairs
 #### Wireshark
@@ -349,7 +348,22 @@ What if you want to run multiple more than one service on a single host? We see 
 
 There are actually at least two stacks of ports, from zero to 65535, are in use. One stack for TCP sockets, and another stack for UDP. TCP and UDP sockets won't interfere with each other. These are completely different sockets.
 
- 
+The ports are specific to TCP and UDP, as said. There's lists for popular ports; 443 for encrypted connections to your web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera. You can get a list with "netstat -an". (This has a greater than tcp and udp only, and there are of other things after that.)
+
+
+
+ <p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-capture.jpg">
+  <br>
+  <a>netstat -an UDP Capture</a> 
+</p> 
+
+
+  
+The specifics of stacks are placed in /etc/group, among other places. Among Unix it
+
+netstat -an
+
 
 
 #### Web-Based technology
