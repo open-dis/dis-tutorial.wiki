@@ -348,10 +348,15 @@ What if you want to run multiple more than one service on a single host? We see 
 
 There are actually at least two stacks of ports, from zero to 65535, are in use. One stack for TCP sockets, and another stack for UDP. TCP and UDP sockets won't interfere with each other. These are completely different sockets.
 
-The ports are specific to TCP and UDP, as said. There's lists for popular ports; 443 for encrypted connections to your web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera. You can get a list with "netstat -an". (This has a greater than tcp and udp only.)
+The ports are specific to TCP and UDP, as said, and a few other other things. There are big lists are at [https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml(https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml). Many of them are actually for encrypted html ports.
 
+There's lists for popular ports; 443 for encrypted connections to your web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera, for example. An example can look like this:
 
+[http://www.httpvshttps.com](http://www.httpvshttps.com/)
 
+You can get a list with "netstat -an". 
+
+You can get a picture of what 
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-tcp.jpg">
   <br>
