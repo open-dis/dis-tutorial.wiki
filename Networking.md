@@ -350,13 +350,28 @@ There are actually at least two stacks of ports, from zero to 65535, are in use.
 
 The ports are specific to TCP and UDP, as said, and a few other other things. There are big lists are at [https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml(https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml). Many of them are actually for encrypted html ports.
 
-There's lists for popular ports; 443 for encrypted connections to your web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera, for example. An example can look like this:
+There's lists for popular ports; 443 for encrypted connections to your web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera, for example, and port 80 for unencrypted. An example can look like this:
 
 [http://www.httpvshttps.com](http://www.httpvshttps.com/)
 
-You can get a list with "netstat -an". 
+Look up the number via nslookup www.httpvshttps.com. The IP may change from day to day.
 
-You can get a picture of what 
+ <p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps.jpg">
+  <br>
+  <a>Lookup the IP for the Protocol</a> 
+</p> 
+
+You can get a picture of what ports the ports are using:
+
+ <p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps_whatIsActive.jpg">
+  <br>
+  <a>Lookup the IP</a> 
+</p> 
+
+You can getting ports with by first clicking the httpVsHttps.com, clicking on the http or https order, then in a rapid test using "netstat -an" in a terminal.
+
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-tcp.jpg">
   <br>
