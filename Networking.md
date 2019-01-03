@@ -377,8 +377,23 @@ You can getting ports with by first clicking the httpVsHttps.com, clicking on th
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps-cases.jpg">
   <br>
-  <a>Lookup the IP</a> 
+  <a>Lookup Tables</a> 
 </p> 
+
+This shows the reality of ports on tcp. "grep" is a system which will print <i>only</i> the lines that contain the content. "netstat -an | grep 45.33.7.16 will expose us lot less of data. (If you want a <i>lot<i> of that can be tried with netstat -an nps.navy.mil.) By typing quick on the and getting netstat going quickly we got back five sockets to ourselves. The top one above is 192.168.86.33.56913 to 45.33.7.16.80.
+
+Notice something? 45.33.7.16.80 is mostly ending with .80, and 80 is the http port of web servers. It's what users will try to connect to. The user will use ports of their own, such as 192.168.86.33.56913. What's .56913? That's a port picked randomly by the TCP/IP. The others are 192.168.86.33.56912, 192.168.86.33.56911, 192.168.86.33.56907, and 192.168.86.33.56906.
+
+(There was one number that used "192.168.86.33.56907 45.33.7.16.443". Hold on a minute.)
+
+These are four tcp sockets that using a tcp socket in http (port 80) to send test results back and forth. As soon as the sockets are empty, they'll shut down. Four sockets are about the limit in supplying users.
+
+The "192.168.86.33.56907 45.33.7.16.443"
+
+ 
+
+
+Those are who the tcp works on one side. We can also see how tcp works on two sides by seeing how they work on the same side. I worked to put together a https://www.mamp.info/en/ if you like; it runs on Apache web sockets, WordPress that does applications easily, and MySql database. These are a bit different because they're running on the same machine, but it shows the same results.
 
 
  <p align="center">
