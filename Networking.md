@@ -344,17 +344,17 @@ Multicast is the preferred solution over broadcast. Both broadcast and multicast
 
 #### Ports
 
-What if you want to run multiple more than one service on a single host? We see this a lot, for example with a single host that keeps a web site, a DIS service, a DNS service, FTP, SSH, and a Database. It's not enough to only separate based on IPs. We use what are called "ports" which give a single place for things to attach. 
+What if you want to run multiple more than one service on a single host? We see this a lot, for example with a single host that keeps a web site, a DIS service, a DNS service, FTP, SSH, and a Database. It's not enough to only separate based on IPs. We use what are called "ports" which give a single place for things to attach.
 
 There are actually at least two stacks of ports, from zero to 65535, are in use. One stack for TCP sockets, and another stack for UDP. TCP and UDP sockets won't interfere with each other. These are completely different sockets.
 
-The ports are specific to TCP and UDP, as said, and a few other other things. There are big lists are at [https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml). Many of them are actually for encrypted html ports.
+The ports are specific to TCP and UDP, as said, and a few other other things. There are big lists are at [https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml). 
 
-There's lists for popular ports; 443 for encrypted connections to your web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera, for example, and port 80 for unencrypted communication. An example can look like this as a good way to test what's going on. We'll examine the 80 protocol. 
+There's lists for popular ports; 443 for encrypted connections to your web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera, for example, and port 80 for unencrypted communication. An example can look like this as a good way to test what's going on. In fact, web servers don't have to rely on ports 80 and 443; we'll see later that they can relay or any ports, including 8888 and 8889. But those who are not active developers usually actively stop them.
 
 [http://www.httpvshttps.com](http://www.httpvshttps.com/)
 
-The http is a tcp protocol, not a udp protocol. That means in this case where we httpVsHttps.com will only be examining tcp protocols, and 80 protocols. How frequently each protocol will access depends on what programmers think.
+The http is a tcp protocol, not a udp protocol. That means in this case where we httpVsHttps.com will only be examining tcp protocols, and 80 protocols. 
 
 Look up the number via nslookup www.httpvshttps.com. The IP may change from day to day, so look it up.
 
@@ -366,14 +366,20 @@ Look up the number via nslookup www.httpvshttps.com. The IP may change from day 
 
 You can get a picture of what ports being are using. on httpVsHttps.com, then quickly switch to the lookup value. 
 
-
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps_whatIsActive.jpg">
   <br>
   <a>Lookup the IP</a> 
 </p> 
 
-You can getting ports with by first clicking the httpVsHttps.com, clicking on the http or https order, then in a rapid test using "netstat -an" in a terminal. This reqi
+You can getting ports with by first clicking the httpVsHttps.com, clicking on the http order, then in a rapid test using "netstat -an" in a terminal. As it's running, it rapidly generating several tcp sockets.
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps-cases.jpg">
+  <br>
+  <a>Lookup the IP</a> 
+</p> 
+
 
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-tcp.jpg">
