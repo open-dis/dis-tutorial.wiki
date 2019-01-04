@@ -372,7 +372,9 @@ You can get a picture of what ports being are using. on httpVsHttps.com, then qu
   <a>Lookup the IP</a> 
 </p> 
 
-You can getting ports with by first clicking the httpVsHttps.com, clicking on the http order, then in a rapid test using "netstat -an" in a terminal. As it's running, it rapidly generating several tcp sockets.
+You can getting ports with by first clicking the httpVsHttps.com, clicking on the http order, then in a rapid test using "netstat -an" in a terminal. (netstat is in Windows and Unix as well.) 
+
+As it's running, it rapidly generating several tcp sockets.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps-cases.jpg">
@@ -380,7 +382,7 @@ You can getting ports with by first clicking the httpVsHttps.com, clicking on th
   <a>Lookup Tables</a> 
 </p> 
 
-This shows the reality of ports on tcp. "grep" is a system which will print <i>only</i> the lines that contain the content. "netstat -an | grep 45.33.7.16 will expose us lot less of data. (If you want a <i>lot<i> of that can be tried with netstat -an nps.navy.mil.) By typing quick on the and getting netstat going quickly we got back five sockets to ourselves. The top one above is 192.168.86.33.56913 to 45.33.7.16.80.
+This shows the reality of ports on tcp. "grep" is a system which will print <i>only</i> the lines that contain the content. "netstat -an | grep 45.33.7.16" will expose us lot less of data. (If you want a <i>lot<i> of that can be tried with netstat -an nps.navy.mil.) By typing quick on the and getting netstat going quickly we got back five sockets to ourselves. The top one above is 192.168.86.33.56913 to 45.33.7.16.80.
 
 Notice something? 45.33.7.16.80 is mostly ending with .80, and 80 is the http port of web servers. It's what users will try to connect to. The user will use ports of their own, such as 192.168.86.33.56913. What's .56913? That's a port picked randomly by the TCP/IP. The others are 192.168.86.33.56912, 192.168.86.33.56911, 192.168.86.33.56907, and 192.168.86.33.56906.
 
