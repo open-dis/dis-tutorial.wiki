@@ -397,12 +397,27 @@ The "192.168.86.33.56907 45.33.7.16.443"
 
 Those are who the tcp works on one side. We can also see how tcp works on two sides by seeing how they work on the same side. I worked to put together a https://www.mamp.info/en/ if you like; it runs on Apache web sockets, WordPress that does applications easily, and MySql database. These are a bit different because they're running on the same machine, but it shows the same results.
 
-
  <p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-tcp.jpg">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wordPress_local_netstat.jpg">
   <br>
   <a>netstat -an TCP Capture</a> 
 </p> 
+ 
+It's using IPv6, but it's typical of IPv4. It's a local machine and the Apache can run or the port of 8888, not 80 or 443. It's an easy development process. By putting the web server on board lets you look at the both the client and server side.
+
+See here: 
+
+`tcp46      0      0  *.8888                 *.*                    LISTEN`
+
+It's the Apache, listening for both the connection in both the IPv4 and IPv6. Other machines are listening at ports 80 and 443. But we're listening here at 8888.
+
+The top level is 
+
+`tcp6       0      0  ::1.8888               ::1.60347              ESTABLISHED`
+`tcp6       0      0  ::1.60347              ::1.8888               ESTABLISHED`
+
+The 
+
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-udp.jpg">
