@@ -414,6 +414,7 @@ It's the Apache, listening for both the connection in both the IPv4 and IPv6. Ot
 The top level is 
 
 `tcp6       0      0  ::1.8888               ::1.60347              ESTABLISHED`
+
 `tcp6       0      0  ::1.60347              ::1.8888               ESTABLISHED`
 
 The 
