@@ -278,7 +278,7 @@ TCP sockets have other features as well. TCP sockets can automatically lower or 
 
 Notice the “one recipient per TCP socket” restriction. If we have 10 participants in a NVE, and we want all nine other participants to receive a PDU, we have to send the messsage nine times across nine TCP sockets. If we have 100 simulation participants we’d need to send the same PDU 99 times.
 
-We also have to worry about latency, the averate time necessary to deliver a PDU from one host to another. What happens if the network somehow has a problem delivering a PDU when the network drops a packet? The TCP socket has to discover the loss of the packet after waiting long enough, and then resend it to make up for its loss. Remember TCP sockets also promise in-order delivery and reliable delivery. This means PDUs sent after the one that was lost cannot be delivered, either. The delivery of PDUs will simply stop until the lost PDU problem is fixed.
+We also have to worry about latency, the average time necessary to deliver a PDU from one host to another. What happens if the network somehow has a problem delivering a PDU when the network drops a packet? The TCP socket has to discover the loss of the packet after waiting long enough, and then resend it to make up for its loss. Remember TCP sockets also promise in-order delivery and reliable delivery. This means PDUs sent after the one that was lost cannot be delivered, either. The delivery of PDUs will simply stop until the lost PDU problem is fixed.
 
 Do we always need a delivery of all PDUs? Not necessarily. Imagine a PDU that describes the locaton of a vehicle. A PDU that determines the location of the vehicle is sent every 1/30th of a second, about the frame rate of a 3D display. What if one of these position updates is dropped? We’d have to wait long enough to discover its loss, then ask the sender to resend it. It would also stop the delivery of the rest of the position updates. That could make the movement of the vehicle worse.
 
@@ -344,19 +344,19 @@ Multicast is the preferred solution over broadcast. Both broadcast and multicast
 
 #### Ports
 
-What if you want to run multiple more than one service on a single host? We see this a lot, for example with a single host that keeps a web site, a DIS service, a DNS service, FTP, SSH, and a Database. It's not enough to only separate based on IPs. We use what are called "ports" which give a single place for things to attach.
+What if you want to run multiple more than one service, such as http or www, on a single host? We see this a lot, for example with a single host that keeps a DIS service, a DNS service, FTP, SSH, and a database. It's not enough to only separate based on IPs. We use what are called "ports" which give a single place for things to attach.
 
-There are actually at least two stacks of ports, from zero to 65535, are in use. One stack for TCP sockets, and another stack for UDP. TCP and UDP sockets won't interfere with each other. These are completely different sockets.
+There are actually at least two stacks of ports, from zero to 65535, are in use. One stack for TCP sockets, and another stack for UDP. TCP and UDP sockets won't interfere with each other. These are different sockets. When we attach to a socket port, they are different; www.nps.edu running the web site can also be running a database with different ports.
 
-The ports are specific to TCP and UDP, as said, and a few other other things. There are big lists are at [https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml). 
+The ports are specific to TCP and UDP, as said. There are big lists are at [https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml), or in the unoffical wikipedia of [https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers).
 
-There's lists for popular ports; 443 for encrypted connections to your web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera, for example, and port 80 for unencrypted communication. An example can look like this as a good way to test what's going on. In fact, web servers don't have to rely on ports 80 and 443; we'll see later that they can relay or any ports, including 8888 and 8889. But those who are not active developers usually actively stop them.
+There's lists for popular ports; 443 for encrypted connections to your encrypted web servers, such as the Firefox, Chrome, Safari, Internet Explorer, or Opera, for example, and port 80 for unencrypted communication. An example can look like this as a good way to test what's using a single port of what's going on. In fact, web servers don't have to rely on ports 80 and 443; we'll see later that they can relay or any ports, including 8888 and 8889 using other ports.
 
 [http://www.httpvshttps.com](http://www.httpvshttps.com/)
 
-The http is a tcp protocol, not a udp protocol. That means in this case where we httpVsHttps.com will only be examining tcp protocols, and 80 protocols. 
+The http is a tcp protocol, not a udp protocol. That means in this case where we httpVsHttps.com will only be examining tcp protocols, and mostly 80 ports. 
 
-Look up the number via nslookup www.httpvshttps.com. The IP may change from day to day, so look it up.
+Look up the number via nslookup www.httpvshttps.com. (nslookup works on Windows 10 as well as Mac and Unix.) The IP may change from day to day, so look it up rather than relying on older DNS name lookups.
 
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps.jpg">
@@ -364,7 +364,7 @@ Look up the number via nslookup www.httpvshttps.com. The IP may change from day 
   <a>Lookup the IP for the Protocol</a> 
 </p> 
 
-You can get a picture of what ports being are using. on httpVsHttps.com, then quickly switch to the lookup value. 
+What we want to do now is use the socket tests on 
 
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps_whatIsActive.jpg">
@@ -372,7 +372,7 @@ You can get a picture of what ports being are using. on httpVsHttps.com, then qu
   <a>Lookup the IP</a> 
 </p> 
 
-You can getting ports with by first clicking the httpVsHttps.com, clicking on the http order, then in a rapid test using "netstat -an" in a terminal. (netstat is in Windows and Unix as well.) 
+You can getting ports with by first clicking the httpVsHttps.com, clicking on the http order, then in a rapid test using "netstat -an" in a terminal. (netstat is in Windows and Unix as well.) We'll see a rapid for the most part a list of your own machine's connection to httpVsHttps.com.
 
 As it's running, it rapidly generating several tcp sockets.
 
@@ -388,10 +388,11 @@ Notice something? 45.33.7.16.80 is ending with .80, and 80 is the http port of w
 
 (There was one number that used "192.168.86.33.56907 45.33.7.16.443". Hold on a minute.)
 
-These are four tcp sockets that using a tcp socket in http (port 80) to send test results back and forth. As soon as the sockets are empty, they'll shut down. Four sockets are about the limit in supplying users.
+These are four tcp sockets that using a tcp socket in http (port 80) to send test results back and forth. As soon as the sockets are empty, they'll be marked as some other way than "ESTABLISHED", usually eliminated. Four sockets are about the limit in supplying users in the official HTTP limits.
 
-The "192.168.86.33.56907 45.33.7.16.443"
+The "192.168.86.33.56906 45.33.7.16.80" is important, because it's how the http vs https are exchanged. The many unique copies between 45.33.7.16.80 is always there. When they're combined with 192.168.86.33.56906 (in this case) to make it all unique.
 
+The "192.168.86.33.56907 45.33.7.16.443" show using the https secure sockets for a longer time. This is used to keep your Firefox, Chrome, Safari, and so on to rapidly attaching to the server is good, faster . There will be about 5-10 minutes for this to have been eliminated.
  
 
 
