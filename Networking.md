@@ -402,7 +402,7 @@ These are who the tcp works on one side. We can also see how tcp works on two si
   <a>netstat -an TCP Capture</a> 
 </p> 
  
-It's using IPv6, but it's typical of IPv4. It's a local machine and the Apache can run or the port of 8888, not 80 or 443. It's an easy development process. By putting the web server on board lets you look at the both the client and server side.
+It's using IPv6, but it's typical of IPv4. It's a local machine and the Apache can run on the ports of 8888, 80 or 443. They chose to run on ports 8888. It's an easy development process. By putting the web server on board lets you look at the both the client and server side.
 
 See here: 
 
@@ -425,7 +425,13 @@ The applications--the connection from your machine to the server and your server
   <a>netstat -an Capture on a local machine</a> 
 </p> 
 
-The udp protocol works in a similar way.
+The server side is getting TIME_WAIT as the server shuts off the protocol. If you're really interested you can read [https://en.wikipedia.org/wiki/Transmission_Control_Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol).
+
+The udp protocol works in a similar way. We usually send DIS in udp format. See [https://en.wikipedia.org/wiki/User_Datagram_Protocol](https://en.wikipedia.org/wiki/User_Datagram_Protocol). 
+
+#### Wireshark
+
+Wireshark is an interesting way to capture DIS, as well as nearly every other way to get methods for popular protocols. It's a free download from [https://www.wireshark.org/](https://www.wireshark.org/). It runs on Windows, Apple, and Unix. You can
 
 
 #### Web-Based technology
