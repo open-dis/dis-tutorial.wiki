@@ -364,7 +364,7 @@ Look up the number via nslookup www.httpvshttps.com. (nslookup works on Windows 
   <a>Lookup the IP for the Protocol</a> 
 </p> 
 
-What we want to do now is use the socket tests on 
+What we want to do now is use the socket tests on the http and https process. This uses the tcp protocol when you click on the http or https underlined items. Stick with http.
 
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/httpVsHttps_whatIsActive.jpg">
@@ -384,19 +384,17 @@ As it's running, it rapidly generating several tcp sockets.
 
 This shows the reality of ports on tcp. The "grep" is a system which will print <i>only</i> the lines that contain the content. "netstat -an | grep 45.33.7.16" will expose us lot less of data compared to `netstat -an nps.edu.` (If you want a <i>lot</i> of that can be tried with netstat -an nps.navy.mil.) By typing quick on the and getting netstat going quickly we got back five sockets to ourselves. The top one above is 192.168.86.33.56913 to 45.33.7.16.80.
 
-Notice something? 45.33.7.16.80 is ending with .80, and 80 is the http port of web servers. It's what users will try to connect to. The user will use ports of their own, such as 192.168.86.33.56913. What's .56913? That's a port picked randomly by the TCP/IP. The others are 192.168.86.33.56912, 192.168.86.33.56911, 192.168.86.33.56907, and 192.168.86.33.56906.
+Notice something? 45.33.7.16.80 is ending with .80, and 80 is the http port of web servers. It's what users will try to connect to. The user will use ports of their own, such as 192.168.86.33.56913. What's .56913? That's a port picked randomly by the TCP/IP to connnect my machine, at 192.168.86.33. The others are 192.168.86.33.56912, 192.168.86.33.56911, 192.168.86.33.56907, and 192.168.86.33.56906.
 
 (There was one number that used "192.168.86.33.56907 45.33.7.16.443". Hold on a minute.)
 
-These are four tcp sockets that using a tcp socket in http (port 80) to send test results back and forth. As soon as the sockets are empty, they'll be marked as some other way than "ESTABLISHED", usually eliminated. Four sockets are about the limit in supplying users in the official HTTP limits.
+These are four tcp sockets that using a tcp socket in http (port 80) to send test results back and forth however the . As soon as the sockets are empty, they'll be marked as some other way than "ESTABLISHED", usually eliminated. Four sockets are about the limit in supplying users in the official HTTP limits.
 
 The "192.168.86.33.56906 45.33.7.16.80" is important, because it's how the http vs https are exchanged. The many unique copies between 45.33.7.16.80 is always there. When they're combined with 192.168.86.33.56906 (in this case) to make it all unique.
 
-The "192.168.86.33.56907 45.33.7.16.443" show using the https secure sockets for a longer time. This is used to keep your Firefox, Chrome, Safari, and so on to rapidly attaching to the server is good, faster . There will be about 5-10 minutes for this to have been eliminated.
- 
+The "192.168.86.33.56907 45.33.7.16.443" show using the https secure sockets for a longer time. This is used to keep your Firefox, Chrome, Safari, and so on to rapidly attaching to the server is good, and faster, and often used in accordance with http standards. There will be about 5-10 minutes for this to have been eliminated.
 
-
-Those are who the tcp works on one side. We can also see how tcp works on two sides by seeing how they work on the same side. I worked to put together a https://www.mamp.info/en/ if you like; it runs on Apache web sockets, WordPress that does applications easily, and MySql database. These are a bit different because they're running on the same machine, but it shows the same results.
+These are who the tcp works on one side. We can also see how tcp works on two sides by seeing how they work on the same side. I worked to put together a https://www.mamp.info/en/ if you like; it runs on Apache web sockets, WordPress that does applications easily, and MySql database. These are a bit different because they're running on the same machine, but it shows the same results. 
 
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wordPress_local_netstat.jpg">
@@ -418,21 +416,16 @@ The top level is
 
 `tcp6       0      0  ::1.60347              ::1.8888               ESTABLISHED`
 
-The 
+The applications--the connection from your machine to the server and your server back to the your machine. You'll see them drop with certain errors as well.
 
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-udp.jpg">
   <br>
-  <a>netstat -an UDP Capture</a> 
+  <a>netstat -an Capture on a local machine</a> 
 </p> 
 
-
-  
-The specifics of stacks are placed in /etc/group, among other places. Among Unix it
-
-netstat -an
-
+The udp protocol works in a similar way.
 
 
 #### Web-Based technology
