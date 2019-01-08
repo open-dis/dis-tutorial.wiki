@@ -394,7 +394,7 @@ The "192.168.86.33.56906 45.33.7.16.80" is important, because it's how the http 
 
 The "192.168.86.33.56907 45.33.7.16.443" show using the https secure sockets for a longer time. This is used to keep your Firefox, Chrome, Safari, and so on to rapidly attaching to the server is good, and faster, and often used in accordance with http standards. There will be about 5-10 minutes for this to have been eliminated.
 
-These are who the tcp works on one side. We can also see how tcp works on two sides by seeing how they work on the same side. I worked to put together a https://www.mamp.info/en/ if you like; it runs on Apache web sockets, WordPress that does applications easily, and MySql database. These are a bit different because they're running on the same machine, but it shows the same results. 
+These are who the tcp works on one side. We can also see how tcp works on two sides by seeing how they work on the same side. I put together a https://www.mamp.info/en/ if you like; it runs on Apache web sockets at 8888, WordPress that does applications easily, and a MySql database, by default at 8889. These are a bit different because they're running on the same machine, but it shows the same results. 
 
  <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wordPress_local_netstat.jpg">
