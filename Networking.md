@@ -418,20 +418,39 @@ The top level is
 
 The applications--the connection from your machine to the server and your server back to the your machine. You'll see them drop with certain errors as well.
 
-
-<p align="center">
-  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-udp.jpg">
-  <br>
-  <a>netstat -an Capture on a local machine</a> 
-</p> 
-
 The server side is getting TIME_WAIT as the server shuts off the protocol. If you're really interested you can read [https://en.wikipedia.org/wiki/Transmission_Control_Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol).
 
 The udp protocol works in a similar way. We usually send DIS in udp format. See [https://en.wikipedia.org/wiki/User_Datagram_Protocol](https://en.wikipedia.org/wiki/User_Datagram_Protocol). 
 
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/netstat-an-udp.jpg">
+  <br>
+  <a>netstat -an UDP Capture on a local machine</a> 
+</p> 
+
 #### Wireshark
 
-Wireshark is an interesting way to capture DIS, as well as nearly every other way to get methods for popular protocols. It's a free download from [https://www.wireshark.org/](https://www.wireshark.org/). It runs on Windows, Apple, and Unix. You can
+Wireshark is an interesting way to capture nearly every popular protocol, including DIS. It runs on Windows, Apple, and Unix. It's a free download from [https://www.wireshark.org/](https://www.wireshark.org/). 
+
+The installation is pretty direct from the start. On the Mac, click on the direct buttons. It will be installed in /Applications/Wireshark. 
+
+When started Wireshark is started it will pick which of several channels to pick. Here it's Wi-Fi (en0), several things like en1-en4, and loopback (lo0). The WiFi (en0) is what is currently active; if I were trying to use the MAMP stream to capture what's used for your own Web and MySql servers, isolated from other things.
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wireshark_starting.jpg">
+  <br>
+  <a>Wireshark Capture of NPS</a> 
+</p> 
+
+You can click the blue shark while it's active. I picked the WiFi, and collected a few minutes of data. That's good advice. You can actively choose to gather several hundred GB if you forget about it.
+
+The below includes the nps.edu, at 205.155.65.12, and my own home machine, nominally at 192.168.86.4.
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wireshark_nps_capture.jpg">
+  <br>
+  <a>Wireshark Capture of NPS</a> 
+</p> 
 
 
 #### Web-Based technology
