@@ -434,8 +434,6 @@ Wireshark is an interesting way to capture nearly every popular protocol, includ
 
 The installation is pretty direct from the start. On the Mac, click on the direct buttons, downloaded in a standard way. It will be installed in /Applications/Wireshark. 
 
-wireshark_installation
-
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wireshark_installation.jpg">
   <br>
@@ -460,6 +458,13 @@ The below includes the nps.edu, at 205.155.65.12, and my own home machine, nomin
   <a>Wireshark Capture of NPS</a> 
 </p> 
 
+You can analyze individual protocols as you like, such as http and DIS. In the case of DIS, you can, if they're on the "right" channel, be displayed. DIS is enabled by Wireshark->Analyze->Enabled Protocols. Scroll down to DIS, Distributed Interactive Simulation. It's already active for certain ports.
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wireshark_enabled_protocols.jpg">
+  <br>
+  <a>Wireshark Decoding of DIS</a> 
+</p> 
 
 #### Web-Based technology
 
