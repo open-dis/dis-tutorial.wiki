@@ -430,11 +430,19 @@ The udp protocol works in a similar way. We usually send DIS in udp format. See 
 
 #### Wireshark
 
-Wireshark is an interesting way to capture nearly every popular protocol, including DIS. It runs on Windows, Apple, and Unix. It's a free download from [https://www.wireshark.org/](https://www.wireshark.org/). 
+Wireshark is an interesting way to capture nearly every popular protocol, including DIS. It runs on Windows, Apple, and Unix. It's a free download from [https://www.wireshark.org/](https://www.wireshark.org/). BTW, wireshark dot com seems to be present as well, not related anywhere to wireshark.org.
 
-The installation is pretty direct from the start. On the Mac, click on the direct buttons. It will be installed in /Applications/Wireshark. 
+The installation is pretty direct from the start. On the Mac, click on the direct buttons, downloaded in a standard way. It will be installed in /Applications/Wireshark. 
 
-When started Wireshark is started it will pick which of several channels to pick. Here it's Wi-Fi (en0), several things like en1-en4, and loopback (lo0). The WiFi (en0) is what is currently active; if I were trying to use the MAMP stream to capture what's used for your own Web and MySql servers, isolated from other things.
+wireshark_installation
+
+<p align="center">
+  <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wireshark_installation.jpg">
+  <br>
+  <a>Wireshark Installation</a> 
+</p>
+
+When started Wireshark is started you will pick which of several channels. You can pick one of several; in my case it's Wi-Fi (en0), several like en1-en4 Ethernet accounts, and loopback (lo0). The WiFi (called from my machine en0) is what is currently active. You can tell by the frequent bumps in the line. I also happened to have loopback running MAMP, which includes a web server, WordPress, and a MySql server. MAMP kept the web server running at 8888, and the MySql at 8889. They can't be heard outside the machine, other than your own Wireshark on your on own machine. That's handy for your own development.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/wireshark_starting.jpg">
