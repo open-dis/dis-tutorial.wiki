@@ -24,13 +24,13 @@ Almost everything is done over TCP/IP, a framework for communications between de
   <a href="">Networks</a> 
 </p>
 
-We send messages from one to other hosts. For example, we could run an application such as Chrome or FireFox to contact a server running http://www.nps.edu, or http://amazon.com. The example of the three computers above could be sitting on one table sitting in a lab, or the applications across the world. That means we need a way to uniquely address a host. And it means it means we should address several completely different applications running multiple applications running within a host. It may be that we have our application, but it also needs a www host and an email servers. We'll discuss how to send messages in that way: an address that describes a unique value for the address at the computer; with what's called a port; and how to translate a unique value to a name, such as "www.nps.edu" or "amazon.com".
+We send messages from one to other hosts. For example, we could run an application such as Chrome or FireFox to contact a server running on http://www.nps.edu, or http://amazon.com. The example of the three computers above could be sitting on one table sitting in a lab, or the applications across the world. That means we need a way to uniquely address a host. And it means it means we should address several completely different applications running multiple applications running within a host. It may be that we have our application, but it also needs a www host and an email servers. We'll discuss how to send messages in that way: an address that describes a unique value for the address at the computer; with what's called a port; and how to translate a unique value to a name, such as "www.nps.edu" or "amazon.com".
 
 ### TCP/IP Addresses
 
 Each host in a TCP/IP network needs an address at which it can be uniquely addressed. I'll drastically simplify the discussion; things have become complex in the last 30 years as computers have become cheap and numerous. 
 
-TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes seems to have over 4 billion slots initially, but it's not true even up to that level. The TCP/IP version 4 seemed huge when it was adopted back in 1983, when there where _hundreds_ of computers in the network to be differentiated among. It seemed to be silly-large in 1983, but it's not so with PCs, workstations, phone devices, commercial applications, and more. The IPv6 version uses a 128 byte version, but most all applications are made to (somewhat) use IPv4. 
+TCP/IP (version 4) has a 32 bit, 4 byte long address. Four bytes seems to have over 4 billion slots initially, but it's not true even up to that level. The TCP/IP version 4 seemed huge when it was adopted back in 1983, when there where _hundreds_ of computers in the network to be differentiated among. It seemed to be silly-large in 1983, but it's not so with PCs, workstations, phone devices, commercial applications, and more. The IPv6 version uses a 128 byte version, and is still being deployed, but most all applications are made to (somewhat) use IPv4. 
 
 You can think of the Ethernet computers above to have TCP/IP uniquely assigned to it. 
 
@@ -40,11 +40,11 @@ You can think of the Ethernet computers above to have TCP/IP uniquely assigned t
   <a href="">Networks</a> 
 </p>
 
-You've probably seen addresses such as 192.168.1.10 in your home. Your daughter's laptop will have an address such as "192.168.1.2" while yours will be "192.168.1.5" and the printer "192.168.1.7". You should view a group of computers working together as a network controlled by a single person. You "control" the 192.168.1 group of IPs and what machine is given what number, the first three bytes of the four bytes of the total IP number. The assumption is that you've been assigned the group of the last byte 192.168.1.0-255. (With some exceptions.)
+You've probably seen addresses such as 192.168.1.10 in your home. Your daughter's laptop will have an address such as 192.168.1.2 while yours will be 192.168.1.5 and the printer 192.168.1.7. You should view a group of computers working together as a network controlled by a single person. You "control" the 192.168.1 group of IPs and what machine is given what number, the first three bytes of the four bytes of the total IP number. The assumption is that you've been assigned the group of the last byte 192.168.1.0-255. (With some exceptions.)
 
 You can easily discover the IP number assigned to your laptop. On Apple devices you can typically look at System Preferences->Network->WiFi->Advanced->TCP/IP. Windows 10 works in a similar way. 
 
-You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "11000000.10101000.00000001.00001100" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizable decimal numbers. It turns out that the "11000000.10101000.00000001.00001100" number can be equally well represented as "192.168.1.12". The bottom 8 bits "00001100" are a binary representation of "12", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value. Nor would "205.17.15.280", because anything above 255 doesn't have enough space in 8 bits. (Take your web to [https://www.rapidtables.com/convert/number/decimal-to-binary.html](https://www.rapidtables.com/convert/number/decimal-to-binary.html) if you want to convert yourself.)
+You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "11000000.10101000.00000001.00001100" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizable decimal numbers. It turns out that the "11000000.10101000.00000001.00001100" number can be equally well represented as "192.168.1.12". The bottom 8 bits "00001100" are a binary representation of "12", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value. Nor would "205.17.15.280", because anything above 255 doesn't have enough space to take only 8 bits. (Take your web to [https://www.rapidtables.com/convert/number/decimal-to-binary.html](https://www.rapidtables.com/convert/number/decimal-to-binary.html) if you want to convert yourself.)
 
 If we want to address another host we need to specify what the IPs we saw above a host specify. The above example of 192.168.1.12 is one thing we have use if we're trying to access an application at 192.168.1.42. Each is uniquely identified, let's say at 205.155.65.12. (At this time it is the how did that happen? How'd the different Ethernet connections get different numbers?
 
@@ -52,7 +52,7 @@ It depends.
 
 It's possible to go to every machine, bring it up, type an IP number such as 192.1.1.23, which is known by you to be different from other hosts. It's possible. It's valuable in a few instances.
 
-You've probably done something differently in your own home, or often at work. You've probably had a wireless base device, just as that below.
+You've probably done something differently in your own home, or often at work. You've probably had a wireless base device, just as that below. The same applies to groups of Ethernet.
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/WirelessEthernet.jpg">
@@ -80,7 +80,7 @@ The local IP range context differs--192.168.0.0 to an extent. You can read diffe
 
 #### DNS: How do we use names instead of IP's?
 
-At the above point was get assigned an IP to a unique way to. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic to see where the IPs really are. No one can remember four numbers (plus other data) into turning a web data into a real system. 
+At the above point was get assigned an IP to a unique way to things. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic way to see where the IPs really are for you at home. No one can remember four numbers (plus other data) into turning a web data into a real system. 
 
 First of all, you can a utility called nslookup on Windows, Mac, and Linux installs. In some places they have _not_ been installed in "Pro Windows". Otherwise its and installed problem, and it's somewhat deep to find the solution.
 
@@ -94,7 +94,7 @@ Run it on the nslookup command line using like this:
   <a href="">nslookup</a> 
 </p>
 
-In is this one it will happen to be faulty with a command "** server can't find http://www.nps.edu/: NXDOMAIN". I like to copy-and-paste. It works out for me poorly, and will out for you poorly as well. billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. 
+In is this one it will happen to be faulty with a command "** server can't find http://www.nps.edu/: NXDOMAIN". I like to copy-and-paste. It works out for me poorly, and will out for you poorly as well, because I included "http://" as an inclusion to the nslookup. Stick strait to the IP. billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. 
 
 The [Widows Setup](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) profiles if you some setups for windows commands.
 
@@ -120,7 +120,7 @@ We used to do that with single configuration definitions defined at every level,
 
 The history of the positions is at [wikipedia](https://en.wikipedia.org/wiki/Hosts_(file)) shows the position of various standards, including Microsoft Windows. (In Windows this is often at C:\Windows\System32\drivers\etc\hosts; it Macs is often at /private/etc/hosts; and Unix is usually at /etc/hosts.)
 
-This is pretty good, so long since no one makes no one makes a single mistake as millions of names of hosts are configured to the names of IPs as we manually configure names to IPs. We want to create an automated, limited tool that depends on us to depend on amazon.com name depends on an assigned IP of 176.32.103.205.
+This is pretty good, so long since no one makes no one makes a single mistake as millions of names of hosts are configured to the names of IPs as we manually configure names to IPs. Typing hundreds of millions of names and numbers into every machine is not very practical. We want to create an automated, limited tool that depends on themselves rather than ourselves.  We can depend on amazon.com name on an assigned IP of 176.32.103.205; they're ultimately responsible for what's right, not ourselves.
 
 That's called Domain Name Service (DNS).
 
