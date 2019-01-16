@@ -21,7 +21,7 @@ Almost everything is done over TCP/IP, a framework for communications between de
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/HostIllutration.jpg">
   <br>
-  <a href="">Networks</a> 
+  <a>Networks</a> 
 </p>
 
 We send messages from one to other hosts. For example, we could run an application such as Chrome or FireFox to contact a server running on http://www.nps.edu, or http://amazon.com. The example of the three computers above could be sitting on one table sitting in a lab, or the applications across the world. That means we need a way to uniquely address a host. And it means it means we should address several completely different applications running multiple applications running within a host. It may be that we have our application, but it also needs a www host and an email servers. We'll discuss how to send messages in that way: an address that describes a unique value for the address at the computer; with what's called a port; and how to translate a unique value to a name, such as "www.nps.edu" or "amazon.com".
@@ -37,7 +37,7 @@ You can think of the Ethernet computers above to have TCP/IP uniquely assigned t
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/IPNumberAssigment.jpg">
   <br>
-  <a href="">Networks</a> 
+  <a>Networks</a> 
 </p>
 
 You've probably seen addresses such as 192.168.1.10 in your home. Your daughter's laptop will have an address such as 192.168.1.2 while yours will be 192.168.1.5 and the printer 192.168.1.7. You should view a group of computers working together as a network controlled by a single person. You "control" the 192.168.1 group of IPs and what machine is given what number, the first three bytes of the four bytes of the total IP number. The assumption is that you've been assigned the group of the last byte 192.168.1.0-255. (With some exceptions.)
@@ -57,7 +57,7 @@ You've probably done something differently in your own home, or often at work. Y
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/WirelessEthernet.jpg">
   <br>
-  <a href="">Devices to Assign IPs</a> 
+  <a>Devices to Assign IPs</a> 
 </p>
 
 The device starts up, then starts listening at the very low level for how to assign the IP number not held by anyone else. If it's your laptop it may assign 192.168.1.28 to it when it starts. You don't have to assign your own IP at all. In your home, it's done for you.
@@ -80,7 +80,7 @@ The local IP range context differs--192.168.0.0 to an extent. You can read diffe
 
 #### DNS: How do we use names instead of IP's?
 
-At the above point was get assigned an IP to a unique way to things. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic way to see where the IPs really are for you at home. No one can remember four numbers (plus other data) into turning a web data into a real system. 
+At the above point was get assigned an IP to a unique way to things. It's not very realistic to train users to type in http://205.155.65.12 instead of http://www.nps.edu, but it's also realistic way to see where the IPs really are for you at home. No one can remember four numbers (plus other data) into turning a web data into a realistic system, or any simulation system that uses only IPs instead of names.
 
 First of all, you can a utility called nslookup on Windows, Mac, and Linux installs. In some places they have _not_ been installed in "Pro Windows". Otherwise its and installed problem, and it's somewhat deep to find the solution.
 
@@ -91,7 +91,7 @@ Run it on the nslookup command line using like this:
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/nslookup.jpg">
   <br>
-  <a href="">nslookup</a> 
+  <a>nslookup</a> 
 </p>
 
 In is this one it will happen to be faulty with a command "** server can't find http://www.nps.edu/: NXDOMAIN". I like to copy-and-paste. It works out for me poorly, and will out for you poorly as well, because I included "http://" as an inclusion to the nslookup. Stick strait to the IP. billy.nps.edu will also happen to see www.nps.edu, both names resolving to the same 205.155.65.12 IP devices. 
@@ -103,7 +103,7 @@ The dig utility is that running in Mac and Unix, and occasional Windows, like th
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DigStig.jpg">
   <br>
-  <a href="">DiG</a> 
+  <a>DiG</a> 
 </p>
 
 You can supply your own configuration file that matches IP devices, such has 192.168.1.15, to names, such as "helo1" on the local network. You can configure by typing in "helo1" of 192.168.1.12, "helo2" to contact 192.168.1.13 in the same configuration, and so on. 
@@ -115,7 +115,7 @@ We used to do that with single configuration definitions defined at every level,
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/editHosts.jpg">
   <br>
-  <a href="">/etc/hosts</a> 
+  <a>/etc/hosts</a> 
 </p>
 
 The history of the positions is at [wikipedia](https://en.wikipedia.org/wiki/Hosts_(file)) shows the position of various standards, including Microsoft Windows. (In Windows this is often at C:\Windows\System32\drivers\etc\hosts; it Macs is often at /private/etc/hosts; and Unix is usually at /etc/hosts.)
@@ -129,7 +129,7 @@ You've got a DNS is installed  on a machine. The DNS machine may appear in the b
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DNSSimple.jpg">
   <br>
-  <a href="">Simple DNS</a> 
+  <a>Simple DNS</a> 
 </p>
 
 This is the most simple DNS example. The DNS example is in this case at the very low level, and can issue an IP to reach wired, fiber net, and Ethernet host on your own network.  You have to point your DNS example, not have your /etc/host each change on every host. 
@@ -139,7 +139,7 @@ A more complex is with more both "DNS devices" with the ifconfig to also see wha
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/ifconfig.jpg">
   <br>
-  <a href="">ifconfig</a> 
+  <a>ifconfig</a> 
 </p> 
 
 This is a Mac that can make use of its use of ifconfig; right now, only one wireless config at the listed at 192.168.86.33, and one very interesting script of 127.0.0.1. 
@@ -155,7 +155,7 @@ The image is below:
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/DNSGlobal.jpg">
   <br>
-  <a href="">DNS Representing Amazon</a> 
+  <a>DNS Representing Amazon</a> 
 </p> 
 
 You can imagine other host requests the amazon.com DNS server. [Amazon.com](https://amazon.com) has many thousands of queries from other DNS machines and hosts, from oregonstate.edu, nps.edu, or your home release. We send the amazon.com DNS request; they'll send back the IP. 
@@ -169,7 +169,7 @@ At some point we contact the group that owns it, named for example [www.rockstar
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/whois.jpg">
   <br>
-  <a href="">whois.org</a> 
+  <a>whois.org</a> 
 </p>  
 
 This can also be shown by the organization to distribute DNS IP names. In this case, the names NS43.WORLDINC.COM and NS44.WORLDINC.COM, the DNS names, are are present as well.  
@@ -239,7 +239,7 @@ The illustration below shows the essentials of a four-layer interpretation of th
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/networking.jpg">
   <br>
-  <a href="">TCP/IP Protocol</a> 
+  <a>TCP/IP Protocol</a> 
 </p>
 
 The top layer, the Application Layer, is written by the code simulation programmers. Each language includes both code for sending and receiving DIS messages and the simulation program itself. You can place TCP or UDP sockets in your code, and you can arrange to have your software send and receive data. The Java, C++, C, Objective-C, and so on languages have different APIs. Also, the same language can have different APIs on different operating systems. The Microsoft API for your programs making network calls is not quite the same as the Unix API. It requires a programming labor effort.
@@ -305,7 +305,7 @@ Using broadcast uses conventional UDP sockets, but with a special approach to pi
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/wiki_images/IPDisplay.jpg">
   <br>
-  <a href="">Figure 2: Apple Mac Network Display</a> 
+  <a>Apple Mac Network Display</a> 
 </p>
 
 As you can see, the host has an IP number of 10.0.0.158. There are no other hosts on the network with that IP. When we create a message to send to that host, we set a destination address of 10.0.0.158 in the message. If we want to send to another host, we’d have to send a new message with a different IP, such as 10.0.0.42. (Yes, you can also use a name if you are willing to convert a name to an IP, wich is usually easy to do.) If you wanted to send to 99 hosts you’d have to do this 99 times. But what if you wanted to send only one message, and have that received by everyone on that network that was interested? We can use something called broadcast addressing to do that.
