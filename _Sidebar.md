@@ -5,7 +5,7 @@
    * [Example DIS Applications](https://github.com/open-dis/DISTutorial/wiki/example-dis-applications)
    * [DoD Simulation Protocol Standards](https://github.com/open-dis/DISTutorial/wiki/Department-of-Defense-Simulation-Protocol-Standards)
    * [Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Simulation-Terminology)
-   * [Full Simulation Terminology](https://github.com/open-dis/DISTutorial/wiki/Full-Simulation-Terminology)
+   * [Distributed Information Simulation Documentation Protocols(https://github.com/open-dis/DISTutorial/wiki/Full-Simulation-Terminology)
 * [Networking](https://github.com/open-dis/DISTutorial/wiki/Networking)
 * [DIS PDU Topics](https://github.com/open-dis/DISTutorial/wiki/DIS-pdu-topics)
    * [PDU Headers](https://github.com/open-dis/DISTutorial/wiki/PDU-Headers)
