@@ -46,7 +46,7 @@ You can easily discover the IP number assigned to your laptop. On Apple devices 
 
 You'll recall that TCP/IP IPv4 is four bytes (or 32 bits) long. There are several ways to interpret this. The value "11000000.10101000.00000001.00001100" is a binary, zero or one value that sets every value of an IP. You change this if you like by changing all the zeros and ones too much more memorizable decimal numbers. It turns out that the "11000000.10101000.00000001.00001100" number can be equally well represented as "192.168.1.12". The bottom 8 bits "00001100" are a binary representation of "12", and so on. Remember that with 8 bits turned into decimal values, we can get from 0-255. We can't get a value of "417.287.312.586" in between if we have only 8 bits to represent the value. Nor would "205.17.15.280", because anything above 255 doesn't have enough space to take only 8 bits. (Take your web to [https://www.rapidtables.com/convert/number/decimal-to-binary.html](https://www.rapidtables.com/convert/number/decimal-to-binary.html) if you want to convert yourself.)
 
-If we want to address another host we need to specify what the IPs we saw above a host specify. The above example of 192.168.1.12 is one thing we have use if we're trying to access an application at 192.168.1.42. Each is uniquely identified, let's say at 205.155.65.12. (At this time it is the how did that happen? How'd the different Ethernet connections get different numbers?
+If we want to address another host we need to specify what the IPs we saw above a host specify. The above example of 192.168.1.12 is one thing we have use if we're trying to access an application at 192.168.1.42. Each is uniquely identified, let's say at 205.155.65.12. At this time it is the how did that happen? How'd the different Ethernet connections get different numbers?
 
 It depends.
 
@@ -66,15 +66,15 @@ The interesting thing is that this is always a limited time. The IP is not given
 
 #### How do We Get Unique IPs?
 
-You'll notice that your IP is very often something like 192.168.1.12. That seems to happen often, with 192.168.x.x. It's different from every other host in your home, and usually but it may be the same as your neighbor. How did that happen? 
+You'll notice that your IP is very often something like 192.168.1.12. That seems to happen often, with 192.168.x.x. It's different from every other host in your home, and usually but it may be the same as your neighbor. Sometimes you see 10.x.x.x. How did that happen? 
 
-We used to supply limitless IPs to computers because worldwide we theoretical limit of around 4 billion of them. That turned out to be no where close to meeting demands. Originally there would a fixed IP range, as from 131.120.17.0-131.120.17.255. That's about a total (theoretical) of 255 hosts. But of course they can't make it inflate to be 1024 hosts, because the limit of the network originally couldn't be expanded in the same range. Our newly expanded application needs IPs that seem to start in the same range. 
+We used to supply IPs to computers because worldwide we had theoretical limit of around 4 billion of them. That turned out to be no where close to meeting demands. Originally there would a fixed IP range, as from 131.120.17.0-131.120.17.255. That's about a total (theoretical) of 255 hosts. But of course they can't make it inflate to be 1024 hosts, because the limit of the network originally couldn't be expanded in the same range. Our newly expanded application needs IPs that seem to start in the same range. 
 
 Instead, your home system uses the single IP your user has given to you. Your LinkSys or equivalent devices contacts the single IP. 
 
 When your game laptop tries to contact your wife's game laptop, the two are on the same networks. They both got the IPs assigned by the same LinkSys, so the two of them know how to send messages to each other. If you want to exchange messages with your wife, you can do that directly with something like 192.168.1.12. But it won't contact your neighbor, who maybe also has a laptop with 192.168.1.12.
 
-The key is for the LinkSys IP to make use of the one IP assigned to it. Your IP uses the 192.168.1.12, but uses the IP assigned to the device. When your laptop sends a message to a remote machine, such as the machine at 205.155.65.12, there's another substitution of your origin. The LinkSys substitutes its own, single IP, provided by its own keeper. The LinkSys gets one for IP itself, and provides as many for the local hosts as it wants. Of course you may have individual machines with multiple Ethernet devices as well; there could be a servers that run across four separate cables with different IPs, for example.  
+The key is for the LinkSys IP to make use of the one IP assigned to it. Your IP uses the 192.168.1.12, but uses the IP assigned to the device. When your laptop sends a message to a remote machine, such as the machine at 205.155.65.12, there's another substitution of your origin. The LinkSys substitutes its own, single IP, provided by its own provider. The LinkSys gets one for IP itself, and provides as many for the local hosts as it wants. Of course you may have individual machines with multiple Ethernet devices as well; there could be a servers that run across four separate cables with different IPs, for example.  
 
 The local IP range context differs--192.168.0.0 to an extent. You can read differing views at [https://tools.ietf.org/html/rfc6890](https://tools.ietf.org/html/rfc6890), if you want more precise  descriptions of 192.168.0.0, 10.0.0.0, and other IPs. As a good procedure, don't. (https://www.lifewire.com/private-ip-address-range-818387)
 
@@ -164,7 +164,7 @@ Our local DNS can keep the correct IP for a while. The IPs where the are wanted 
 
 The other thing you need to become answered: how are IP names handed out to DNS entries? Recall our IP is limited by a theoretical range of 32 bits, and we need a limited access to it. (It theoretically also treats IPv6 as well.) 
 
-At some point we contact the group that owns it, named for example [www.rockstargames.com](https://www.rockstargames.com) or [http://www.iitsec.org/](http://www.iitsec.org/), can add it to arbitrary searchers liked. It turns can at the when they register the exact is specified.
+At some point we contact the group that owns it, named for example [www.rockstargames.com](https://www.rockstargames.com) or [http://www.iitsec.org/](http://www.iitsec.org/). They owners can add www.rockstar.org to any IP they'd like. 
 
 <p align="center">
   <img src="https://github.com/open-dis/DISTutorial/blob/master/tutorial/II_Networking/images/screenCaps/whois.jpg">
