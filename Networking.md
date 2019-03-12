@@ -229,8 +229,6 @@ In other nations there are different groups that use other nations to be issued 
 There's a lot of complexity of DNS. I've always had to provide answers because nobody likes my primitive answers.
 
 #### UDP and TCP ports are not in the same meaning
-#### Socket Pairs
-#### Wireshark
 
 ### TCP/IP Design Layers 
 
