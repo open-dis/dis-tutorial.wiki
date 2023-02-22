@@ -27,9 +27,9 @@ The algorithm used for dead reckoning values as follows:
 |Field Value | Dead-Reckoning Algorithm |
 | ---------- | ------------------------ |
 | 0 | Other |
-| 1 | Static (Entity does not move.) DRM(F, P, W)|
-| 2 | DRM(R, P, W)|
-| 3 | DRM(R, V, W) |
+| 1 | Static (Entity does not move.) |
+| 2 | DRM(F, P, W)|
+| 3 | DRM(R, P, W)|
 | 4 | DRM(R, V, W)|
 | 5 | DRM(F, V, W)|
 | 6 | DRM(F, P, B) |
